@@ -1,0 +1,106 @@
+{
+  "id": "c01_b02",
+
+  "mon": "Toán",
+  "lop": 9,
+
+  "chuong": {
+    "id": "c01",
+    "ten": "Phương trình và hệ phương trình bậc nhất hai ẩn"
+  },
+
+  "bai": {
+    "so": "02",
+    "ten": "Giải hệ phương trình bậc nhất hai ẩn"
+  },
+
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Phương trình bậc nhất hai ẩn",
+
+      "khai_niem": [],
+      "tinh_chat": [],
+      "cong_thuc": [],                                                                                                      
+      "ky_nang": [
+          {
+        "id": "kyn01",
+        "ten": "Cách giải hệ phương trình bằng phương pháp thế",
+        "cac_buoc": [
+            {
+            "buoc": 1,
+            "noi_dung": "Từ một phương trình của hệ, biểu diễn một ẩn theo ẩn kia rồi thế vào phương trình còn lại của hệ để được phương trình chỉ còn chứa một ẩn."
+            },
+            {
+            "buoc": 2,
+            "noi_dung": "Giải phương trình một ẩn vừa nhận được, từ đó suy ra nghiệm của hệ đã cho."
+            }
+          ]
+        }
+      ],
+        "dang_bai": []
+    },
+    {
+      "id": "m02",
+      "ten": "Phương pháp cộng đại số",
+
+      "khai_niem": [],
+      "tinh_chat": [],
+      "cong_thuc": [],                                                                                                      
+      "ky_nang": [
+          {
+        "id": "kyn01",
+        "ten": "Cách giải hệ phương trình bằng phương pháp cộng đại số",
+        "noidung": "Để giải một hệ hai phương trình bậc nhất hai ẩn có hệ số của cùng một ẩn nào đó trong hai phương trình bằng nhau hoặc đối nhau, ta có thể làm như sau:",
+        "cac_buoc": [
+            {
+            "buoc": 1,
+            "noi_dung": "Cộng hay trừ từng vế của hai phương trình trong hệ để được phương trình chỉ còn chứa một ẩn."
+            },
+            {
+            "buoc": 2,
+            "noi_dung": "Giải phương trình một ẩn vừa nhận được, từ đó suy ra nghiệm của hệ phương trình đã cho."
+            }
+          ]
+        },
+        {
+          "id":"kyn02",
+          "noidung": "Trường hợp trong hệ phương trình đã cho không có hai hệ số của cùng một ẩn bằng nhau hay đối nhau, ta có thể đưa về trường hợp đã xét bằng cách nhân hai vế của mỗi phương trình với một số thích hợp (khác 0)."
+        }
+      ],
+        "dang_bai": []
+    },
+    {
+      "id": "m03",
+      "ten": "Sử dụng máy tính cầm tay để tìm nghiệm của hệ hai phương trình bậc nhất hai ẩn",
+
+      "khai_niem": [],
+      "tinh_chat": [],
+      "cong_thuc": [],                                                                                                      
+      "ky_nang": [
+          {
+        "id": "kyn01",
+        "ten": "Cách tìm nghiệm của hệ hai phương trình bậc nhất hai ẩn bằng máy tính cầm tay",
+        "noidung": "Muốn tìm nghiệm của hệ hai phương trình bậc nhất hai ẩn bằng máy tính cầm tay (MTCT), chúng ta cần sử dụng loại máy có chức năng này (thường có phím MODE).\nTrước hết ta phải viết hệ phương trình cần tìm nghiệm dưới dạng:",
+        "bieu_thuc": "\\begin{cases} a_1x + b_1y = c_1 \\\\ a_2x + b_2y = c_2 \\end{cases}",
+        "cac_buoc": [
+            {
+            "buoc": 1,
+            "noi_dung": "Vào chức năng giải hệ hai phương trình bậc nhất hai ẩn bằng cách bấm các phím [MODE] [5] [1]"
+            },
+            {
+            "buoc": 2,
+            "noi_dung": "Nhập lần lượt các hệ số a₁, b₁, c₁, a₂, b₂, c₂ của hệ phương trình."
+            },
+            {
+              "buoc":3,
+              "noi_dung":" Đọc kết quả: Sau khi kết thúc bước 2, bấm [=], màn hình cho x₀; bấm tiếp phím [=], màn hình cho y₀. Ta hiểu nghiệm của hệ phương trình là (x₀, y₀)"
+            }
+          ],
+        "noi_dung":"Muốn xoá số vừa mới nhập thì bấm phím [AC]; muốn thay đổi số đã nhập ở một vị trí nào đó thì di chuyển con trỏ đến vị trí đó rồi nhập số mới.\nBấm phím [▲] hay [▼] để chuyển đổi hiển thị các giá trị của x và y trong kết quả.\nNếu máy báo “Infinite Sol” thì hệ phương trình đã cho có vô số nghiệm. Nếu máy báo “No-Solution” thì hệ phương trình đã cho vô nghiệm."
+        }
+      ],
+        "dang_bai": []
+    }
+  ]
+}

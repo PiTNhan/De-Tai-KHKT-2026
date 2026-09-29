@@ -1,0 +1,65 @@
+{
+  "id": "c01_b01",
+
+  "mon": "Toán",
+  "lop": 9,
+
+  "chuong": {
+    "id": "c01",
+    "ten": "Phương trình và hệ phương trình bậc nhất hai ẩn"
+  },
+
+  "bai": {
+    "so": "01",
+    "ten": "Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn"
+  },
+
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Phương trình bậc nhất hai ẩn",
+
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Phương trình bậc nhất hai ẩn",
+          "noi_dung": "Phương trình bậc nhất hai ẩn x và y là hệ thức dạng ax + by = c trong đó a, b và c là các số đã biết (a≠0 hoặc b≠0)"
+        },
+        {
+          "id": "kn02",
+          "ten": "Nghiệm của phương trình bậc nhất hai ẩn",
+          "noi_dung": "Nếu tại x = x₀ và y = y₀ ta có ax₀, + by₀, = c là một khẳng định đúng thì cặp số (x₀; y₀) được gọi là một nghiệm của phương trình )",
+          "bieu_thuc": "x = x_0; y = y_0; ax_0 + by_0 = c"
+        },
+        {
+          "id": "kn03",
+          "ten": "Nghiệm của phương trình bậc nhất hai ẩn",
+          "noi_dung": "Trong mặt phẳng toạ độ, tập hợp các điểm có toạ độ (x; y) thoả mãn phương trình bậc nhất hai ẩn ax + by = c là một đường thẳng. Đường thẳng đó gọi là đường thẳng ax + by = c.)"
+        }
+    ],
+      "tinh_chat": [],
+      "cong_thuc": [],                                                                                                      
+      "ky_nang": [],
+      "dang_bai": []
+    },
+    {
+      "id": "m02",
+      "ten": "Phương trình bậc nhất hai ẩn",
+
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Hệ hai phương trình bậc nhất hai ẩn",
+          "noi_dung": "Một cặp gồm hai phương trình bậc nhất hai ẩn ax + by = c và a'x + b'y = c' được gọi là một hệ hai phương trình bậc nhất hai ẩn. Ta thường viết hệ phương trình đó dưới dạng:",
+          "bieu_thuc": "\\begin{cases} ax + by = c \\\\ a'x + b'y = c' \\end{cases}"
+        },
+        {
+          "id": "kn02",
+          "ten": "Nghiệm của hệ hai phương trình bậc nhất hai ẩn",
+          "noi_dung": "Mỗi cặp số (x₀; y₀) được gọi là một nghiệm của hệ hai phương trình bậc nhất hai ẩn nếu nó đồng thời là nghiệm của cả hai phương trình của hệ."
+        }
+    ]
+    }
+
+  ]
+}
