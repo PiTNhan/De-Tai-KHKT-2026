@@ -1,0 +1,131 @@
+{
+  "id": "c05_b14",
+  "mon": "Toán",
+  "lop": 9,
+
+  "chuong": {
+    "id": "c05",
+    "ten": "Đường tròn"
+  },
+
+  "bai": {
+    "so": "14",
+    "ten": "Cung và dây của một đường tròn"
+  },
+
+  "muc": [
+    {
+    "id": "m01",
+    "ten": "Khái niệm dây và đường kính của đường tròn; Quan hệ giữa dây và đường kính",
+    "khai_niem": [
+        {
+        "id": "kn01",
+        "ten": "Dây của đường tròn",
+        "noi_dung": "Đoạn thẳng nối hai điểm tùy ý của một đường tròn gọi là một dây (hay dây cung) của đường tròn.",
+        "hinh_ve": {
+                "duong_dan": "images/Hinh56.png",
+                "mo_ta": "CD là một dây của đường tròn (O)."
+          }
+        },
+        {
+        "id": "kn02",
+        "ten": "Đường kính của đường tròn",
+        "noi_dung": "Mỗi dây đi qua tâm là một đường kính của đường tròn.",
+        "hinh_ve": {
+                "duong_dan": "images/Hinh56.png",
+                "mo_ta": "AB là một đường kính của đường tròn (O)."
+          }
+        }
+    ],
+    "tinh_chat": [
+        {
+      "id": "tc01",
+      "ten": "Độ dài đường kính",
+      "noi_dung": "Đường kính của đường tròn bán kính R có độ dài bằng 2R."
+        },
+        {
+      "id": "tc02",
+      "ten": "Đường kính là dây cung lớn nhất",
+      "noi_dung": "Trong một đường tròn, đường kính là dây cung lớn nhất."
+        }
+    ],
+      "cong_thuc": [],
+      "ky_nang": [],
+      "dang_bai": []
+    },
+    {
+     "id": "m02",
+    "ten": "Góc ở tâm, cung và số đo của một cung",
+    "khai_niem": [
+        {
+        "id": "kn01",
+        "ten": "Cung tròn",
+        "noi_dung": "Cho hai điểm A và B cùng thuộc một đường tròn. Hai điểm ấy chia đường tròn thành hai phần, mỗi phần gọi là một cung tròn (hay cung). Hai điểm A và B gọi là hai mút (hay đầu mút) của mỗi cung đó."
+        },
+        {
+        "id": "kn02",
+        "ten": "Góc ở tâm",
+        "noi_dung": "Góc ở tâm là góc có đỉnh trùng với tâm của đường tròn."
+        },
+        {
+        "id": "kn03",
+        "ten": "Cung nhỏ, cung lớn và nửa đường tròn",
+        "noi_dung": "Khi góc AOB không bẹt thì cung nằm trong góc AOB gọi là cung nhỏ (trên hình 5.9, cung AmB là cung nhỏ). Cung nhỏ AB có thể kí hiệu gọn là cung AB. Cung còn lại, cung AnB gọi là cung lớn. Khi góc AOB bẹt thì mỗi cung AB được gọi là một nửa đường tròn.",
+        "hinh_ve": {
+                "duong_dan": "images/Hinh59.png",
+                "mo_ta": "Góc ở tâm AOB có số đo bằng α chắn cung nhỏ AmB và cung lớn AnB"
+          }
+        },
+        {
+        "id": "kn04",
+        "ten": "Góc ở tâm chắn cung",
+        "noi_dung": "Ta còn nói góc AOB chắn cung AB hay cung AB bị chắn bởi góc AOB.",
+        "hinh_ve": {
+                "duong_dan": "images/Hinh59.png",
+                "mo_ta": "Góc ở tâm AOB có số đo bằng α chắn cung nhỏ AmB và cung lớn AnB"
+          }
+        }
+  ],
+  "tinh_chat": [
+        {
+        "id": "tc01",
+        "ten": "Số đo của một cung",
+        "noi_dung": "-Số đo của nửa đường tròn bằng 180°.\n-Số đo của cung nhỏ bằng số đo của góc ở tâm chắn cung đó.\n-Số đo của cung lớn bằng hiệu giữa 360° và số đo của cung nhỏ có chung hai mút."
+        },
+        {
+        "id": "tc02",
+        "ten": "Cách gọi cung theo số đo",
+        "noi_dung": "Cung có số đo n° còn gọi là cung n°. Cả đường tròn được gọi là cung 360°. Đôi khi ta cũng coi một điểm là cung 0°."
+        },
+        {
+        "id": "tc03",
+        "ten": "Hai cung bằng nhau",
+        "noi_dung": "Hai cung trên một đường tròn gọi là bằng nhau nếu chúng có cùng số đo."
+        },
+        {
+        "id": "tc04",
+        "ten": "Số đo cung gồm hai cung liên tiếp",
+        "noi_dung": "Nếu A là một điểm thuộc cung BAC thì sđ cung BAC = sđ cung BA + sđ cung AC."
+        }
+  ],
+  "cong_thuc": [
+        {
+        "id": "ct01",
+        "ten": "Kí hiệu số đo cung",
+        "noi_dung": "Số đo của cung AB được kí hiệu là sđ(AB)."
+        },
+        {
+        "id": "ct02",
+        "ten": "Số đo cung nhỏ và cung lớn",
+        "noi_dung": "sđ(AmB) = góc AOB = α (0° < α ≤ 180°).\nsđ(AnB) = 360° - α.",
+        "hinh_ve": {
+                "duong_dan": "images/Hinh59.png",
+                "mo_ta": "Góc ở tâm AOB có số đo bằng α chắn cung nhỏ AmB và cung lớn AnB."
+          }
+        }
+  ],
+  "ky_nang": [],
+  "dang_bai": []
+}
+  ]
+}

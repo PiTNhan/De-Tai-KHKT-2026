@@ -1,0 +1,96 @@
+{
+  "id": "c02_b04",
+
+  "mon": "Toán",
+  "lop": 9,
+
+  "chuong": {
+    "id": "c02",
+    "ten": "Phương trình và bất phương trình bậc nhất một ẩn"
+  },
+
+  "bai": {
+    "so": "04",
+    "ten": "Phương trình quy về phương trình bậc nhất một ẩn"
+  },
+
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Phương trình tích",
+
+      "khai_niem": [
+        {
+        "id": "kn01",
+        "ten": "Khái niệm phương trình tích",
+        "noi_dung": "Phương trình tích là một dạng phương trình trong đó hai hoặc nhiều hạng tử (biểu thức chứa biến số) nhân với nhau bằng 0. Cụ thể, phương trình tích có dạng tổng quát sau: A(x) . B(x) = 0 với A(x) và B(x) là các biểu thức đại số."
+        }
+      ],
+      "tinh_chat": [],
+      "cong_thuc": [],                                                                                                      
+      "ky_nang": [
+        {
+        "id": "kyn01",
+        "ten": "Cách giải phương trình tích",
+        "noi_dung": "Để giải phương trình tích (ax + b)(cx + d) = 0, ta giải hai phương trình ax + b = 0 và cx + d = 0. Sau đó lấy tất cả các nghiệm của chúng."
+        }
+      ],
+      "dang_bai": []
+    },
+    {
+      "id": "m02",
+      "ten": "Phương trình chứa ẩn ở mẫu",
+
+      "khai_niem": [
+        {
+        "id": "kn01",
+        "ten": "Khái niệm phương trình chứa ẩn ở mẫu",
+        "noi_dung": "Phương trình chứa ẩn ở mẫu là loại phương trình mà biến số xuất hiện ở mẫu số của biểu thức."
+        },
+        {
+        "id": "kn02",
+        "ten": "Khái niệm điều kiên xác định (ĐKXD) của phương trình",
+        "noi_dung": "Điều kiện xác định (ĐKXĐ) của phương trình là giá trị của ẩn để phương trình được xác định."
+        },
+        {
+        "id": "kn03",
+        "ten": "Khái niệm điều kiên xác định (ĐKXD) của phương trình chứa ẩn ở mẫu",
+        "noi_dung": "Đối với phương trình chứa ẩn ở mẫu, ta thường đặt điều kiện cho ẩn để tất cả các mẫu thức trong phương trình đều khác 0 và gọi đó là điều kiện xác định (viết tắt là ĐKXĐ) của phương trình"
+        }
+      ],
+      "tinh_chat": [],
+      "cong_thuc": [],                                                                                                      
+      "ky_nang": [
+        {
+        "id": "kyn01",
+        "ten": "Cách tìm điều kiện xác định của phương trình chứa ẩn ở mẫu",
+        "noi_dung": "Dựa vào khái niệm điều kiện xác định của phương trình chứa ẩn ở mẫu: Điều kiện xác định (ĐKXĐ) của phương trình chứa ẩn ở mẫu là giá trị của ẩn để tất cả các mẫu thức trong phương trình đều khác 0."
+        },
+        {
+        "id": "kyn02",
+        "ten": "Cách giải hệ phương trình chứa ẩn ở mẫu",
+        "cac_buoc": [
+            {
+            "buoc": 1,
+            "noi_dung": "Tìm điều kiện xác định của phương trình."
+            },
+            {
+            "buoc": 2,
+            "noi_dung": "Qui đồng mẫu hai vế của phương trình, rồi khử mẫu."
+            },
+            {
+            "buoc": 3,
+            "noi_dung": "Giải phương trình vừa nhân được."
+            },
+            {
+            "buoc": 4,
+            "noi_dung": "(Kết luận) Trong các giá trị của ẩn tìm được ở bước 3, các giá trị thoả mãn điều kiện xác định chính là các nghiệm của phương trình đã cho."
+            }
+          ]
+        }
+      ],
+      "dang_bai": []
+    }
+
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "c07_b22",
+  "mon": "Toán",
+  "lop": 9,
+  "chuong": {
+    "id": "c07",
+    "ten": "Tần số và tần số tương đối"
+  },
+  "bai": {
+    "so": "22",
+    "ten": "Bảng tần số và biểu đồ tần số"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Bảng tần số",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Tần số",
+          "noi_dung": "Tần số của một giá trị là số lần xuất hiện giá trị đó trong mẫu dữ liệu."
+        },
+        {
+          "id": "kn02",
+          "ten": "Bảng tần số",
+          "noi_dung": "Bảng tần số là bảng thống kê cho biết tần số của các giá trị trong mẫu dữ liệu."
+        }
+      ],
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Chú ý",
+          "noi_dung": "Bảng tần số còn có thể được thể hiện dưới dạng cột: Cột thức nhất ghi các giá trị, cột thứ hai ghi tần số của các giá trị đó."
+        },
+        {
+          "id": "tc02",
+          "ten": "Nhận xét",
+          "noi_dung": "Trong bảng tần số, ta chỉ liệt kê các giá trị xi khác nhau. Các giá trị xi này có thể không là số. Tần số của một giá trị cho biết giá trị đó xuất hiện trong mẫu dữ liệu nhiều hay ít, từ đó ta dễ dàng xác định được giá trị xuất hiện nhiều nhất, ít nhất."
+        }
+      ],
+      "cong_thuc": [],
+      "ky_nang": [],
+      "dang_bai": [
+        {
+          "id": "db01",
+          "ten": "Lập và đọc bảng tần số",
+          "noi_dung": "Bảng tần số"
+        }
+      ]
+    },
+    {
+      "id": "m02",
+      "ten": "Biểu đồ tần số",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Biểu đồ tần số",
+          "noi_dung": "Biểu đồ biểu diễn bảng tần số được gọi là biểu đồ tần số. Biểu đồ tần số thường gặp là biểu đồ tần số dạng cột và biểu đồ tần số dạng đoạn thẳng."
+        }
+      ],
+      "tinh_chat": [],
+      "cong_thuc": [],
+      "ky_nang": [
+        {
+          "id": "kn02",
+          "ten": "Vẽ biểu đồ tần số dạng đoạn thẳng",
+          "noi_dung": "Để vẽ biểu đồ tần số dạng đoạn thẳng ta thực hiện theo các bước sau:\n– Bước 1: Vẽ trục ngang để biểu diễn các giá trị trong dãy dữ liệu, vẽ trục đứng thể hiện tần số.\n– Bước 2: Với mỗi giá trị trên trục ngang và tần số tương ứng ta xác định một điểm, nối các điểm liên tiếp với nhau.\n– Bước 3: Ghi chú thích cho các trục, các điểm và tiêu đề của biểu đồ."
+        }
+      ],
+      "dang_bai": [
+        {
+          "id": "db01",
+          "ten": "Vẽ biểu đồ tần số dạng đoạn thẳng",
+          "noi_dung": "Biểu đồ tần số dạng đoạn thẳng"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "c06_b19",
+  "mon": "Toán",
+  "lop": 9,
+
+  "chuong": {
+    "id": "c06",
+    "ten": "Hàm số y = ax^2 (a ≠ 0). Phương trình bậc hai một ẩn"
+  },
+
+  "bai": {
+    "so": "19",
+    "ten": "Phương trình bậc hai một ẩn"
+  },
+
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Định nghĩa phương trình bậc hai một ẩn",
+
+      "khai_niem": [
+        {
+            "id": "kn01",
+            "ten": "Phương trình bậc hai một ẩn",
+            "noi_dung": "Phương trình bậc hai một ẩn (nói gọn là phương trình bậc hai) là phương trình có dạng ax^2 + bx + c = 0, trong đó x là ẩn; a, b, c là những số cho trước gọi là hệ số và a ≠ 0."
+        }
+      ],
+
+      "tinh_chat": [],
+      "cong_thuc": [],
+      "ky_nang": [],
+      "dang_bai": []
+    },
+    {
+        "id": "m02",
+        "ten": "Cách giải phương trình bậc hai một ẩn có dạng đặc biệt",
+        "khai_niem": [],
+        "tinh_chat": [
+            {
+            "id": "tc01",
+            "ten": "Tính chất tích bằng 0",
+            "noi_dung": "Nếu A.B = 0 thì A = 0 hoặc B = 0."
+            },
+            {
+            "id": "tc02",
+            "ten": "Tính chất bình phương",
+            "noi_dung": "Nếu A^2 = B (B ≥ 0) thì A = √B hoặc A = -√B."
+            }
+        ],
+        "cong_thuc": [],
+        "ky_nang": [
+            {
+            "id": "kn01",
+            "ten": "Giải phương trình bậc hai một ẩn dạng khuyết",
+            "noi_dung": "Giải một phương trình bậc hai là tìm tất cả các nghiệm của nó.\nTa giải một số phương trình bậc hai dạng ax^2 + bx + c = 0 (a ≠ 0), mà khuyết số hạng bậc nhất (tức là b = 0) hoặc khuyết số hạng tự do (tức là c = 0) bằng phương pháp đặt nhân tử chung đưa về dạng tích hoặc dùng hằng đẳng thức để đưa về trái về một bình phương."
+            },
+            {
+            "id": "kn02",
+            "ten": "Giải phương trình bậc hai dạng x^2 + bx = c bằng cách biến đổi thành bình phương",
+            "noi_dung": "Để giải phương trình bậc hai dạng x^2 + bx = c, ta có thể cộng thêm vào hai vế của phương trình với cùng một số thích hợp để vế trái có thể biến đổi thành một bình phương. Từ đó có thể giải phương trình đã cho."
+            }
+        ],
+        "dang_bai": []
+    },
+    {
+        "id": "m03",
+        "ten": "Cách giải phương trình bậc hai một ẩn có dạng đặc biệt",
+
+        "khai_niem": [
+            {
+            "id": "kn01",
+            "ten": "Biệt thức của phương trình",
+            "noi_dung": "Kí hiệu Δ = b^2 - 4ac và gọi là biệt thức của phương trình (Δ đọc là “đenta”)."
+            }
+        ],
+        "tinh_chat": [],
+        "cong_thuc": [
+             {
+            "id": "tc01",
+            "ten": "Công thức nghiệm của phương trình bậc hai",
+            "noi_dung": "Xét phương trình bậc hai một ẩn ax^2 + bx + c = 0 (a ≠ 0).\nTính biệt thức Δ = b^2 - 4ac.\nNếu Δ > 0 thì phương trình có hai nghiệm phân biệt.\nNếu Δ = 0 thì phương trình có nghiệm kép x₁ = x₂ = -b/(2a).\nNếu Δ < 0 thì phương trình vô nghiệm."
+            },
+            {
+            "id": "ct02",
+            "ten": "Công thức nghiệm thu gọn của phương trình bậc hai",
+            "noi_dung": "Xét phương trình bậc hai ax^2 + bx + c = 0 (a ≠ 0), với b = 2b' và Δ' = b'^2 - ac.\nNếu Δ' > 0 thì phương trình có hai nghiệm phân biệt:x₁ = (-b' + √Δ')/a; x₂ = (-b' - √Δ')/a.\nNếu Δ' = 0 thì phương trình có nghiệm kép x₁ = x₂ = -b'/a.\nNếu Δ' < 0 thì phương trình vô nghiệm."
+            }
+        ],
+        "ky_nang": [
+            {
+            "id": "kyn01",
+            "ten": "Cách giải phương trình bậc hai",
+            "noi_dung": "Để giải phương trình bậc hai ax^2 + bx + c = 0 (a ≠ 0) trong trường hợp tổng quát, ta làm như sau:\n– Chuyển hạng tử tự do c sang vế phải: ax^2 + bx = -c.\n– Chia cả hai vế của phương trình cho hệ số a của x^2: x^2 + (b/a)x = -c/a.\n– Cộng vào hai vế của phương trình nhận được b^2/(4a^2) để vế trái có thể biến đổi thành bình phương của một biểu thức:x^2 + (b/a)x + b^2/(4a^2) = -c/a + b^2/(4a^2)\n(x + b/(2a))^2 = (b^2 - 4ac)/(4a^2)\n(x + b/(2a))^2 = Δ/(4a^2)"
+            }
+        ],
+        "dang_bai": []
+    },
+    {
+        "id": "m04",
+        "ten": "Tìm nghiệm của phương trình bậc hai bằng máy tính cầm tay",
+        "khai_niem": [],
+        "tinh_chat": [],
+        "cong_thuc": [],
+        "ky_nang": [],
+        "dang_bai": []
+    }
+  ]
+}

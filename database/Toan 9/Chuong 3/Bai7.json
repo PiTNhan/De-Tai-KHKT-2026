@@ -1,0 +1,82 @@
+{
+  "id": "c03_b07",
+  "mon": "Toán",
+  "lop": 9,
+
+  "chuong": {
+    "id": "c03",
+    "ten": "Căn bậc hai và căn bậc ba"
+  },
+
+  "bai": {
+    "so": "07",
+    "ten": "Căn bậc hai và căn thức bậc hai"
+  },
+
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Căn bậc hai",
+
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Khái niệm căn bậc hai",
+          "noi_dung": "Căn bậc hai của số thực không âm a là số thực x sao cho x2 = a."
+        }
+      ],
+
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Căn bậc hai của bình phương",
+          "noi_dung": "√(a²) = |a| với mọi số thực a."
+        },
+        {
+        "id": "tc02",
+        "ten": "Căn bậc hai của số âm",
+        "noi_dung": "Số âm không có căn bậc hai."
+        },
+        {
+        "id": "tc03",
+        "ten": "Căn bậc hai của số 0",
+        "noi_dung": "Số 0 có một căn bậc hai duy nhất là 0."
+        },
+        {
+        "id": "tc04",
+        "ten": "Căn bậc hai của số dương",
+        "noi_dung": "Số dương a có đúng hai căn bậc hai đối nhau là √a (căn bậc hai số học của a) và −√a."
+        }
+      ],
+      "cong_thuc": [],
+      "ky_nang": [],
+      "dang_bai": []
+    },
+    {
+  "id": "m02",
+  "ten": "Căn thức bậc hai",
+  "khai_niem": [
+    {
+      "id": "kn01",
+      "ten": "Căn thức bậc hai",
+      "noi_dung": "Căn thức bậc hai là biểu thức có dạng √A, trong đó A là một biểu thức đại số. A được gọi là biểu thức lấy căn hoặc biểu thức dưới dấu căn."
+    },
+    {
+      "id": "kn02",
+      "ten": "Điều kiện xác định của căn thức bậc hai",
+      "noi_dung": "√A xác định khi A lấy giá trị không âm và ta thường viết là A ≥ 0. Ta nói A ≥ 0 là điều kiện xác định (hay điều kiện có nghĩa) của √A."
+    }
+  ],
+  "tinh_chat": [
+    {
+      "id": "tc01",
+      "ten": "Hằng đẳng thức căn bậc hai của bình phương",
+      "noi_dung": "Với A ≥ 0 ta có √A ≥ 0; (√A)² = A.\n√(A²) = |A|."
+    }
+  ],
+  "cong_thuc": [],
+  "ky_nang": [],
+  "dang_bai": []
+}
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "c06_b20",
+  "mon": "Toán",
+  "lop": 9,
+
+  "chuong": {
+    "id": "c06",
+    "ten": "Hàm số y = ax^2 (a ≠ 0). Phương trình bậc hai một ẩn"
+  },
+  "bai": {
+    "so": "20",
+    "ten": "Định lí Viète và ứng dụng"
+  },
+
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Định lí Viète",
+
+      "khai_niem": [],
+
+      "tinh_chat": [],
+      "cong_thuc": [
+        {
+        "id": "ct01",
+        "ten": "Định lí Viète",
+        "noi_dung": "Nếu x₁, x₂ là hai nghiệm của phương trình ax^2 + bx + c = 0 (a ≠ 0) thì:\nx₁ + x₂ = -b/a\nx₁x₂ = c/a"
+        }
+      ],
+      "ky_nang": [],
+      "dang_bai": []
+    },
+    {
+      "id": "m02",
+      "ten": "Áp dụng định lí Viète để tính nhẩm nghiệm",
+
+      "khai_niem": [],
+      "tinh_chat": [],
+      "cong_thuc": [
+            {
+            "id": "ct01",
+            "ten": "Giải phương trình bậc hai khi biết một nghiệm của nó",
+            "noi_dung": "Xét phương trình ax^2 + bx + c = 0 (a ≠ 0).\nNếu a + b + c = 0 thì phương trình có một nghiệm là x₁ = 1, còn nghiệm kia là x₂ = c/a.\nNếu a - b + c = 0 thì phương trình có một nghiệm là x₁ = -1, còn nghiệm kia là x₂ = -c/a."
+            }
+        ],
+      "ky_nang": [],
+      "dang_bai": []
+    },
+    {
+      "id": "m03",
+      "ten": "Tìm hai số khi biết tổng và tích của chúng",
+      "khai_niem": [],
+      "tinh_chat": [],
+      "cong_thuc": [
+        {
+          "id": "ct01",
+          "ten": "Thiết lập phương trình bậc hai để tìm hai số khi biết tổng và tích của chúng",
+          "noi_dung": "Nếu hai số có tổng bằng S và tích bằng P thì hai số đó là hai nghiệm của phương trình bậc hai:\nx² - Sx + P = 0.\nĐiều kiện để có hai số đó là S² - 4P ≥ 0."
+        }
+      ],
+      "ky_nang": [],
+      "dang_bai": []
+    }
+  ]
+}

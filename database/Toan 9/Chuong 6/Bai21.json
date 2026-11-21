@@ -1,0 +1,46 @@
+{
+  "id": "c06_b21",
+  "mon": "Toán",
+  "lop": 9,
+
+  "chuong": {
+    "id": "c06",
+    "ten": "Hàm số y = ax^2 (a ≠ 0). Phương trình bậc hai một ẩn"
+  },
+
+  "bai": {
+    "so": "21",
+    "ten": "Giải bài toán bằng cách lập phương trình"
+  },
+
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Giải bài toán bằng cách lập phương trình",
+      "khai_niem": [],
+      "tinh_chat": [],
+      "cong_thuc": [],
+      "ky_nang": [
+        {
+          "id": "kyn02",
+          "ten": "Các bước giải một bài toán bằng cách lập phương trình",
+          "cac_buoc": [
+                {
+                "buoc": 1,
+                "noi_dung": "Lập phương trình:\n– Chọn ẩn số và đặt điều kiện thích hợp cho ẩn số.\n– Biểu diễn các đại lượng chưa biết theo ẩn và các đại lượng đã biết.\n– Lập phương trình biểu thị mối quan hệ giữa các đại lượng."
+                },
+                {
+                "buoc": 2,
+                "noi_dung": "Giải phương trình."
+                },
+                {
+                "buoc": 3,
+                "noi_dung": "Trả lời: Kiểm tra xem trong các nghiệm của phương trình, nghiệm nào thỏa mãn điều kiện của ẩn, nghiệm nào không, rồi kết luận."
+                }
+            ]
+        }
+      ],
+      "dang_bai": []
+    }
+  ]
+}

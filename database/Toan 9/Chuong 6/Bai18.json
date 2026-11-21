@@ -1,0 +1,76 @@
+{
+  "id": "c06_b18",
+  "mon": "Toán",
+  "lop": 9,
+
+  "chuong": {
+    "id": "c06",
+    "ten": "Hàm số y = ax^2 (a ≠ 0). Phương trình bậc hai một ẩn"
+  },
+
+  "bai": {
+    "so": "18",
+    "ten": "Hàm số y = ax^2 (a ≠ 0)"
+  },
+
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Hàm số y = ax^2 (a ≠ 0)",
+      "khai_niem": [],
+      "tinh_chat": [],
+      "cong_thuc": [],
+      "ky_nang": [
+        {
+            "id": "kyn01",
+            "ten": "Nhận biết hàm số y = ax^2 (a ≠ 0)",
+            "noi_dung": "Hàm số y = ax2 (a ≠ 0) xác định với mọi giá trị x thuộc ℝ."
+        }
+      ],
+      "dang_bai": []
+    },
+    {
+      "id": "m02",
+      "ten": "Đồ thị của hàm số y = ax^2 (a ≠ 0)",
+      "khai_niem": [],
+      "tinh_chat": [
+        {
+            "id": "tc01",
+            "ten": "Tính đối xứng của đồ thị hàm số y = ax^2 (a ≠ 0)",
+            "noi_dung": "Đồ thị của hàm số y = ax^2 (a ≠ 0) là một đường cong, gọi là đường parabol, có các tính chất sau:\n⦁ Có đỉnh là gốc tọa độ O;\n⦁ Có trục đối xứng là Oy;\n⦁ Nằm phía trên trục hoành nếu a > 0 và nằm phía dưới trục hoành nếu a < 0.\n⦁ Hai điểm (x; y) và (–x; y) đối xứng nhau qua trục tung Oy.",
+            "hinh_ve": {
+                "duong_dan": "images/Hinh64.png",
+                "mo_ta": "Hình gồm hai đồ thị hàm số y = ax^2 (a ≠ 0). Hình bên trái ứng với a > 0, parabol có đỉnh O và mở lên trên. Hình bên phải ứng với a < 0, parabol có đỉnh O và mở xuống dưới. Cả hai parabol đều có trục đối xứng là trục Oy." 
+            }
+        }
+      ],
+      "cong_thuc": [],
+      "ky_nang": [
+        {
+            "id": "kyn01",
+            "ten": "Cách vẽ đồ thị hàm số y = ax^2 (a ≠ 0)",
+            "cac_buoc": [
+                {
+                "buoc": 1,
+                "noi_dung": "Lập bảng ghi một số cặp giá trị tương ứng của x và y."
+                },
+                {
+                "buoc": 2,
+                "noi_dung": "Trong mặt phẳng tọa độ Oxy, biểu diễn các cặp điểm (x; y) trong bảng giá trị trên và nối chúng lại để được một đường cong là đồ thị của hàm số y = ax^2 (a ≠ 0)."
+                }
+            ],
+            "hinh_ve": {
+                "duong_dan": "images/vdcachvedothi.png",
+                "mo_ta": "Đồ thị parabol trên hệ trục tọa độ Oxy, có đỉnh tại O(0; 0) và trục đối xứng là trục Oy. Các điểm được đánh dấu trên đồ thị gồm (-3; 3,6), (-2; 1,6), (-1; 0,4), (1; 0,4), (2; 1,6), (3; 3,6). Các đường nét đứt nằm ngang và thẳng đứng nối các điểm với các vạch tương ứng trên hai trục tọa độ." 
+            }
+        },
+        {
+            "id": "kyn02",
+            "ten": "Các chú ý khi vẽ đồ thị hàm số y = ax^2",
+            "noi_dung": "Khi vẽ đồ thị hàm số y = ax^2 (a ≠ 0), ta cần xác định tối thiểu 5 điểm thuộc đồ thị là gốc tọa độ O và hai cặp điểm đối xứng với nhau qua trục tung Oy.\nDo đồ thị của hàm số y = ax^2 (a ≠ 0) nhận trục tung Oy là trục đối xứng nên ta có thể lập bảng giá trị của hàm số này với những giá trị x không âm và vẽ phần đồ thị tương ứng ở bên phải trục tung, sau đó lấy đối xứng phần đồ thị đã vẽ qua trục tung ta sẽ được đồ thị của hàm số đã cho."
+        }
+      ],
+      "dang_bai": []
+    }
+  ]
+}

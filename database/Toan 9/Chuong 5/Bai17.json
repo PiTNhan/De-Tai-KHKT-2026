@@ -1,0 +1,122 @@
+{
+  "id": "c05_b17",
+  "mon": "Toán",
+  "lop": 9,
+
+  "chuong": {
+    "id": "c05",
+    "ten": "Đường tròn"
+  },
+
+  "bai": {
+    "so": "17",
+    "ten": "Vị trí tương đối của hai đường tròn"
+  },
+
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Hai đường tròn cắt nhau",
+
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Hai đường tròn cắt nhau",
+          "noi_dung": "Nếu hai đường tròn có đúng hai điểm chung thì ta nói đó là hai đường tròn cắt nhau. Hai điểm đó gọi là hai giao điểm của chúng."
+        }
+      ],
+
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Hai đường tron cắt nhau",
+          "noi_dung": "Ta thấy hai đường tròn (O; R) và (O'; R') cắt nhau khi R-R' < OO' < R + R' (với R > R')"
+        }
+      ],
+      "cong_thuc": [],
+      "ky_nang": [],
+      "dang_bai": []
+    },
+    {
+      "id": "m02",
+      "ten": "Hai đường tròn tiếp xúc nhau",
+
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Hai đường tròn tiếp xúc nhau",
+          "noi_dung": "Nếu hai đường tròn có duy nhất một điểm chung thì ta nói đó là hai đường tròn tiếp xúc nhau. Điểm chung gọi là giao điểm của chúng."
+        }
+      ],
+
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Hai đường tròn tiếp xúc nhau",
+          "noi_dung": "Ta thấy hai đường tròn (O; R) và (O'; R') tiếp xúc ngoài khi OO' = R + R', và tiếp xúc trong khi OO' = R - R' (với R > R')\nNếu hai đường tròn tiếp xúc với nhau thì tiếp điểm thẳng hàng với tâm"
+        }
+      ],
+      "cong_thuc": [],
+      "ky_nang": [],
+      "dang_bai": [
+        {
+            "id": "db01",
+            "ten": "Hai đường tròn tiếp xúc ngoài", 
+            "hinh_ve": {
+                "duong_dan": "images/Hinh534a.png",
+                "mo_ta": "Đường tròn (O') nằm trong đường tròn (O)" 
+            }
+        },
+        {
+            "id": "db02",
+            "ten": "Hai đường tròn tiếp xúc trong", 
+            "hinh_ve": {
+                "duong_dan": "images/Hinh534b.png",
+                "mo_ta": "Đường tròn (O') nằm trong đường tròn (O)"
+            }
+        }
+      ]
+    },
+    {
+      "id": "m03",
+      "ten": "Hai đường tròn không giao nhau",
+
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Hai đường tròn không giao nhau",
+          "noi_dung": "Nếu hai đường tròn không có điểm chung nào thì ta nói đó là hai đường tròn không giao nhau."
+        }
+      ],
+
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Hai đường tròn không giao nhau",
+          "noi_dung": "Ta thấy hai đường tròn (O; R) và (O'; R') ngoài nhau khi khi OO' > R + R'\nĐường tròn (O;R) đựng đường tròn (O';R') khi R > R'và Ô' > R - R'. Đặc biệt, khi O trùng với O' và R ≠ R' thì ta có hai đường tròn đồng tâm"
+        }
+      ],
+      "cong_thuc": [],
+      "ky_nang": [],
+      "dang_bai": [
+        {
+            "id": "db01",
+            "ten": "Hai đường ngoài nhau", 
+            "hinh_ve": {
+                "duong_dan": "images/Hinh536a.png",
+                "mo_ta": "Đường tròn (O') nằm ngoài đường tròn (O)" 
+            }
+        },
+        {
+            "id": "db02",
+            "ten": "Đường tròn này đựng đường tròn kia", 
+            "hinh_ve": {
+                "duong_dan": "images/Hinh536b.png",
+                "mo_ta": "Đường tròn (O') đựng đường tròn (O)"
+            }
+        }
+      ]
+    }
+    
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "c02_b06",
+  
+  "mon": "Toán",
+  "lop": 9,
+
+  "chuong": {
+    "id": "c02",
+    "ten": "Phương trình và bất phương trình bậc nhất một ẩn"
+  },
+
+  "bai": {
+    "so": "06",
+    "ten": "Bất phương trình bậc nhất một ẩn"
+  },
+
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Khái niệm bất phương trình bậc nhất một ẩn",
+
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Khái niệm bất phương trình bậc nhất một ẩn",
+          "noi_dung": "Bất phương trình dạng ax + b < 0 (hoặc ax + b > 0, ax + b ≤ 0, ax + b ≥ 0), trong đó a, b là hai số đã cho, a ≠ 0 được gọi là bất phương trình bậc nhất một ẩn (ẩn x)."
+        },
+        {
+        "id": "kn02",
+        "ten": "Nghiệm của bất phương trình bậc nhất một ẩn",
+        "noi_dung": "• Số x0 là một nghiệm của bất phương trình A(x) > B(x) nếu A(x0) > B(x0) là khẳng định đúng.\n• Giải một bất phương trình là tìm tất cả các nghiệm của bất phương trình đó."
+        }
+      ],
+
+      "tinh_chat": [],
+      "cong_thuc": [],
+      "ky_nang": [],
+      "dang_bai": []
+    },
+    {
+      "id": "m02",
+      "ten": "Cách giải bất phương trình bậc nhất một ẩn",
+
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Khái niệm bất phương trình bậc nhất một ẩn",
+          "noi_dung": "Bất phương trình bậc nhất một ẩn ax + b > 0 (a ≠ 0) được giải như sau:\nax + b < 0\nax < -b.\n• Nếu a > 0 thì x < -b/a.\n• Nếu a < 0 thì x > -b/a.\nChú ý: Các bất phương trình ax + b > 0, ax + b ≤ 0, ax + b ≥ 0 được giải tương tự.\nTa cũng có thể giải các bất phương trình một ẩn đưa được về dạng ax + b < 0, ax + b > 0, ax + b ≤ 0, ax + b ≥ 0."
+        }
+      ],
+
+      "tinh_chat": [],
+      "cong_thuc": [],
+      "ky_nang": [],
+      "dang_bai": []
+    }
+  ]
+}

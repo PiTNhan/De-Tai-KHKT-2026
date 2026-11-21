@@ -1,0 +1,119 @@
+{
+  "id": "c02_b05",
+  
+  "mon": "Toán",
+  "lop": 9,
+
+  "chuong": {
+    "id": "c02",
+    "ten": "Phương trình và bất phương trình bậc nhất một ẩn"
+  },
+
+  "bai": {
+    "so": "05",
+    "ten": "Bất đẳng thức và tính chất"
+  },
+
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Bất đẳng thức",
+
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Nhắc lại thứ tự trên tập số thực",
+          "noi_dung": "Trên tập số thực, với hai số a và b có ba trường hợp: a = b; a > b; a < b. Khi biểu diễn số thực trên trục số, điểm biểu diễn số bé hơn nằm trước điểm biểu diễn số lớn hơn. Số a lớn hơn hoặc bằng b, kí hiệu a ≥ b, khi a > b hoặc a = b. Số a nhỏ hơn hoặc bằng b, kí hiệu a ≤ b, khi a < b hoặc a = b."
+        },
+        {
+          "id": "kn02",
+          "ten": "Khái niệm bất đẳng thức",
+          "noi_dung": "Hệ thức dạng a > b, a < b, a ≥ b hoặc a ≤ b được gọi là bất đẳng thức. Trong đó, a được gọi là vế trái, b được gọi là vế phải của bất đẳng thức."
+        }
+      ],
+
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Tính chất bắc cầu",
+          "noi_dung": "Nếu a < b và b < c thì a < c. Tương tự, các quan hệ >, ≥ và ≤ cũng có tính chất bắc cầu."
+        }
+      ],
+
+      "cong_thuc": [
+        {
+          "id": "ct01",
+          "ten": "Công thức tính chất bắc cầu",
+          "bieu_thuc": "a < b,\\ b < c \\Rightarrow a < c"
+        }
+      ],
+
+      "ky_nang": [],
+      "dang_bai": []
+    },
+
+    {
+      "id": "m02",
+      "ten": "Liên hệ giữa thứ tự và phép cộng",
+
+      "khai_niem": [],
+
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Cộng cùng một số vào hai vế",
+          "noi_dung": "Khi cộng cùng một số vào cả hai vế của một bất đẳng thức, ta được một bất đẳng thức mới cùng chiều với bất đẳng thức đã cho."
+        }
+      ],
+
+      "cong_thuc": [
+        {
+          "id": "ct01",
+          "ten": "Liên hệ giữa thứ tự và phép cộng",
+          "bieu_thuc": "a < b \\Rightarrow a+c < b+c;\\quad a \\leq b \\Rightarrow a+c \\leq b+c;\\quad a > b \\Rightarrow a+c > b+c;\\quad a \\geq b \\Rightarrow a+c \\geq b+c"
+        }
+      ],
+
+      "ky_nang": [],
+      "dang_bai": []
+    },
+
+    {
+      "id": "m03",
+      "ten": "Liên hệ giữa thứ tự và phép nhân",
+
+      "khai_niem": [],
+
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Nhân hai vế với số dương",
+          "noi_dung": "Khi nhân cả hai vế của một bất đẳng thức với cùng một số dương, ta được một bất đẳng thức mới cùng chiều với bất đẳng thức đã cho."
+        },
+        {
+          "id": "tc02",
+          "ten": "Nhân hai vế với số âm",
+          "noi_dung": "Khi nhân cả hai vế của một bất đẳng thức với cùng một số âm, ta được một bất đẳng thức mới ngược chiều với bất đẳng thức đã cho."
+        }
+      ],
+
+      "cong_thuc": [
+        {
+          "id": "ct01",
+          "ten": "Nhân với số dương",
+          "dieu_kien": "c > 0",
+          "bieu_thuc": "a < b \\Rightarrow ac < bc;\\quad a \\leq b \\Rightarrow ac \\leq bc;\\quad a > b \\Rightarrow ac > bc;\\quad a \\geq b \\Rightarrow ac \\geq bc"
+        },
+        {
+          "id": "ct02",
+          "ten": "Nhân với số âm",
+          "dieu_kien": "c < 0",
+          "bieu_thuc": "a < b \\Rightarrow ac > bc;\\quad a \\leq b \\Rightarrow ac \\geq bc;\\quad a > b \\Rightarrow ac < bc;\\quad a \\geq b \\Rightarrow ac \\leq bc"
+        }
+      ],
+
+      "ky_nang": [],
+      "dang_bai": []
+    }
+  ]
+}

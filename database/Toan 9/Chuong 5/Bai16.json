@@ -1,0 +1,121 @@
+{
+  "id": "c05_b16",
+  "mon": "Toán",
+  "lop": 9,
+
+  "chuong": {
+    "id": "c05",
+    "ten": "Đường tròn"
+  },
+  "bai": {
+    "so": "16",
+    "ten": "Vị trí tương đối của đường thẳng và đường tròn"
+  },
+
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Vị trí tương đối của đường thẳng và đường tròn",
+
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Đường thẳng cắt đường tròn",
+          "noi_dung": "Đường thẳng a và đường tròn (O) gọi là cắt nhau nếu chúng có đúng hai điểm chung",
+          "hinh_ve": {
+                "duong_dan": "images/Hinh526a.png",
+                "mo_ta": "Đường thẳng a cắt đường tròn O tại hai điểm A và B. OH vuông góc với AB"
+            }
+        },
+        {
+          "id": "kn02",
+          "ten": "Đường thẳng tiếp xúc với đường tròn",
+          "noi_dung": "Đường thẳng a và đường tròn (O) gọi là tiếp xúc với nhau nếu chúng có duy nhất một điểm chung H. Điểm chung ấy gọi là tiếp điểm. Khi đó, đường thẳng a còn gọi là tiếp tuyến của đường tròn (O) tại H",
+          "hinh_ve": {
+                "duong_dan": "images/Hinh526b.png",
+                "mo_ta": "Đường thẳng a cắt đường tròn O tại H. OH vuông góc với a"
+            }
+        },
+        {
+          "id": "kn03",
+          "ten": "Đường thẳng không giao đường tròn",
+          "noi_dung": "Đường thẳng a và đường tròn (O) gọi là không giao nhau nếu chúng không có có điểm chung",
+          "hinh_ve": {
+                "duong_dan": "images/Hinh526c.png",
+                "mo_ta": "Đường thẳng a không cắt đường tròn O. OH vuông góc với a"
+            }
+        }
+      ],
+
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Đường thẳng cắt đường tròn",
+          "noi_dung": "Gọi d là khoảng cách từ O đến a, ta có: Đường thẳng a và đường tròn (O;R) cắt nhau khi d < R",
+          "hinh_ve": {
+                "duong_dan": "images/Hinh526a.png",
+                "mo_ta": "Đường thẳng a cắt đường tròn O tại hai điểm A và B. OH vuông góc với a"
+            }
+        },
+        {
+          "id": "tc02",
+          "ten": "Đường thẳng tiếp xúc với đường tròn",
+          "noi_dung": "Gọi d là khoảng cách từ O đến a, ta có: Đường thẳng a và đường tròn (O;R) tiếp xúc với nhau khi d = R",
+          "hinh_ve": {
+                "duong_dan": "images/Hinh526b.png",
+                "mo_ta": "Đường thẳng a cắt đường tròn O tại H. OH vuông góc với a"
+            }
+        },
+        {
+          "id": "tc03",
+          "ten": "Đường thẳng không giao đường tròn",
+          "noi_dung": "Gọi d là khoảng cách từ O đến a, ta có: Đường thẳng a và đường tròn (O;R) không giao nhau khi d > R",
+          "hinh_ve": {
+                "duong_dan": "images/Hinh526c.png",
+                "mo_ta": "Đường thẳng a không cắt đường tròn O. OH vuông góc với a"
+            }
+        },
+        {
+          "id": "tc04",
+          "ten": "Tính chất của đường thẳng tiếp xúc với đường tròn",
+          "noi_dung": "Nếu đường thẳng a tiếp xúc với đường tròn O tại H thì OH vuông góc với a"
+        }
+      ],
+      "cong_thuc": [],
+      "ky_nang": [],
+      "dang_bai": []
+    },
+    {
+      "id": "m02",
+      "ten": "Dấu hiệu nhận biết tiếp tuyến của đường tròn",
+
+      "khai_niem": [],
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Dấu hiệu nhận biết tiếp tuyến",
+          "noi_dung": "Nếu một đường thẳng đi qua một điểm nằm trên đường tròn và vuông góc với bán kính đi qua điểm đó thì đường thẳng ấy là một tiếp tuyến của đường tròn"
+        }
+      ],
+      "cong_thuc": [],
+      "ky_nang": [],
+      "dang_bai": []
+    },
+    {
+      "id": "m03",
+      "ten": "Hai tiếp tuyển cắt nhau của một đường tròn",
+
+      "khai_niem": [],
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Định lí 2`",
+          "noi_dung": "Nếu hai tiếp tuyến của đường tròn (O) cắt nhau tại M thì:\n-Điểm M cách đều hai tiếp điểm;\n-MO là tia phân giác của góc tạo bởi hai tiếp tuyến;\n-OM là tia phân giác của góc tạo bởi hai bán kính qua hai tiếp điểm"
+        }
+      ],
+      "cong_thuc": [],
+      "ky_nang": [],
+      "dang_bai": []
+    }
+  ]
+}

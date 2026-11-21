@@ -1,0 +1,71 @@
+{
+  "id": "c03_b10",
+  "mon": "Toán",
+  "lop": 9,
+
+  "chuong": {
+    "id": "c03",
+    "ten": "Căn bậc hai và căn bậc ba"
+  },
+
+  "bai": {
+    "so": "10",
+    "ten": "Căn bậc ba và căn thức bậc ba"
+  },
+
+  "muc": [
+    {
+    "id": "m01",
+    "ten": "Căn bậc ba",
+    "khai_niem": [
+        {
+      "id": "kn01",
+      "ten": "Căn bậc ba của một số",
+      "noi_dung": "Căn bậc ba của số thực a là số thực x thỏa mãn x³ = a."
+        },
+        {
+      "id": "kn02",
+      "ten": "Kí hiệu căn bậc ba",
+      "noi_dung": "Mỗi số a đều có duy nhất một căn bậc ba. Căn bậc ba của số a được kí hiệu là ∛a. Trong kí hiệu ∛a, số 3 được gọi là chỉ số của căn. Phép tìm căn bậc ba của một số gọi là phép khai căn bậc ba."
+        }
+    ],
+    "tinh_chat": [
+        {
+      "id": "tc01",
+      "ten": "Lập phương của căn bậc ba",
+      "noi_dung": "Từ định nghĩa căn bậc ba, ta có (∛a)³ = ∛(a³) = a với mọi số thực a."
+        }
+    ],
+    "cong_thuc": [],
+    "ky_nang": [],
+    "dang_bai": []
+    },
+    {
+    "id": "m02",
+    "ten": "Căn thức bậc ba",
+    "khai_niem": [
+        {
+      "id": "kn01",
+      "ten": "Căn thức bậc ba",
+      "noi_dung": "Căn thức bậc ba là biểu thức có dạng ∛A, trong đó A là một biểu thức đại số."
+        }
+    ],
+    "tinh_chat": [
+        {
+      "id": "tc01",
+      "ten": "Lập phương của căn thức bậc ba",
+      "noi_dung": "Tương tự căn bậc ba của một số, ta cũng có (∛A)³ = ∛(A³) = A (A là một biểu thức)."
+        }
+    ],
+    "cong_thuc": [],
+    "ky_nang": [
+        {
+      "id": "knang01",
+      "ten": "Tính giá trị của căn thức bậc ba",
+      "noi_dung": "Để tính giá trị của ∛A tại những giá trị cho trước của biến, ta thay các giá trị cho trước của biến vào căn thức rồi tính giá trị của biểu thức số nhận được."
+        }
+    ],
+    "dang_bai": []
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "c03_b08",
+  "mon": "Toán",
+  "lop": 9,
+
+  "chuong": {
+    "id": "c03",
+    "ten": "Căn bậc hai và căn bậc ba"
+  },
+
+  "bai": {
+    "so": "08",
+    "ten": "Khai căn bậc hai với phép nhân và phép chia"
+  },
+
+  "muc": [
+    {
+  "id": "m01",
+  "ten": "Khai căn bậc hai và phép nhân",
+  "khai_niem": [],
+  "tinh_chat": [
+    {
+      "id": "tc01",
+      "ten": "Khai căn bậc hai của một tích",
+      "noi_dung": "Với A, B là các biểu thức không âm, ta có: √A · √B = √(AB)."
+    },
+    {
+      "id": "tc02",
+      "ten": "Khai căn bậc hai của tích nhiều biểu thức",
+      "noi_dung": "Phép nhân có thể mở rộng cho nhiều biểu thức không âm: √A · √B · √C = √(ABC) (với A ≥ 0, B ≥ 0, C ≥ 0)."
+    },
+    {
+      "id": "tc03",
+      "ten": "Căn bậc hai của tích các bình phương",
+      "noi_dung": "Nếu A ≥ 0, B ≥ 0, C ≥ 0 thì √(A²B²C²) = ABC."
+    }
+  ],
+  "cong_thuc": [],
+  "ky_nang": [],
+  "dang_bai": []
+    },
+    {
+  "id": "m02",
+  "ten": "Khai căn bậc hai và phép chia",
+  "khai_niem": [],
+  "tinh_chat": [
+    {
+      "id": "tc01",
+      "ten": "Khai căn bậc hai của một thương",
+      "noi_dung": "Nếu A, B là các biểu thức với A ≥ 0, B > 0 thì √A / √B = √(A/B)."
+    }
+  ],
+  "cong_thuc": [],
+  "ky_nang": [],
+  "dang_bai": []
+    }
+  ]
+}

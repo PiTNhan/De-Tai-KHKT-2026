@@ -1,0 +1,121 @@
+{
+  "id": "c05_b13",
+  "mon": "Toán",
+  "lop": 9,
+
+  "chuong": {
+    "id": "c05",
+    "ten": "Đường tròn"
+  },
+
+  "bai": {
+    "so": "13",
+    "ten": "Mở đầu về đường tròn"
+  },
+
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Đường tròn",
+
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Khái niệm đường tròn",
+          "noi_dung": "Đường tròn tâm O bán kính R (R > 0), kí hiệu là (O; R), là hình gồm tất cả các điểm cách điểm O một khoảng bằng R.\nKhi không cần để ý đến bán kính ta kí hiệu đường tròn tâm O là (O).",
+          "hinh_ve": {
+                "duong_dan": "images/Duongtron.png",
+                "mo_ta": "Đường tròn tâm O, OA là bán kính đường tròn"
+          }
+        },
+        {
+            "id": "kn02",
+            "ten": "Khái niệm điểm thuộc đường tròn",
+            "noi_dung": "Nếu A là một điểm của đường tròn (O) thì ta viết A ∈ (O). Khi đó, ta còn nói đường tròn (O) đi qua điểm A, hay điểm A nằm trên đường tròn (O)."
+        },
+        {
+        "id": "kn01",
+        "ten": "Đường tròn có đường kính PQ",
+        "noi_dung": "Đoạn PQ là một đường kính của đường tròn (I). Do đó (I) còn gọi là đường tròn đường kính PQ."
+        }   
+      ],
+
+      "tinh_chat": [
+        {
+        "id": "tc01",
+        "ten": "Vị trí của điểm đối với đường tròn",
+        "noi_dung": "Điểm M nằm trên đường tròn (O; R) nếu OM = R.\nĐiểm M nằm trong đường tròn (O; R) nếu OM < R.\nĐiểm M nằm ngoài đường tròn (O; R) nếu OM > R.",
+        "hinh_ve": {
+                "duong_dan": "images/Vitricuadiemdoivoiduongtron.png",
+                "mo_ta": "Hình a) Điểm M nằm trên đường tròn (O); Hình b) Điểm M nằm bên trong đường tròn (O); Hình c) Điểm M nằm bên ngoài đường tròn (O)."
+          }
+    }   
+      ],
+      "cong_thuc": [],
+      "ky_nang": [],
+      "dang_bai": []
+    },
+    {
+  "id": "m02",
+  "ten": "Tính đối xứng của đường tròn",
+  "khai_niem": [
+        {
+        "id": "kn01",
+        "ten": "Đối xứng tâm",
+        "noi_dung": "Hai điểm M và M’ gọi là đối xứng với nhau qua điểm I (hay qua tâm I) nếu I là trung điểm của đoạn thẳng MM’.",
+        "hinh_ve": {
+                "duong_dan": "images/Hinh53a.png",
+                "mo_ta": "Điểm I là trung điểm của đoạn thẳng MM'."
+          }
+        },
+        {
+        "id": "kn02",
+        "ten": "Đối xứng trục",
+        "noi_dung": "Hai điểm M và M’ gọi là đối xứng với nhau qua đường thẳng d (hay qua trục d) nếu d là đường trung trực của đoạn thẳng MM’.",
+        "hinh_ve": {
+                "duong_dan": "images/Hinh53a.png",
+                "mo_ta": "Đường thẳng d là đường trung trực của đoạn thẳng MM'."
+          }
+        }
+  ],
+  "tinh_chat": [
+        {
+        "id": "tc01",
+        "ten": "Tính đối xứng tâm trong hình bình hành",
+        "noi_dung": "Nếu O là giao điểm hai đường chéo của hình bình hành ABCD thì OA = OC nên A và C đối xứng với nhau qua O. Tương tự, B và D đối xứng với nhau qua O.",
+        "hinh_ve": {
+                "duong_dan": "images/Hinh53a.png",
+                "mo_ta": "Hai đường chéo AC và BD cắt nhau tại trung điểm O của mỗi đường."
+          }
+        },
+        {
+        "id": "tc02",
+        "ten": "Tính đối xứng trục trong tam giác cân",
+        "noi_dung": "Nếu AH là đường cao trong tam giác ABC cân tại A thì AH cũng là đường trung trực của BC, nên B và C đối xứng với nhau qua AH.",
+        "hinh_ve": {
+                "duong_dan": "images/Hinh53a.png",
+                "mo_ta": "Tam giác ABC cân tại A có đường cao AH vuông góc với BC tại H."
+          }
+        }  ,
+        {
+        "id": "tc03",
+        "ten": "Tâm đối xứng của đường tròn",
+        "noi_dung": "Đường tròn là hình có tâm đối xứng; tâm của đường tròn là tâm đối xứng của nó."
+        },
+        {
+        "id": "tc04",
+        "ten": "Trục đối xứng của đường tròn",
+        "noi_dung": "Đường tròn là hình có trục đối xứng; mỗi đường thẳng qua tâm của đường tròn là một trục đối xứng của nó."
+        },
+        {
+        "id": "tc05",
+        "ten": "Số lượng tâm và trục đối xứng của đường tròn",
+        "noi_dung": "Đường tròn có một tâm đối xứng, nhưng có vô số trục đối xứng."
+        }
+    ],
+    "cong_thuc": [],
+    "ky_nang": [],
+    "dang_bai": []
+    }
+  ]
+}

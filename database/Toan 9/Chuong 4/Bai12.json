@@ -1,0 +1,72 @@
+{
+  "id": "c04_b12",
+  "mon": "Toán",
+  "lop": 9,
+
+  "chuong": {
+    "id": "c04",
+    "ten": "Hệ thức lượng trong tam giác vuông"
+  },
+
+  "bai": {
+    "so": "12",
+    "ten": "Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng"
+  },
+
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Hệ thức giữa cạnh huyền và cạnh góc vuông",
+
+      "khai_niem": [
+        
+      ],
+
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Định lí 1",
+          "noi_dung": "Trong tam giác vuông, mỗi cạnh góc vuông bằng cạnh huyền nhân với sin góc đối hoặc nhân với côsin góc kề."
+        }
+      ],
+      "cong_thuc": [
+        {
+            "id": "ct01",
+            "ten": "Định lí 1",
+            "noi_dung": "b = a · sin B = a · cos C; c = a · sin C = a · cos B.",
+            "hinh_ve": {
+                "duong_dan": "images/hinh412.png",
+                "mo_ta": "Tam giác ABC vuông tại A. Gọi cạnh AB là c, cạnh AC là b và cạnh huyền BC là a"
+          }
+        }
+      ],
+      "ky_nang": [],
+      "dang_bai": []
+    },
+    {
+        "id": "m02",
+        "ten": "Hệ thức giữa hai cạnh góc vuông",
+        "khai_niem": [],
+        "tinh_chat": [
+            {
+          "id": "tc01",
+          "ten": "Định lí 2",
+          "noi_dung": "Trong tam giác vuông, mỗi cạnh góc vuông bằng cạnh góc vuông kia nhân với tang góc đối hoặc nhân với côtang góc kề."
+        }
+        ],
+        "cong_thuc": [
+            {
+            "id": "ct01",
+            "ten": "Định lí 2",
+            "noi_dung": "b = c · tan B = c · cot C; c = b · tan C = b · cot B.",
+            "hinh_ve": {
+                "duong_dan": "images/hinh416.png",
+                "mo_ta": "Tam giác ABC vuông tại A. Gọi cạnh AB là c, cạnh AC là b và cạnh huyền BC là a."
+          }
+        }
+        ],
+        "ky_nang": [],
+        "dang_bai": []
+    }
+  ]
+}

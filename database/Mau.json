@@ -1,0 +1,35 @@
+{
+  "id": "cXX_bXX",
+  "mon": "Toán",
+  "lop": 9,
+
+  "chuong": {
+    "id": "cXX",
+    "ten": ""
+  },
+
+  "bai": {
+    "so": "XX",
+    "ten": ""
+  },
+
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "",
+
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Tên khái niệm",
+          "noi_dung": "Nội dung khái niệm."
+        }
+      ],
+
+      "tinh_chat": [],
+      "cong_thuc": [],
+      "ky_nang": [],
+      "dang_bai": []
+    }
+  ]
+}

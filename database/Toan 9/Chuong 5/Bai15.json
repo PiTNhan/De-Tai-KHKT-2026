@@ -1,0 +1,79 @@
+{
+  "id": "c05_b15",
+  "mon": "Toán",
+  "lop": 9,
+
+  "chuong": {
+    "id": "c05",
+    "ten": "Đường tròn"
+  },
+
+  "bai": {
+    "so": "15",
+    "ten": "Độ dài của cung tròn. Diện tích hình quạt tròn và hình vành khuyên"
+  },
+
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Độ dài của cung tròn",
+
+      "khai_niem": [],
+      "tinh_chat": [],
+      "cong_thuc": [
+        {
+          "id": "ct01",
+          "ten": "Tính độ dài của cung tròn",
+          "noi_dung": ""
+        },
+        {
+          "id": "ct02",
+          "ten": "Tính độ dài l của cung n trên đường tròn (O;R)",
+          "noi_dung": ""
+        }
+      ],
+      "ky_nang": [],
+      "dang_bai": []
+    },
+    {
+        "id": "m02",
+        "ten": "Hình quạt tròn và hình vành khuyên",
+        "khai_niem": [
+            {
+            "id": "kn01",
+            "ten": "Hình quạt tròn",
+            "noi_dung": "Hình quạt tròn là phần hình tròn giới hạn bởi một cung tròn và hai bán kính đi qua hai đầu mút của cung đó",
+            "hinh_ve": {
+                "duong_dan": "images/Hinh515.png",
+                "mo_ta": "Đường tròn tâm O và hình quạt tròn OAB"
+            }
+            },
+            {
+            "id": "kn01",
+            "ten": "Hình vành khuyên",
+            "noi_dung": "Hình vành khuyên (còn gọi là hình vành khăn) là phần nằm giữa hai đường tròn cso cùng tâm và bán kính khác nhau (còn gọi là hai đường tròn đồng tâm)",
+            "hinh_ve": {
+                "duong_dan": "images/Hinh516.png",
+                "mo_ta": "Đường tròn tâm O bán kinh r và đường tròn tâm O bán kình R"
+            }
+            }
+        ],
+        "tinh_chat": [],
+        "cong_thuc": [
+            {
+            "id": "ct01",
+            "ten": "Diện tích hình quạt tròn",
+            "noi_dung": ""
+            },
+            {
+            "id": "ct02",
+            "ten" : "Diện tích hình vành khuyên",
+            "noi_dung": ""
+            }
+        ],
+        "ky_nang": [],
+        "dang_bai": []
+      
+    }
+  ]
+}

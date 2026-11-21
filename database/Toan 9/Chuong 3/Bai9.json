@@ -1,0 +1,99 @@
+{
+  "id": "c03_b09",
+  "mon": "Toán",
+  "lop": 9,
+
+  "chuong": {
+    "id": "c03",
+    "ten": "Căn bậc hai và căn bậc ba"
+  },
+
+  "bai": {
+    "so": "09",
+    "ten": "Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai "
+  },
+
+  "muc": [
+    {
+    "id": "m01",
+    "ten": "Đưa thừa số ra ngoài dấu căn",
+    "khai_niem": [],
+    "tinh_chat": [
+        {
+      "id": "tc01",
+      "ten": "Đưa thừa số ra ngoài dấu căn",
+      "noi_dung": "Nếu a là một số và b là một số không âm thì √(a² · b) = |a|√b."
+        }
+    ],
+    "cong_thuc": [],
+    "ky_nang": [
+        {
+      "id": "kyn02",
+      "ten": "Khử mẫu của biểu thức lấy căn",
+      "noi_dung": "Khi biểu thức dưới dấu căn có mẫu, có thể nhân cả tử và mẫu của biểu thức lấy căn với một số thích hợp để biến đổi thành biểu thức dưới dấu căn không còn mẫu, rồi đưa thừa số ra ngoài dấu căn."
+        }
+    ],
+    "dang_bai": []
+    },
+    {
+    "id": "m02",
+    "ten": "Đưa thừa số vào trong dấu căn",
+    "khai_niem": [],
+      "tinh_chat": [
+        {
+      "id": "tc01",
+      "ten": "Đưa thừa số không âm vào trong dấu căn",
+      "noi_dung": "Nếu a và b là hai số không âm thì a√b = √(a²b)."
+        },
+        {
+      "id": "tc02",
+      "ten": "Đưa thừa số âm vào trong dấu căn",
+      "noi_dung": "Nếu a là số âm và b là số không âm thì a√b = −√(a²b)."
+        }
+      ],
+      "cong_thuc": [],
+      "ky_nang": [],
+      "dang_bai": []
+    },
+    {
+    "id": "m03",
+    "ten": "Trục căn thức ở mẫu",
+    "khai_niem": [],
+    "tinh_chat": [],
+    "cong_thuc": [
+        {
+        "id": "ct01",
+        "ten": "Trục căn thức ở mẫu dạng căn bậc hai",
+        "noi_dung": "Với các biểu thức A, B và B > 0, ta có: A/√B = A√B/B."
+        },
+        {
+        "id": "ct02",
+        "ten": "Trục căn thức ở mẫu dạng căn của tổng hoặc hiệu",
+        "noi_dung": "Với các biểu thức A, B, C mà A ≥ 0, A ≠ B², ta có:\nC/√(A+B) = C(√A-B)/(A-B²);\nC/√(A-B) = C(√A+B)/(A-B²)."
+        },
+        { 
+        "id": "ct03",
+        "ten": "Trục căn thức ở mẫu dạng tổng hoặc hiệu hai căn thức",
+        "noi_dung": "Với các biểu thức A, B, C mà A ≥ 0, B ≥ 0, A ≠ B, ta có:\nC/(√A+√B) = C(√A-√B)/(A-B);\nC/(√A-√B) = C(√A+√B)/(A-B)."
+        }
+    ],
+    "ky_nang": [],
+    "dang_bai": []
+    },
+    {
+    "id": "m04",
+    "ten": "Rút gọn biểu thức chứa căn thức bậc hai",
+    "khai_niem": [],
+    "tinh_chat": [],
+    "cong_thuc": [],
+    "ky_nang": [
+        {
+        "id": "knang01",
+        "ten": "Rút gọn biểu thức chứa căn thức bậc hai",
+        "noi_dung": "Khi rút gọn biểu thức có chứa căn thức bậc hai, cần phối hợp các phép tính (cộng, trừ, nhân, chia) và các phép biến đổi đã học (đưa thừa số ra ngoài hoặc vào trong dấu căn; khử mẫu của biểu thức lấy căn; trục căn thức ở mẫu)."
+        }   
+    ],
+    "dang_bai": []
+    }
+  ]
+}
