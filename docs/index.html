@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyAI - Nền tảng ôn tập thông minh</title>
+    <meta name="description" content="StudyAI - Nền tảng AI hỗ trợ cá nhân hóa quá trình ôn tập cho học sinh khối 9.">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="code.js" defer></script>
+</head>
+
+<body>
+
+<div class="app">
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+            <span class="logo-icon">✦</span>
+            <span>StudyAI</span>
+            <button class="sidebar-toggle" id="sidebar-close" type="button" aria-label="Đóng menu">✕</button>
+        </div>
+
+        <div class="sidebar-menu">
+
+            <p class="menu-title">MENU CHÍNH</p>
+
+            <button class="nav-item active" data-page="home">
+                <span class="nav-icon">⌂</span>
+                <span class="nav-label">Trang chủ</span>
+            </button>
+
+            <button class="nav-item" data-page="analysis">
+                <span class="nav-icon">▤</span>
+                <span class="nav-label">Phân tích đề cương</span>
+            </button>
+
+            <button class="nav-item" data-page="search">
+                <span class="nav-icon">⌕</span>
+                <span class="nav-label">Tra cứu kiến thức</span>
+            </button>
+
+            <button class="nav-item" data-page="profile">
+                <span class="nav-icon">◈</span>
+                <span class="nav-label">Hồ sơ kiến thức</span>
+            </button>
+
+            <button class="nav-item" data-page="assessment">
+                <span class="nav-icon">✎</span>
+                <span class="nav-label">Đánh giá kiến thức</span>
+            </button>
+
+            <button class="nav-item" data-page="roadmap">
+                <span class="nav-icon">◎</span>
+                <span class="nav-label">Lộ trình học tập</span>
+            </button>
+
+            <p class="menu-title menu-title-gap">TÀI KHOẢN</p>
+
+            <button class="nav-item" data-page="auth" id="nav-auth">
+                <span class="nav-icon">⇥</span>
+                <span class="nav-label">Đăng nhập / Đăng ký</span>
+            </button>
+
+            <button class="nav-item" data-page="account" id="nav-account" hidden>
+                <span class="nav-icon">☺</span>
+                <span class="nav-label">Thông tin tài khoản</span>
+            </button>
+
+        </div>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-info">
+                <span>✦</span>
+                <div>
+                    <strong>StudyAI</strong>
+                    <small>Khối 9 · Toán &amp; KHTN</small>
+                </div>
+            </div>
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="header">
+
+            <div class="header-left">
+                <button class="mobile-menu-btn" id="sidebar-open" type="button" aria-label="Mở menu">☰</button>
+                <div>
+                    <h2 id="page-title">Trang chủ</h2>
+                    <p id="page-description">Không gian học tập thông minh của bạn.</p>
+                </div>
+            </div>
+
+            <div class="header-right">
+                <div class="user-avatar" id="header-avatar">H</div>
+                <div class="user-info">
+                    <strong id="header-user-name">Chưa đăng nhập</strong>
+                    <small id="header-user-code">Vui lòng đăng nhập hoặc đăng ký</small>
+                </div>
+                <button class="secondary-btn small-btn" id="header-auth-btn" type="button" data-go="auth">
+                    Đăng nhập
+                </button>
+                <button class="secondary-btn small-btn" id="header-logout-btn" type="button" hidden>
+                    Đăng xuất
+                </button>
+            </div>
+
+        </header>
+
+        <!-- 1. TRANG CHỦ -->
+        <section class="page active" id="home">
+
+            <div class="home-hero">
+                <div class="hero-content">
+                    <span class="hero-label">✦ AI EDUCATION PLATFORM</span>
+                    <h1>
+                        Ôn tập thông minh hơn,
+                        <span>theo cách của riêng bạn.</span>
+                    </h1>
+                    <p>
+                        StudyAI hỗ trợ phân tích đề cương, đối sánh kiến thức chuẩn SGK,
+                        đánh giá năng lực ban đầu và xây dựng lộ trình ôn tập cá nhân hóa cho học sinh lớp 9.
+                    </p>
+                    <div class="hero-actions">
+                        <button class="hero-primary" data-go="analysis">
+                            Bắt đầu ôn tập →
+                        </button>
+                        <button class="hero-secondary" data-go="search">
+                            Khám phá kiến thức
+                        </button>
+                        <button class="hero-secondary" data-go="auth" id="home-auth-cta">
+                            Đăng nhập tài khoản
+                        </button>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="ai-orbit">
+                        <div class="orbit-circle"></div>
+                        <div class="ai-center">
+                            <span>✦</span>
+                            <strong>AI</strong>
+                            <small>STUDY ASSISTANT</small>
+                        </div>
+                        <div class="orbit-item orbit-one">▤</div>
+                        <div class="orbit-item orbit-two">✧</div>
+                        <div class="orbit-item orbit-three">◎</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="home-section">
+                <div class="section-heading">
+                    <span class="section-label">KHÁM PHÁ HỆ THỐNG</span>
+                    <h2>Công cụ học tập thông minh</h2>
+                    <p>Quy trình khép kín từ đề cương đến lộ trình cá nhân hóa.</p>
+                </div>
+
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="card-icon blue-icon">▤</div>
+                        <span class="card-tag">AI ANALYSIS</span>
+                        <h3>Phân tích đề cương</h3>
+                        <p>Tải đề cương PDF/DOCX, lọc đúng môn Toán hoặc KHTN và xem chi tiết từng kiến thức.</p>
+                        <button class="card-link" data-go="analysis">Phân tích ngay →</button>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="card-icon purple-icon">⌕</div>
+                        <span class="card-tag">KNOWLEDGE BASE</span>
+                        <h3>Tra cứu kiến thức</h3>
+                        <p>Tìm kiếm nhiều từ khóa hoặc duyệt bài học Toán 9 với công thức và hình ảnh minh họa.</p>
+                        <button class="card-link" data-go="search">Tra cứu ngay →</button>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="card-icon green-icon">◎</div>
+                        <span class="card-tag">PERSONALIZED LEARNING</span>
+                        <h3>Đánh giá &amp; Lộ trình</h3>
+                        <p>Đánh giá năng lực ban đầu, cập nhật hồ sơ và tạo lộ trình ôn tập theo lịch rảnh.</p>
+                        <button class="card-link" data-go="roadmap">Xem lộ trình →</button>
+                    </div>
+                </div>
+            </div>
+
+            <footer class="home-footer">
+                <div class="footer-logo">✦ StudyAI</div>
+                <p>Nền tảng AI hỗ trợ cá nhân hóa quá trình ôn tập cho học sinh khối 9.</p>
+                <small>StudyAI © 2026</small>
+            </footer>
+
+        </section>
+
+        <!-- 2. ĐĂNG KÝ VÀ ĐĂNG NHẬP -->
+        <section class="page" id="auth">
+
+            <div class="page-intro">
+                <span class="section-label">STUDENT ACCOUNT</span>
+                <h1>Đăng nhập &amp; Đăng ký học sinh</h1>
+                <p>Hệ thống tự động tạo mã học sinh duy nhất khi đăng ký và lưu toàn bộ dữ liệu ôn tập theo tài khoản.</p>
+            </div>
+
+            <div class="content-card auth-card">
+                <div class="tab-bar">
+                    <button class="tab-btn active" type="button" data-auth-tab="login">Đăng nhập</button>
+                    <button class="tab-btn" type="button" data-auth-tab="register">Đăng ký mới</button>
+                </div>
+
+                <form id="login-form" class="auth-form">
+                    <div class="form-group">
+                        <label for="login-username">Tên đăng nhập</label>
+                        <input type="text" id="login-username" placeholder="Ví dụ: minh_anh_9a" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">Mật khẩu</label>
+                        <input type="password" id="login-password" placeholder="Nhập mật khẩu" required>
+                    </div>
+                    <button class="primary-btn" type="submit" id="login-submit">Đăng nhập →</button>
+                </form>
+
+                <form id="register-form" class="auth-form" hidden>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="reg-fullname">Họ và tên học sinh</label>
+                            <input type="text" id="reg-fullname" placeholder="Ví dụ: Nguyễn Minh Anh" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="reg-grade">Lớp</label>
+                            <select id="reg-grade">
+                                <option value="9">Lớp 9</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="reg-username">Tên đăng nhập</label>
+                            <input type="text" id="reg-username" placeholder="Tối thiểu 3 ký tự (chữ, số, ._-)" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="reg-password">Mật khẩu</label>
+                            <input type="password" id="reg-password" placeholder="Tối thiểu 4 ký tự" required>
+                        </div>
+                    </div>
+                    <button class="primary-btn" type="submit" id="register-submit">Tạo tài khoản &amp; Sinh mã học sinh →</button>
+                </form>
+
+                <div class="notice-area" id="auth-notice" role="status" aria-live="polite"></div>
+            </div>
+
+        </section>
+
+        <!-- 3. PHÂN TÍCH ĐỀ CƯƠNG -->
+        <section class="page" id="analysis">
+
+            <div class="page-intro">
+                <span class="section-label">AI DOCUMENT ANALYSIS</span>
+                <h1>Phân tích đề cương ôn tập</h1>
+                <p>Tải đề cương PDF hoặc DOCX để đối sánh kiến thức chuẩn SGK và lưu lịch sử theo tài khoản.</p>
+            </div>
+
+            <div class="content-card">
+                <h2>Tải đề cương của bạn</h2>
+                <p>Chọn file PDF hoặc DOCX, sau đó chọn đúng môn học.</p>
+
+                <label class="upload-area" for="file-input">
+                    <div class="upload-icon">↑</div>
+                    <h3>Chọn tài liệu để tải lên</h3>
+                    <p>Nhấn vào đây để chọn file từ máy tính.</p>
+                    <span class="upload-formats">Định dạng hỗ trợ: PDF, DOCX</span>
+                </label>
+
+                <input type="file" id="file-input" accept=".pdf,.docx" hidden>
+
+                <div class="selected-file" id="selected-file">Chưa có tài liệu được chọn.</div>
+
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="subject-select">Môn học</label>
+                        <select id="subject-select">
+                            <option value="Toán">Toán</option>
+                            <option value="KHTN">Khoa học tự nhiên (KHTN)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group" id="sub-subject-group" hidden>
+                        <label for="sub-subject-select">Phân môn KHTN (tùy chọn)</label>
+                        <select id="sub-subject-select">
+                            <option value="">Tất cả phân môn KHTN</option>
+                            <option value="Vật lí">Vật lí</option>
+                            <option value="Hóa học">Hóa học</option>
+                            <option value="Sinh học">Sinh học</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="grade-select">Lớp</label>
+                        <select id="grade-select">
+                            <option value="9">Lớp 9</option>
+                        </select>
+                    </div>
+                </div>
+
+                <p class="form-note">
+                    Thông tin môn học đã chọn sẽ được gửi kèm tài liệu để lọc đúng phạm vi kiến thức.
+                </p>
+
+                <button class="primary-btn" id="analyze-button" disabled>Bắt đầu phân tích →</button>
+
+                <div class="notice-area" id="analysis-notice" role="status" aria-live="polite"></div>
+
+                <section class="analysis-results" id="analysis-results" hidden>
+                    <div class="result-heading">
+                        <span class="section-label">AI ANALYSIS RESULTS</span>
+                        <h2>Kết quả phân tích đề cương</h2>
+                        <div class="action-row" id="analysis-next-actions">
+                            <button class="primary-btn" type="button" id="btn-go-assessment-from-outline">
+                                Tạo bài đánh giá ban đầu từ đề cương →
+                            </button>
+                            <button class="secondary-btn" type="button" id="btn-go-roadmap-from-outline">
+                                Lập lộ trình từ đề cương →
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="result-meta" id="result-meta"></div>
+                    <div class="ai-context-box" id="result-ai-context" hidden></div>
+
+                    <div class="result-block">
+                        <h3>Kiến thức đối sánh đạt ngưỡng (<span id="count-matched">0</span>)</h3>
+                        <div class="knowledge-card-grid" id="matched-knowledge-cards"></div>
+                    </div>
+
+                    <div class="result-block">
+                        <h3>Kiến thức cần xác minh thêm (<span id="count-verify">0</span>)</h3>
+                        <div class="knowledge-card-grid" id="verify-knowledge-cards"></div>
+                    </div>
+
+                    <details class="result-block">
+                        <summary>Nội dung văn bản đã trích xuất</summary>
+                        <pre id="result-text"></pre>
+                    </details>
+                </section>
+            </div>
+
+            <div class="content-card section-gap">
+                <div class="card-header-row">
+                    <div>
+                        <h2>Lịch sử phân tích đề cương đã lưu</h2>
+                        <p>Tự động khôi phục các đề cương đã phân tích thuộc tài khoản của bạn.</p>
+                    </div>
+                    <button class="secondary-btn small-btn" type="button" id="refresh-analysis-history">Tải lại</button>
+                </div>
+                <div id="analysis-history-list" class="history-list"></div>
+            </div>
+
+        </section>
+
+        <!-- 4. TRA CỨU KIẾN THỨC -->
+        <section class="page" id="search">
+
+            <div class="page-intro">
+                <span class="section-label">KNOWLEDGE BASE</span>
+                <h1>Tra cứu &amp; Học kiến thức</h1>
+                <p>Tìm kiếm nhiều từ khóa hoặc duyệt đầy đủ từng bài học Toán 9 với công thức và hình ảnh minh họa.</p>
+            </div>
+
+            <div class="content-card">
+                <div class="tab-bar">
+                    <button class="tab-btn active" type="button" data-search-tab="keyword">Tìm kiếm nhiều từ khóa</button>
+                    <button class="tab-btn" type="button" data-search-tab="lessons">Duyệt bài học Toán 9</button>
+                </div>
+
+                <div id="search-tab-keyword">
+                    <form id="search-form">
+                        <div class="form-grid search-filter-grid">
+                            <div class="form-group">
+                                <label for="search-mon-filter">Lọc môn học</label>
+                                <select id="search-mon-filter">
+                                    <option value="">Tất cả môn</option>
+                                    <option value="Toán">Toán</option>
+                                    <option value="KHTN">KHTN</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="search-phan-mon-filter">Phân môn KHTN</label>
+                                <select id="search-phan-mon-filter">
+                                    <option value="">Tất cả phân môn</option>
+                                    <option value="Vật lí">Vật lí</option>
+                                    <option value="Hóa học">Hóa học</option>
+                                    <option value="Sinh học">Sinh học</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="search-wrapper">
+                            <input
+                                type="text"
+                                id="search-input"
+                                placeholder="Nhập 1 hoặc nhiều từ khóa/cụm từ (ví dụ: phương trình bậc hai, công thức nghiệm)..."
+                                required
+                            >
+                            <button class="primary-btn" type="submit" id="search-button">Tìm kiếm</button>
+                        </div>
+                    </form>
+
+                    <div class="notice-area" id="search-notice" role="status" aria-live="polite"></div>
+                    <div class="search-results" id="search-results"></div>
+
+                    <div class="search-empty" id="search-empty">
+                        <div class="empty-icon">⌕</div>
+                        <h3>Sẵn sàng tra cứu kiến thức</h3>
+                        <p>Hỗ trợ tìm nhiều từ khóa hoặc cụm từ ngăn cách bởi dấu phẩy hoặc khoảng trắng.</p>
+                    </div>
+                </div>
+
+                <div id="search-tab-lessons" hidden>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="lesson-select">Chọn bài học Toán 9</label>
+                            <select id="lesson-select">
+                                <option value="">-- Đang tải danh sách bài học --</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="notice-area" id="lesson-notice" role="status" aria-live="polite"></div>
+                    <div id="lesson-detail-container" class="lesson-detail-container"></div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- 5. HỒ SƠ KIẾN THỨC -->
+        <section class="page" id="profile">
+
+            <div class="page-intro">
+                <span class="section-label">KNOWLEDGE PROFILE</span>
+                <h1>Hồ sơ kiến thức cá nhân</h1>
+                <p>Theo dõi mức độ nắm vững từng kiến thức và lịch sử làm bài của tài khoản hiện tại.</p>
+            </div>
+
+            <div class="content-card">
+                <div class="card-header-row">
+                    <div>
+                        <h2>Tổng quan năng lực</h2>
+                        <p id="profile-student-label">Dữ liệu tự động tải theo mã học sinh đang đăng nhập.</p>
+                    </div>
+                    <button class="secondary-btn small-btn" type="button" id="refresh-profile-btn">Làm mới hồ sơ</button>
+                </div>
+
+                <div class="notice-area" id="profile-notice" role="status" aria-live="polite"></div>
+                <div class="stats-grid" id="profile-stats-grid"></div>
+
+                <div class="form-grid section-gap">
+                    <div class="form-group">
+                        <label for="profile-status-filter">Lọc trạng thái</label>
+                        <select id="profile-status-filter">
+                            <option value="all">Tất cả trạng thái</option>
+                            <option value="chua_nam_vung">Chưa nắm vững</option>
+                            <option value="dang_cung_co">Đang củng cố</option>
+                            <option value="da_nam_vung">Đã nắm vững</option>
+                            <option value="chua_du_du_lieu">Chưa đủ dữ liệu</option>
+                            <option value="chua_danh_gia">Chưa đánh giá</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="profile-mon-filter">Lọc môn học</label>
+                        <select id="profile-mon-filter">
+                            <option value="">Tất cả</option>
+                            <option value="Toán">Toán</option>
+                            <option value="KHTN">KHTN</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="profile-knowledge-list" class="knowledge-card-grid"></div>
+            </div>
+
+            <div class="content-card section-gap">
+                <h2>Lịch sử kiểm tra gần đây</h2>
+                <div id="profile-exam-history" class="history-list"></div>
+            </div>
+
+        </section>
+
+        <!-- 6. ĐÁNH GIÁ KIẾN THỨC -->
+        <section class="page" id="assessment">
+
+            <div class="page-intro">
+                <span class="section-label">INITIAL ASSESSMENT</span>
+                <h1>Đánh giá kiến thức</h1>
+                <p>Thực hiện đánh giá năng lực ban đầu theo đề cương hoặc làm bài kiểm tra luyện tập để cập nhật hồ sơ.</p>
+            </div>
+
+            <div class="content-card">
+                <div class="tab-bar">
+                    <button class="tab-btn active" type="button" data-assess-tab="initial">Đánh giá ban đầu theo đề cương</button>
+                    <button class="tab-btn" type="button" data-assess-tab="practice">Luyện tập theo môn</button>
+                </div>
+
+                <div id="assess-panel-initial">
+                    <p id="assess-outline-summary" class="form-note">
+                        Chưa có đề cương nào được chọn. Hãy phân tích đề cương trước hoặc tải lại lịch sử đề cương.
+                    </p>
+                    <button class="primary-btn" type="button" id="btn-create-initial-assessment">
+                        Tạo bài đánh giá năng lực ban đầu →
+                    </button>
+                </div>
+
+                <div id="assess-panel-practice" hidden>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="practice-mon">Môn học</label>
+                            <select id="practice-mon">
+                                <option value="">Tất cả</option>
+                                <option value="Toán">Toán</option>
+                                <option value="KHTN">KHTN</option>
+                                <option value="Vật lí">Vật lí</option>
+                                <option value="Hóa học">Hóa học</option>
+                                <option value="Sinh học">Sinh học</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="practice-count">Số câu hỏi</label>
+                            <input type="number" id="practice-count" min="1" max="30" value="5">
+                        </div>
+                    </div>
+                    <button class="primary-btn" type="button" id="btn-create-practice-exam">
+                        Tạo bài kiểm tra luyện tập →
+                    </button>
+                </div>
+
+                <div class="notice-area" id="assessment-notice" role="status" aria-live="polite"></div>
+                <div id="assessment-coverage-box" class="result-block" hidden></div>
+                <form id="assessment-exam-form" class="exam-container" hidden></form>
+                <div id="assessment-result-box" class="result-block" hidden></div>
+            </div>
+
+        </section>
+
+        <!-- 7. LỘ TRÌNH ÔN TẬP -->
+        <section class="page" id="roadmap">
+
+            <div class="page-intro">
+                <span class="section-label">PERSONALIZED LEARNING</span>
+                <h1>Lộ trình ôn tập cá nhân hóa</h1>
+                <p>Lập kế hoạch theo hồ sơ kiến thức, ngày thi, quỹ thời gian và theo dõi tiến độ từng ngày.</p>
+            </div>
+
+            <div class="content-card">
+                <h2>Thiết lập lịch ôn tập</h2>
+                <form id="roadmap-form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="roadmap-mon">Môn ôn tập</label>
+                            <select id="roadmap-mon">
+                                <option value="Toán">Toán</option>
+                                <option value="KHTN">KHTN</option>
+                            </select>
+                        </div>
+                        <div class="form-group" id="roadmap-phan-mon-group" hidden>
+                            <label for="roadmap-phan-mon">Phân môn KHTN</label>
+                            <select id="roadmap-phan-mon">
+                                <option value="">Tất cả phân môn</option>
+                                <option value="Vật lí">Vật lí</option>
+                                <option value="Hóa học">Hóa học</option>
+                                <option value="Sinh học">Sinh học</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="roadmap-exam-date">Ngày thi</label>
+                            <input type="date" id="roadmap-exam-date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="roadmap-minutes">Số phút học mỗi ngày</label>
+                            <input type="number" id="roadmap-minutes" min="15" max="600" value="60" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="roadmap-session-minutes">Thời lượng mỗi phiên (phút)</label>
+                            <input type="number" id="roadmap-session-minutes" min="10" max="180" value="30">
+                        </div>
+                    </div>
+
+                    <div class="form-group section-gap-sm">
+                        <label>Những thứ có thể học trong tuần</label>
+                        <div class="weekday-chips" id="roadmap-weekdays">
+                            <label class="chip-check"><input type="checkbox" value="thu_2" checked> Thứ 2</label>
+                            <label class="chip-check"><input type="checkbox" value="thu_3" checked> Thứ 3</label>
+                            <label class="chip-check"><input type="checkbox" value="thu_4"> Thứ 4</label>
+                            <label class="chip-check"><input type="checkbox" value="thu_5" checked> Thứ 5</label>
+                            <label class="chip-check"><input type="checkbox" value="thu_6" checked> Thứ 6</label>
+                            <label class="chip-check"><input type="checkbox" value="thu_7"> Thứ 7</label>
+                            <label class="chip-check"><input type="checkbox" value="chu_nhat" checked> Chủ nhật</label>
+                        </div>
+                    </div>
+
+                    <div class="action-row section-gap-sm">
+                        <button class="primary-btn" type="submit" id="btn-create-roadmap">Tạo lộ trình cá nhân hóa →</button>
+                        <button class="secondary-btn" type="button" id="btn-adjust-roadmap">Điều chỉnh lại sau kiểm tra</button>
+                        <button class="secondary-btn" type="button" id="btn-load-roadmap">Tải lộ trình hiện tại</button>
+                    </div>
+                </form>
+
+                <div class="notice-area" id="roadmap-notice" role="status" aria-live="polite"></div>
+            </div>
+
+            <div class="content-card section-gap" id="roadmap-detail-card">
+                <div class="roadmap-empty" id="roadmap-empty">
+                    <div class="empty-icon">✧</div>
+                    <h3>Chưa có lộ trình học tập cho môn đã chọn</h3>
+                    <p>Hãy tải đề cương hoặc điền lịch học ở trên để tạo lộ trình cá nhân hóa.</p>
+                </div>
+
+                <div id="roadmap-content" hidden>
+                    <div id="roadmap-summary-bar" class="stats-grid"></div>
+                    <div id="roadmap-ai-explanation" class="ai-context-box section-gap-sm"></div>
+                    <div class="result-block section-gap-sm">
+                        <h3>Lịch học chi tiết theo ngày</h3>
+                        <div id="roadmap-days-list" class="roadmap-days-list"></div>
+                    </div>
+                    <div class="result-block section-gap-sm">
+                        <h3>Thứ tự ưu tiên kiến thức</h3>
+                        <div id="roadmap-priority-list" class="knowledge-card-grid"></div>
+                    </div>
+                    <div class="result-block section-gap-sm" id="roadmap-unscheduled-block" hidden>
+                        <h3>Kiến thức chưa thể xếp lịch do thiếu thời gian</h3>
+                        <div id="roadmap-unscheduled-list" class="history-list"></div>
+                    </div>
+                    <details class="result-block section-gap-sm">
+                        <summary>Lịch sử các phiên bản lộ trình</summary>
+                        <div id="roadmap-history-list" class="history-list"></div>
+                    </details>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- 8. THÔNG TIN TÀI KHOẢN -->
+        <section class="page" id="account">
+
+            <div class="page-intro">
+                <span class="section-label">ACCOUNT PROFILE</span>
+                <h1>Thông tin tài khoản học sinh</h1>
+                <p>Mã học sinh được liên kết tự động với toàn bộ đề cương, bài đánh giá và lộ trình của bạn.</p>
+            </div>
+
+            <div class="content-card" id="account-info-card">
+                <div class="stats-grid" id="account-details-grid"></div>
+                <div class="action-row section-gap-sm">
+                    <button class="secondary-btn" type="button" id="account-logout-btn">Đăng xuất tài khoản</button>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<!-- Modal giải thích kiến thức bằng AI -->
+<div class="modal-backdrop" id="ai-modal" hidden>
+    <div class="modal-card">
+        <div class="card-header-row">
+            <h3 id="ai-modal-title">AI giải thích kiến thức</h3>
+            <button class="secondary-btn small-btn" type="button" id="ai-modal-close">Đóng</button>
+        </div>
+        <div id="ai-modal-body" class="modal-body"></div>
+    </div>
+</div>
+
+</body>
+</html>
