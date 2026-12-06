@@ -1,4 +1,4 @@
-const API_BASE_URL = "http://127.0.0.1:8000";
+const API_BASE_URL = "https://grateful-adaptation-hired-stated.trycloudflare.com";
 const TOKEN_STORAGE_KEY = "studyai_auth_token";
 
 const state = {
