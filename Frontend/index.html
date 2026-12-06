@@ -1,0 +1,669 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyAI - Nền tảng ôn tập thông minh</title>
+
+    <meta name="description"
+        content="StudyAI - Nền tảng AI hỗ trợ cá nhân hóa quá trình ôn tập cho học sinh khối 9.">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="code.js" defer></script>
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <span class="logo-icon">✦</span>
+                <span>StudyAI</span>
+            </div>
+
+            <div class="sidebar-menu">
+
+                <p class="menu-title">MENU CHÍNH</p>
+
+                <button class="nav-item active" data-page="home">
+                    <span class="nav-icon">⌂</span>
+                    <span class="nav-label">Trang chủ</span>
+                </button>
+
+                <button class="nav-item" data-page="analysis">
+                    <span class="nav-icon">▤</span>
+                    <span class="nav-label">Phân tích tài liệu</span>
+                </button>
+
+                <button class="nav-item" data-page="search">
+                    <span class="nav-icon">⌕</span>
+                    <span class="nav-label">Tra cứu kiến thức</span>
+                </button>
+
+                <button class="nav-item" data-page="roadmap">
+                    <span class="nav-icon">◎</span>
+                    <span class="nav-label">Lộ trình học tập</span>
+                </button>
+
+            </div>
+
+            <div class="sidebar-bottom">
+                <div class="sidebar-info">
+                    <span>✦</span>
+                    <div>
+                        <strong>StudyAI</strong>
+                        <small>AI Education Platform</small>
+                    </div>
+                </div>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- HEADER -->
+            <header class="header">
+
+                <div class="header-left">
+                    <h2 id="page-title">Trang chủ</h2>
+                    <p id="page-description">
+                        Không gian học tập thông minh của bạn.
+                    </p>
+                </div>
+
+                <div class="header-right">
+                    <div class="user-avatar">H</div>
+                    <div class="user-info">
+                        <strong>Học sinh</strong>
+                        <small>StudyAI User</small>
+                    </div>
+                </div>
+
+            </header>
+
+
+            <!-- ==========================
+                 TRANG CHỦ
+            =========================== -->
+
+            <section class="page active" id="home">
+
+                <!-- HERO -->
+                <div class="home-hero">
+
+                    <div class="hero-content">
+
+                        <span class="hero-label">
+                            ✦ AI EDUCATION PLATFORM
+                        </span>
+
+                        <h1>
+                            Ôn tập thông minh hơn,
+                            <span>theo cách của riêng bạn.</span>
+                        </h1>
+
+                        <p>
+                            StudyAI hỗ trợ phân tích tài liệu, đối sánh
+                            kiến thức và xây dựng định hướng ôn tập
+                            phù hợp với nhu cầu của từng học sinh.
+                        </p>
+
+                        <div class="hero-actions">
+
+                            <button class="hero-primary" data-go="analysis">
+                                Bắt đầu ôn tập
+                                <span>→</span>
+                            </button>
+
+                            <button class="hero-secondary" data-go="search">
+                                Khám phá kiến thức
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- MINH HỌA AI -->
+                    <div class="hero-visual">
+
+                        <div class="ai-orbit">
+
+                            <div class="orbit-circle"></div>
+
+                            <div class="ai-center">
+                                <span>✦</span>
+                                <strong>AI</strong>
+                                <small>STUDY ASSISTANT</small>
+                            </div>
+
+                            <div class="orbit-item orbit-one">▤</div>
+                            <div class="orbit-item orbit-two">✧</div>
+                            <div class="orbit-item orbit-three">◎</div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CHỨC NĂNG CHÍNH -->
+                <div class="home-section">
+
+                    <div class="section-heading">
+
+                        <div>
+                            <span class="section-label">
+                                KHÁM PHÁ HỆ THỐNG
+                            </span>
+
+                            <h2>Công cụ học tập thông minh</h2>
+
+                            <p>
+                                Những công cụ hỗ trợ quá trình ôn tập của bạn.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="feature-grid">
+
+                        <!-- CARD 1 -->
+                        <div class="feature-card">
+
+                            <div class="card-icon blue-icon">▤</div>
+
+                            <span class="card-tag">AI ANALYSIS</span>
+
+                            <h3>Phân tích tài liệu</h3>
+
+                            <p>
+                                Tải đề cương và tài liệu học tập để hệ thống
+                                phân tích, nhận diện kiến thức cần ôn tập.
+                            </p>
+
+                            <button class="card-link" data-go="analysis">
+                                Bắt đầu phân tích →
+                            </button>
+
+                        </div>
+
+
+                        <!-- CARD 2 -->
+                        <div class="feature-card">
+
+                            <div class="card-icon purple-icon">⌕</div>
+
+                            <span class="card-tag">KNOWLEDGE BASE</span>
+
+                            <h3>Tra cứu kiến thức</h3>
+
+                            <p>
+                                Tìm kiếm và tiếp cận hệ thống kiến thức
+                                được tổ chức theo môn học và bài học.
+                            </p>
+
+                            <button class="card-link" data-go="search">
+                                Khám phá kiến thức →
+                            </button>
+
+                        </div>
+
+
+                        <!-- CARD 3 -->
+                        <div class="feature-card">
+
+                            <div class="card-icon green-icon">◎</div>
+
+                            <span class="card-tag">PERSONALIZED LEARNING</span>
+
+                            <h3>Lộ trình học tập</h3>
+
+                            <p>
+                                Theo dõi định hướng và kế hoạch ôn tập
+                                dựa trên kết quả phân tích của hệ thống.
+                            </p>
+
+                            <button class="card-link" data-go="roadmap">
+                                Xem lộ trình →
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- QUY TRÌNH HOẠT ĐỘNG -->
+                <div class="home-section process-section">
+
+                    <div class="section-heading">
+
+                        <div>
+                            <span class="section-label">
+                                QUY TRÌNH HOẠT ĐỘNG
+                            </span>
+
+                            <h2>Ba bước để ôn tập thông minh</h2>
+
+                            <p>
+                                Quy trình hỗ trợ học tập của nền tảng StudyAI.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="process-grid">
+
+                        <div class="process-card">
+
+                            <div class="process-number">01</div>
+
+                            <div class="process-icon">▤</div>
+
+                            <h3>Tải tài liệu</h3>
+
+                            <p>
+                                Học sinh cung cấp đề cương hoặc tài liệu
+                                cần hỗ trợ ôn tập.
+                            </p>
+
+                        </div>
+
+
+                        <div class="process-card">
+
+                            <div class="process-number">02</div>
+
+                            <div class="process-icon">✧</div>
+
+                            <h3>AI phân tích</h3>
+
+                            <p>
+                                Hệ thống phân tích nội dung và đối sánh
+                                với cơ sở dữ liệu kiến thức.
+                            </p>
+
+                        </div>
+
+
+                        <div class="process-card">
+
+                            <div class="process-number">03</div>
+
+                            <div class="process-icon">◎</div>
+
+                            <h3>Cá nhân hóa ôn tập</h3>
+
+                            <p>
+                                Đề xuất định hướng và lộ trình ôn tập
+                                dựa trên kết quả phân tích.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- GIÁ TRỊ HỆ THỐNG -->
+                <div class="home-section">
+
+                    <div class="section-heading">
+
+                        <div>
+                            <span class="section-label">
+                                GIÁ TRỊ CỦA STUDYAI
+                            </span>
+
+                            <h2>Hỗ trợ học tập theo nhu cầu cá nhân</h2>
+
+                            <p>
+                                Kết hợp cơ sở dữ liệu kiến thức và
+                                công nghệ AI trong quá trình ôn tập.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="advantage-grid">
+
+                        <div class="advantage-item">
+
+                            <div class="advantage-icon">▤</div>
+
+                            <div>
+                                <h3>Cơ sở dữ liệu kiến thức</h3>
+
+                                <p>
+                                    Tổ chức kiến thức theo môn học,
+                                    chương và bài học.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="advantage-item">
+
+                            <div class="advantage-icon">⚙</div>
+
+                            <div>
+                                <h3>Phân tích và đối sánh</h3>
+
+                                <p>
+                                    Sử dụng các phương pháp xử lý
+                                    và đối sánh nội dung kiến thức.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="advantage-item">
+
+                            <div class="advantage-icon">◎</div>
+
+                            <div>
+                                <h3>Học tập cá nhân hóa</h3>
+
+                                <p>
+                                    Định hướng ôn tập dựa trên
+                                    kết quả phân tích của từng học sinh.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FOOTER -->
+                <footer class="home-footer">
+
+                    <div class="footer-logo">
+                        ✦ StudyAI
+                    </div>
+
+                    <p>
+                        Nền tảng AI hỗ trợ cá nhân hóa quá trình
+                        ôn tập cho học sinh khối 9.
+                    </p>
+
+                    <small>
+                        StudyAI © 2026 | Phiên bản thử nghiệm
+                    </small>
+
+                </footer>
+
+            </section>
+
+
+            <!-- ==========================
+                 TRANG PHÂN TÍCH TÀI LIỆU
+            =========================== -->
+
+            <section class="page" id="analysis">
+
+                <div class="page-intro">
+                    <span class="section-label">AI DOCUMENT ANALYSIS</span>
+
+                    <h1>Phân tích tài liệu học tập</h1>
+
+                    <p>
+                        Tải đề cương hoặc tài liệu để hệ thống
+                        hỗ trợ nhận diện và phân tích kiến thức.
+                    </p>
+                </div>
+
+
+                <div class="content-card">
+
+                    <h2>Tải tài liệu của bạn</h2>
+
+                    <p>
+                        Chọn tài liệu PDF hoặc DOCX từ thiết bị.
+                    </p>
+
+
+                    <label class="upload-area" for="file-input">
+
+                        <div class="upload-icon">↑</div>
+
+                        <h3>Chọn tài liệu để tải lên</h3>
+
+                        <p>
+                            Nhấn vào đây để chọn file từ máy tính.
+                        </p>
+
+                        <span class="upload-formats">
+                            Định dạng hỗ trợ: PDF, DOCX
+                        </span>
+
+                    </label>
+
+                    <input
+                        type="file"
+                        id="file-input"
+                        accept=".pdf,.docx"
+                        hidden
+                    >
+
+                    <div class="selected-file" id="selected-file">
+                        Chưa có tài liệu được chọn.
+                    </div>
+
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+
+                            <label for="subject-select">
+                                Môn học
+                            </label>
+
+                            <select id="subject-select">
+                                <option value="Toán">Toán</option>
+                                <option value="KHTN">Khoa học tự nhiên</option>
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="grade-select">
+                                Lớp
+                            </label>
+
+                            <select id="grade-select">
+                                <option value="9">Lớp 9</option>
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <button
+                        class="primary-btn"
+                        id="analyze-button"
+                        disabled
+                    >
+                        Bắt đầu phân tích →
+                    </button>
+
+                    <div
+                        class="notice-area"
+                        id="analysis-notice"
+                        aria-live="polite"
+                    ></div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ==========================
+                 TRANG TRA CỨU KIẾN THỨC
+            =========================== -->
+
+            <section class="page" id="search">
+
+                <div class="page-intro">
+
+                    <span class="section-label">KNOWLEDGE BASE</span>
+
+                    <h1>Tra cứu kiến thức</h1>
+
+                    <p>
+                        Tìm kiếm kiến thức trong cơ sở dữ liệu
+                        học tập của hệ thống.
+                    </p>
+
+                </div>
+
+
+                <div class="content-card">
+
+                    <h2>Bạn muốn tìm kiến thức gì?</h2>
+
+                    <p>
+                        Nhập nội dung cần tìm kiếm.
+                    </p>
+
+
+                    <form id="search-form">
+
+                        <div class="search-wrapper">
+
+                            <input
+                                type="text"
+                                id="search-input"
+                                placeholder="Ví dụ: Phương trình bậc nhất hai ẩn..."
+                            >
+
+                            <button
+                                class="primary-btn"
+                                type="submit"
+                            >
+                                Tìm kiếm
+                            </button>
+
+                        </div>
+
+                    </form>
+
+
+                    <div
+                        class="notice-area"
+                        id="search-notice"
+                        aria-live="polite"
+                    ></div>
+
+
+                    <div class="search-empty">
+
+                        <div class="empty-icon">⌕</div>
+
+                        <h3>Sẵn sàng tra cứu kiến thức</h3>
+
+                        <p>
+                            Kết quả tìm kiếm sẽ xuất hiện tại khu vực này
+                            sau khi kết nối với Backend.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ==========================
+                 TRANG LỘ TRÌNH HỌC TẬP
+            =========================== -->
+
+            <section class="page" id="roadmap">
+
+                <div class="page-intro">
+
+                    <span class="section-label">
+                        PERSONALIZED LEARNING
+                    </span>
+
+                    <h1>Lộ trình học tập cá nhân hóa</h1>
+
+                    <p>
+                        Theo dõi kế hoạch ôn tập được xây dựng
+                        dựa trên kết quả phân tích kiến thức.
+                    </p>
+
+                </div>
+
+
+                <div class="content-card">
+
+                    <div class="roadmap-header">
+
+                        <div>
+                            <h2>Lộ trình ôn tập của bạn</h2>
+
+                            <p>
+                                Kế hoạch học tập sẽ được cập nhật
+                                sau khi hệ thống có kết quả phân tích.
+                            </p>
+                        </div>
+
+                        <div class="roadmap-icon">◎</div>
+
+                    </div>
+
+
+                    <div class="roadmap-empty">
+
+                        <div class="empty-icon">✧</div>
+
+                        <h3>Chưa có lộ trình học tập</h3>
+
+                        <p>
+                            Hãy bắt đầu bằng việc tải tài liệu
+                            để hệ thống có dữ liệu phân tích.
+                        </p>
+
+                        <button
+                            class="primary-btn"
+                            data-go="analysis"
+                        >
+                            Phân tích tài liệu →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+        </main>
+
+    </div>
+
+</body>
+</html>
