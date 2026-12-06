@@ -510,10 +510,33 @@
                     </button>
 
                     <div
-                        class="notice-area"
-                        id="analysis-notice"
-                        aria-live="polite"
-                    ></div>
+    class="notice-area"
+    id="analysis-notice"
+    aria-live="polite"
+></div>
+
+<!-- KẾT QUẢ PHÂN TÍCH -->
+<section class="analysis-results" id="analysis-results" hidden>
+
+                        <div class="result-heading">
+                            <span class="section-label">AI ANALYSIS RESULTS</span>
+                            <h2>Kết quả phân tích tài liệu</h2>
+                            <p>Thông tin được trả về từ hệ thống Backend.</p>
+                        </div>
+
+    <div class="result-meta" id="result-meta"></div>
+
+    <div class="result-block">
+        <h3>Nội dung phân tích của AI</h3>
+        <pre id="result-analysis"></pre>
+    </div>
+
+    <details class="result-block">
+        <summary>Nội dung tài liệu đã trích xuất</summary>
+        <pre id="result-text"></pre>
+    </details>
+
+</section>
 
                 </div>
 
