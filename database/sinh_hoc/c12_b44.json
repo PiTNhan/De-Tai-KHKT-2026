@@ -1,0 +1,75 @@
+{
+  "id": "c12_b44",
+  "mon": "Sinh học",
+  "lop": 9,
+  "chuong": {
+    "id": "c12",
+    "ten": "Di truyền nhiễm sắc thể"
+  },
+  "bai": {
+    "so": "44",
+    "ten": "Nhiễm sắc thể giới tính và cơ chế xác định giới tính"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Nhiễm sắc thể thường và nhiễm sắc thể giới tính",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "NST thường và NST giới tính",
+          "noi_dung": "Bộ NST trong tế bào đa số sinh vật nhân thực gồm NST thường (nhiều cặp tương đồng, giống nhau giữa đực và cái, chứa gene quy định tính trạng thường) và NST giới tính (thường có một cặp tương đồng hoặc không tương đồng, khác nhau giữa đực và cái, chứa gene quy định giới tính và các gene khác). Ở người (2n=46): nam là 44A + XY, nữ là 44A + XX."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Cơ chế xác định giới tính",
+      "khai_niem": [],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [
+        {
+          "id": "cc01",
+          "ten": "Cơ chế xác định giới tính bằng NST giới tính",
+          "noi_dung": "Ở đa số loài giao phối, cơ chế xác định giới tính là sự phân li của cặp NST giới tính trong quá trình phát sinh giao tử và sự tổ hợp lại cặp NST giới tính trong thụ tinh (tỉ lệ lí thuyết 1 đực : 1 cái). Các hệ thống: XY ở đực, XX ở cái (người, thú, ruồi giấm); ZZ ở đực, ZW ở cái (chim, một số cá, côn trùng); ở một số ong và kiến xác định bằng mức bội thể (đực đơn bội n từ trứng không thụ tinh, cái lưỡng bội 2n từ trứng thụ tinh)."
+        }
+      ],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m03",
+      "ten": "Các yếu tố ảnh hưởng đến sự phân hoá giới tính",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Yếu tố môi trường trong và ngoài ảnh hưởng phân hoá giới tính",
+          "noi_dung": "- Môi trường trong cơ thể: hormone sinh dục tác động giai đoạn sớm có thể làm thay đổi giới tính dù cặp NST giới tính không đổi (ví dụ: methyltestosterone biến cá vàng cái thành đực). - Môi trường ngoài: nhiệt độ ấp trứng ở rắn, rùa (rùa xanh: < 28,5 °C nở thành đực; > 30,3 °C nở thành cái; 28,5–30,3 °C cho 50% đực : 50% cái); hun khói dưa chuột tăng hoa cái; ánh sáng yếu giảm hoa đực thầu dầu. Con người ứng dụng điều chỉnh tỉ lệ đực/cái ở vật nuôi phù hợp mục tiêu sản xuất."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    }
+  ]
+}

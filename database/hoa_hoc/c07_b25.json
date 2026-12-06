@@ -1,0 +1,57 @@
+{
+  "id": "c07_b25",
+  "mon": "Hóa học",
+  "lop": 9,
+  "chuong": {
+    "id": "c07",
+    "ten": "Giới thiệu về chất hữu cơ. Hydrocarbon và nguồn nhiên liệu"
+  },
+  "bai": {
+    "so": "25",
+    "ten": "Nguồn nhiên liệu"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Dầu mỏ, khí mỏ dầu và khí thiên nhiên",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Dầu mỏ, khí mỏ dầu và khí thiên nhiên",
+          "noi_dung": "Dầu mỏ là nhiên liệu hoá thạch trong vỏ Trái Đất, thành phần chính là các hydrocarbon. Mỏ dầu thường có 3 lớp: lớp khí ở trên (khí mỏ dầu/khí đồng hành, chứa chủ yếu methane khoảng 75%), lớp dầu lỏng ở giữa, lớp nước mặn ở dưới đáy. Khí thiên nhiên cũng là nhiên liệu hoá thạch dưới lòng đất, thành phần chủ yếu là methane (khoảng 95%)."
+        }
+      ],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Nhiên liệu",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Khái niệm và phân loại nhiên liệu",
+          "noi_dung": "Nhiên liệu là những chất cháy được, khi cháy toả nhiệt và phát sáng. Dựa trên trạng thái tồn tại chia thành nhiên liệu rắn (gỗ, than mỏ), nhiên liệu lỏng (xăng, dầu diesel, ethanol) và nhiên liệu khí (hydrogen, methane, propane, butane)."
+        }
+      ],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": [
+        {
+          "id": "ud01",
+          "ten": "Sử dụng nhiên liệu tiết kiệm, hiệu quả và an toàn",
+          "noi_dung": "Tắt thiết bị khi không sử dụng, ưu tiên phương tiện công cộng, bảo dưỡng xe thường xuyên. Tuân thủ nguyên tắc an toàn cháy nổ, bảo quản xăng trong bình chứa đúng tiêu chuẩn, đặt bình gas nơi thông thoáng xa nguồn nhiệt, không đốt than, gas trong không gian kín."
+        }
+      ]
+    }
+  ]
+}

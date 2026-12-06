@@ -1,0 +1,37 @@
+{
+    "version": 6,
+    "phuong_phap_tuong_dong": "BGE-M3",
+    "tong_so_kien_thuc": 504,
+    "tong_so_cau_hoi": 480,
+    "so_kien_thuc_bo_qua": 24,
+    "ty_le_tao_cau_hoi": 95.24,
+    "phan_bo_cau_hoi": {
+        "Toán - Không có phân môn": 123,
+        "KHTN - Vật lí": 119,
+        "KHTN - Hóa học": 162,
+        "KHTN - Sinh học": 76
+    },
+    "phan_bo_dang_cau_hoi": {
+        "dien_khuyet": 78,
+        "nhan_dien_noi_dung": 402
+    },
+    "phan_bo_pham_vi_phuong_an_nhieu": {
+        "cung_bai": 465,
+        "cung_muc": 839,
+        "cung_phan_mon": 22,
+        "cung_chuong": 114
+    },
+    "thong_ke_ly_do_bo_qua": {
+        "Thiếu tên hoặc nội dung kiến thức": 22,
+        "Câu hỏi trùng nội dung với câu hỏi đã tạo": 1,
+        "Tên kiến thức xuất hiện nhiều lần, không thể tạo câu hỏi không lộ đáp án": 1
+    },
+    "tong_cau_co_canh_bao": 480,
+    "kiem_tra_toan_bo": {
+        "so_cau_kiem_tra": 480,
+        "so_loi": 0,
+        "id_cau_hoi_trung": 0,
+        "id_kien_thuc_trung": 0
+    },
+    "trang_thai": "ban_nhap_can_kiem_duyet"
+}

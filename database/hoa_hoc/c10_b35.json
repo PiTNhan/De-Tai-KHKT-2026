@@ -1,0 +1,79 @@
+{
+  "id": "c10_b35",
+  "mon": "Hóa học",
+  "lop": 9,
+  "chuong": {
+    "id": "c10",
+    "ten": "Khai thác tài nguyên từ vỏ Trái Đất"
+  },
+  "bai": {
+    "so": "35",
+    "ten": "Khai thác nhiên liệu hoá thạch. Nguồn carbon. Chu trình carbon và sự ấm lên toàn cầu"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Khái niệm về nhiên liệu hoá thạch. Nguồn gốc hình thành khí methane",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Nhiên liệu hoá thạch và nguồn gốc khí methane",
+          "noi_dung": "Nhiên liệu hoá thạch là các loại nhiên liệu tự nhiên tạo thành từ quá trình phân huỷ các sinh vật bị chôn vùi cách đây hàng trăm triệu năm, chứa hàm lượng carbon cao; tồn tại ở thể rắn (than mỏ), lỏng (dầu mỏ) và khí (khí mỏ dầu, khí thiên nhiên, băng cháy). Khí methane hình thành tự nhiên qua biến đổi sinh học và địa chất, hoặc nhân tạo từ phân huỷ rác thải, nông nghiệp, tiêu hoá của gia súc, công nghiệp, chế biến dầu mỏ."
+        }
+      ],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Khai thác và sử dụng nhiên liệu hoá thạch",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Lợi ích, hạn chế và giải pháp hạn chế sử dụng nhiên liệu hoá thạch",
+          "noi_dung": "Lợi ích: trữ lượng lớn, dễ khai thác, vận chuyển, bảo quản, chi phí rẻ. Hạn chế: nguy cơ cạn kiệt; đốt cháy sinh khí thải (CO2, CO, oxide của lưu huỳnh, oxide của nitrogen,...) gây ô nhiễm môi trường và ảnh hưởng sức khoẻ. Giải pháp: sử dụng tiết kiệm; tăng cường phương tiện công cộng và xe điện; ưu tiên xăng pha ethanol, sinh khối, biodiesel,..."
+        }
+      ],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m03",
+      "ten": "Nguồn carbon trong tự nhiên",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Trạng thái tự nhiên của carbon",
+          "noi_dung": "Trong tự nhiên, carbon tồn tại ở dạng đơn chất (than chì, kim cương), dạng hợp chất vô cơ (carbon dioxide, muối carbonate,...) và hợp chất hữu cơ (hydrocarbon, carbohydrate, protein,...)."
+        },
+        {
+          "id": "kn02",
+          "ten": "Chu trình carbon trong tự nhiên và vai trò của carbon dioxide",
+          "noi_dung": "Chu trình carbon là sự chuyển hoá carbon thường xuyên, liên tục thành chu trình khép kín giữa khí quyển, đại dương, đất đai và hệ sinh thái. CO2 duy trì sự cân bằng carbon thông qua quá trình phát thải (hô hấp sinh vật, đốt cháy nhiên liệu hoá thạch, cháy rừng,...) và quá trình hấp thụ (quang hợp của cây xanh, hoà tan vào nước biển, sông, hồ)."
+        },
+        {
+          "id": "kn03",
+          "ten": "Nguyên nhân và hệ quả của hiệu ứng nhà kính, sự ấm lên toàn cầu",
+          "noi_dung": "Khí carbon dioxide và khí methane là các nguyên nhân chính gây ra hiệu ứng nhà kính làm Trái Đất nóng lên. Hệ quả: thời tiết cực đoan (bão lớn, lũ lụt, hạn hán); băng tan, nước biển dâng (gây lở đất, ngập lụt đồng bằng, xâm thực mặn); sự acid hoá nước biển; thảm thực vật co hẹp, sa mạc hoá, suy giảm đa dạng sinh học."
+        }
+      ],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    }
+  ]
+}

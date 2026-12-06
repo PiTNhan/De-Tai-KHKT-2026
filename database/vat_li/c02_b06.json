@@ -1,0 +1,100 @@
+{
+  "id": "c02_b06",
+  "mon": "Vật lí",
+  "lop": 9,
+  "chuong": {
+    "id": "c02",
+    "ten": "Ánh sáng"
+  },
+  "bai": {
+    "so": "06",
+    "ten": "Phản xạ toàn phần"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Sự truyền ánh sáng từ môi trường chiết suất lớn vào môi trường chiết suất nhỏ hơn",
+      "khai_niem": [],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm về phản xạ toàn phần",
+          "noi_dung": "Chiếu chùm sáng hẹp truyền từ bản bán trụ thuỷ tinh ra không khí, tăng dần góc tới i: khi i nhỏ thì độ sáng tia khúc xạ giảm dần, tia phản xạ tăng dần; khi i = i_th thì tia khúc xạ bắt đầu không nhìn thấy, tia phản xạ rất sáng; khi i > i_th thì không còn tia khúc xạ, tia phản xạ rất sáng."
+        }
+      ],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m02",
+      "ten": "Hiện tượng phản xạ toàn phần",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Góc tới hạn phản xạ toàn phần",
+          "noi_dung": "Khi n1 > n2, tăng góc tới i thì góc khúc xạ r tăng (r > i). Khi r bằng 90° thì i đạt giá trị i_th gọi là góc tới hạn phản xạ toàn phần. Khi i >= i_th thì không có tia khúc xạ, toàn bộ tia sáng bị phản xạ ở mặt phân cách."
+        }
+      ],
+      "dai_luong": [],
+      "dinh_luat": [
+        {
+          "id": "dlt01",
+          "ten": "Điều kiện để có phản xạ toàn phần",
+          "noi_dung": "1. Ánh sáng truyền từ môi trường có chiết suất n1 tới môi trường có chiết suất n2 với n1 > n2. 2. Góc tới lớn hơn hoặc bằng góc tới hạn: i >= i_th."
+        }
+      ],
+      "cong_thuc": [
+        {
+          "id": "ct01",
+          "ten": "Công thức tính góc tới hạn phản xạ toàn phần",
+          "noi_dung": "n1 sin i_th = n2 sin 90° => sin i_th = n2 / n1.",
+          "bieu_thuc": "sin(i_th) = n2 / n1"
+        }
+      ],
+      "hien_tuong": [
+        {
+          "id": "ht01",
+          "ten": "Hiện tượng phản xạ toàn phần",
+          "noi_dung": "Hiện tượng phản xạ toàn phần là hiện tượng phản xạ toàn bộ tia tới, xảy ra ở mặt phân cách giữa hai môi trường trong suốt."
+        }
+      ],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m03",
+      "ten": "Một số ứng dụng của hiện tượng phản xạ toàn phần",
+      "khai_niem": [],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [
+        {
+          "id": "ht01",
+          "ten": "Hiện tượng ảo ảnh",
+          "noi_dung": "Khi đi trên đường nhựa vào ngày nắng nóng, lớp không khí gần mặt đường nóng hơn có chiết suất nhỏ hơn lớp không khí trên cao. Tia sáng đi xiên từ trên xuống bị khúc xạ liên tiếp rồi phản xạ toàn phần hắt lên mắt, làm người quan sát thấy bóng mờ của vật thể như có lớp nước phản xạ ánh sáng."
+        }
+      ],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [
+        {
+          "id": "ud01",
+          "ten": "Cáp quang",
+          "noi_dung": "Cáp quang là bó sợi quang. Mỗi sợi quang có lõi bằng thuỷ tinh hoặc chất dẻo trong suốt có chiết suất n1 được bao quanh bởi lớp vỏ có chiết suất n2 nhỏ hơn n1. Tia sáng truyền trong lõi bị phản xạ toàn phần liên tiếp tại mặt tiếp xúc giữa lõi và lớp vỏ. Trong công nghệ thông tin, sợi quang được dùng để truyền dữ liệu."
+        }
+      ],
+      "bang_so_lieu": []
+    }
+  ]
+}

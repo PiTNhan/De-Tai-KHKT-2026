@@ -1,0 +1,71 @@
+{
+  "id": "c01_b02",
+  "mon": "Vật lí",
+  "lop": 9,
+  "chuong": {
+    "id": "c01",
+    "ten": "Năng lượng cơ học"
+  },
+  "bai": {
+    "so": "02",
+    "ten": "Động năng. Thế năng"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Động năng",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Động năng",
+          "noi_dung": "Năng lượng mà vật có được do chuyển động gọi là động năng. Động năng của vật phụ thuộc vào khối lượng và tốc độ của nó."
+        }
+      ],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [
+        {
+          "id": "ct01",
+          "ten": "Công thức tính động năng",
+          "noi_dung": "W_đ = 1/2 m v^2, trong đó m là khối lượng của vật (kg), v là tốc độ của vật (m/s), W_đ là động năng của vật (J).",
+          "bieu_thuc": "W_đ = (1/2) * m * v^2",
+          "don_vi": "J (jun)"
+        }
+      ],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m02",
+      "ten": "Thế năng",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Thế năng trọng trường",
+          "noi_dung": "Thế năng trọng trường (gọi tắt là thế năng) là năng lượng của một vật khi nó ở một độ cao nhất định so với mặt đất hoặc so với một vị trí được chọn làm gốc để tính độ cao. Giá trị của thế năng phụ thuộc vào gốc chọn để tính độ cao (gốc thế năng), thường chọn mặt đất làm gốc."
+        }
+      ],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [
+        {
+          "id": "ct01",
+          "ten": "Công thức tính thế năng trọng trường",
+          "noi_dung": "W_t = P h, trong đó P là trọng lượng của vật (N) với giá trị P = 10m (m là khối lượng, kg), h là độ cao của vật so với vị trí chọn làm gốc (m), W_t là thế năng trọng trường của vật (J).",
+          "bieu_thuc": "W_t = P * h",
+          "don_vi": "J (jun)"
+        }
+      ],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    }
+  ]
+}

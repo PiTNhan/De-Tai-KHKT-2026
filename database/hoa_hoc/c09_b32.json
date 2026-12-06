@@ -1,0 +1,128 @@
+{
+  "id": "c09_b32",
+  "mon": "Hóa học",
+  "lop": 9,
+  "chuong": {
+    "id": "c09",
+    "ten": "Lipid. Carbohydrate. Protein. Polymer"
+  },
+  "bai": {
+    "so": "32",
+    "ten": "Polymer"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Khái niệm, đặc điểm cấu tạo và phân loại",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Polymer, mắt xích và monomer",
+          "noi_dung": "Polymer là những chất có khối lượng phân tử rất lớn do nhiều đơn vị nhỏ (gọi là mắt xích) liên kết với nhau tạo nên. Các phân tử nhỏ kết hợp với nhau tạo nên polymer được gọi là monomer."
+        },
+        {
+          "id": "kn02",
+          "ten": "Đặc điểm cấu tạo mạch polymer",
+          "noi_dung": "Các mắt xích của polymer có thể nối với nhau thành mạch không phân nhánh (như amylose), mạch phân nhánh (như amylopectin, glycogen), hoặc mạng không gian (như nhựa bakelite, cao su lưu hoá)."
+        },
+        {
+          "id": "kn03",
+          "ten": "Phân loại polymer theo nguồn gốc",
+          "noi_dung": "Chia thành hai loại chính: Polymer thiên nhiên có sẵn trong tự nhiên (tinh bột, cellulose, protein, cao su thiên nhiên,...) và Polymer tổng hợp được tổng hợp bằng phương pháp hoá học (PE, PP,...)."
+        }
+      ],
+      "chat": [
+        {
+          "id": "ch01",
+          "ten": "Polyethylene (PE)",
+          "noi_dung": "Monomer: ethylene (CH2=CH2), mắt xích: –CH2–CH2–.",
+          "cong_thuc_hoa_hoc": "(C2H4)n",
+          "cong_thuc_cau_tao": "-(CH2–CH2)-n"
+        },
+        {
+          "id": "ch02",
+          "ten": "Polypropylene (PP)",
+          "noi_dung": "Monomer: propylene (CH2=CH–CH3), mắt xích: –CH2–CH(CH3)–.",
+          "cong_thuc_hoa_hoc": "(C3H6)n",
+          "cong_thuc_cau_tao": "-(CH2–CH(CH3))-n"
+        }
+      ],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Tính chất vật lí của polymer",
+      "khai_niem": [],
+      "chat": [],
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Tính chất vật lí chung của polymer",
+          "noi_dung": "Hầu hết polymer là những chất rắn, không bay hơi, không có nhiệt độ nóng chảy xác định (một số không nóng chảy) và không tan trong nước. Một số polymer tan được trong một số dung môi hữu cơ.",
+          "loai_tinh_chat": "Tính chất vật lí"
+        }
+      ],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m03",
+      "ten": "Một số vật liệu polymer phổ biến",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Chất dẻo",
+          "noi_dung": "Chất dẻo là loại vật liệu được chế tạo từ các polymer có tính dẻo (bị biến dạng khi chịu tác dụng của nhiệt, áp lực bên ngoài và vẫn giữ được sự biến dạng đó khi thôi tác dụng). Thành phần gồm polymer, chất độn, chất hoá dẻo, chất tạo màu,..."
+        },
+        {
+          "id": "kn02",
+          "ten": "Tơ",
+          "noi_dung": "Tơ là những vật liệu polymer có cấu tạo mạch không phân nhánh và có thể kéo dài thành sợi. Chia thành tơ thiên nhiên (tơ tằm, bông vải, len lông cừu,...) và tơ tổng hợp (tơ nylon, tơ polyester,...)."
+        },
+        {
+          "id": "kn03",
+          "ten": "Cao su",
+          "noi_dung": "Cao su là vật liệu polymer có tính đàn hồi (bị biến dạng khi bị tác dụng lực bên ngoài và trở lại trạng thái ban đầu khi lực thôi tác dụng). Gồm cao su thiên nhiên (từ mủ cây cao su) và cao su tổng hợp. Cao su có tính đàn hồi, không thấm nước, không thấm khí, chịu mài mòn, cách điện,..."
+        },
+        {
+          "id": "kn04",
+          "ten": "Vật liệu composite",
+          "noi_dung": "Vật liệu composite là vật liệu được tổ hợp từ hai hay nhiều vật liệu khác nhau, gồm vật liệu cốt (tăng cường tính cơ học, dạng sợi hoặc hạt) và vật liệu nền (có độ dẻo lớn, liên kết các vật liệu cốt với nhau)."
+        }
+      ],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m04",
+      "ten": "Ứng dụng của polyethylene và vấn đề ô nhiễm môi trường",
+      "khai_niem": [],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": [
+        {
+          "id": "ud01",
+          "ten": "Ứng dụng của polyethylene và nguyên tắc 5R",
+          "noi_dung": "Polyethylene (PE) dùng tạo túi đựng, màng bọc, chai lọ, ống nhựa, vỏ dây điện, đồ chơi trẻ em,... Việc sử dụng và thải bỏ không đúng cách PE và các polymer không phân huỷ sinh học gây ô nhiễm môi trường nghiêm trọng. Cần áp dụng nguyên tắc 5R: Đổi mới công nghệ (Renew), Từ chối (Refuse), Giảm thiểu (Reduce), Tái sử dụng (Reuse), Tái chế (Recycle)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "c01_b04",
+  "mon": "Vật lí",
+  "lop": 9,
+  "chuong": {
+    "id": "c01",
+    "ten": "Năng lượng cơ học"
+  },
+  "bai": {
+    "so": "04",
+    "ten": "Công và công suất"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Công",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Công cơ học",
+          "noi_dung": "Công cơ học thường được gọi tắt là công, đó là số đo phần năng lượng được truyền từ vật này qua vật khác trong tương tác giữa các vật."
+        }
+      ],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [
+        {
+          "id": "ct01",
+          "ten": "Công thức tính công",
+          "noi_dung": "Công A của một lực F không đổi làm vật dịch chuyển một quãng đường s theo hướng của lực: A = F s, trong đó F là lực tác dụng lên vật (N), s là quãng đường dịch chuyển theo hướng của lực (m). Đơn vị của công là jun, kí hiệu là J (1 J = 1 Nm). Các bội số: 1 kJ = 10^3 J, 1 MJ = 10^6 J; ngoài ra còn dùng BTU (1 BTU = 1055 J) và calo (1 cal = 4,186 J; 1 kcal = 1000 cal = 4186 J).",
+          "bieu_thuc": "A = F * s",
+          "don_vi": "J (jun)"
+        }
+      ],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m02",
+      "ten": "Công suất",
+      "khai_niem": [],
+      "dai_luong": [
+        {
+          "id": "dlg01",
+          "ten": "Công suất",
+          "noi_dung": "Đại lượng đặc trưng cho tốc độ thực hiện công được gọi là công suất. Đơn vị của công suất là oát (W): 1 W = 1 J / 1 s. Các bội của oát: 1 kW = 10^3 W, 1 MW = 10^6 W, 1 GW = 10^9 W. Đơn vị khác: Mã lực (1 HP = 746 W), BTU/h (1 BTU/h = 0,293 W).",
+          "ky_hieu": "P",
+          "don_vi": "W (oát)"
+        }
+      ],
+      "dinh_luat": [],
+      "cong_thuc": [
+        {
+          "id": "ct01",
+          "ten": "Công thức tính công suất",
+          "noi_dung": "Nếu trong thời gian t, công thực hiện là A thì công suất P = A / t, trong đó A là công thực hiện được (J), t là thời gian thực hiện công (s).",
+          "bieu_thuc": "P = A / t",
+          "don_vi": "W (oát)"
+        }
+      ],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": [
+        {
+          "id": "bsl01",
+          "ten": "Bảng 4.1. Một số giá trị công suất",
+          "noi_dung": "Ngựa: khoảng 700 W; Ô tô: 2.10^4 W – 3.10^5 W; Đầu máy xe lửa: 10^6 W – 3.10^6 W; Tên lửa: khoảng 2.10^7 W; Nhà máy thuỷ điện Hoà Bình: khoảng 5.10^9 W; Mặt Trời: khoảng 37.10^25 W."
+        }
+      ]
+    }
+  ]
+}

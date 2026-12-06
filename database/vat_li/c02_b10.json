@@ -1,0 +1,89 @@
+{
+  "id": "c02_b10",
+  "mon": "Vật lí",
+  "lop": 9,
+  "chuong": {
+    "id": "c02",
+    "ten": "Ánh sáng"
+  },
+  "bai": {
+    "so": "10",
+    "ten": "Kính lúp. Bài tập thấu kính"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Cấu tạo kính lúp",
+      "khai_niem": [],
+      "dai_luong": [
+        {
+          "id": "dlg01",
+          "ten": "Số bội giác của kính lúp",
+          "noi_dung": "Mỗi kính lúp có một số bội giác xác định, thường ghi ngay trên khung đỡ kính và kí hiệu 2×, 5×, 10×, 20×,... Sử dụng kính lúp có số bội giác càng lớn thì có thể quan sát được vật càng nhỏ.",
+          "ky_hieu": "G"
+        }
+      ],
+      "dinh_luat": [],
+      "cong_thuc": [
+        {
+          "id": "ct01",
+          "ten": "Công thức tính số bội giác kính lúp",
+          "noi_dung": "G = 25 / f, trong đó G là số bội giác, f là tiêu cự thấu kính đo bằng đơn vị cm.",
+          "bieu_thuc": "G = 25 / f"
+        }
+      ],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [
+        {
+          "id": "tb01",
+          "ten": "Kính lúp",
+          "noi_dung": "Kính lúp là một dụng cụ quang bổ trợ cho mắt để quan sát các vật nhỏ. Về mặt cấu tạo, kính lúp là một thấu kính hội tụ có tiêu cự ngắn (cỡ vài cm, f < 25 cm), thường được bảo vệ bởi khung có tay cầm hoặc đeo trực tiếp vào mắt."
+        }
+      ],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m02",
+      "ten": "Cách quan sát một vật nhỏ qua kính lúp",
+      "khai_niem": [],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [
+        {
+          "id": "qt01",
+          "ten": "Cách quan sát vật nhỏ qua kính lúp",
+          "noi_dung": "Khi quan sát vật nhỏ qua kính lúp, mắt nhìn ảnh ảo của vật qua kính; phải đặt vật nhỏ trong khoảng từ quang tâm O đến tiêu điểm chính F và ảnh phải nằm trong khoảng nhìn rõ của mắt (từ điểm cực cận khoảng 25 cm đến điểm cực viễn ở vô cực đối với mắt không có tật khúc xạ). Ngắm chừng ở cực cận là đặt kính sao cho ảnh xuất hiện ở điểm cực cận; khi d = f, ảnh của vật ở xa vô cực (ngắm chừng ở vô cực)."
+        }
+      ],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m03",
+      "ten": "Vẽ sơ đồ tạo ảnh qua thấu kính hội tụ",
+      "khai_niem": [],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [
+        {
+          "id": "qt01",
+          "ten": "Các bước vẽ sơ đồ tạo ảnh theo tỉ lệ xích",
+          "noi_dung": "Bước 1: Chọn tỉ lệ xích thích hợp. Bước 2: Xác định giá trị tiêu cự f; các khoảng cách từ vật và ảnh tới thấu kính d, d'; các độ cao của vật và ảnh h, h' theo cùng một tỉ lệ xích đã chọn. Bước 3: Vẽ sơ đồ tạo ảnh của vật theo các giá trị đã xác định được."
+        }
+      ],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    }
+  ]
+}

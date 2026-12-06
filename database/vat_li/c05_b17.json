@@ -1,0 +1,100 @@
+{
+  "id": "c05_b17",
+  "mon": "Vật lí",
+  "lop": 9,
+  "chuong": {
+    "id": "c05",
+    "ten": "Năng lượng với cuộc sống"
+  },
+  "bai": {
+    "so": "17",
+    "ten": "Một số dạng năng lượng tái tạo"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Năng lượng tái tạo",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Năng lượng tái tạo",
+          "noi_dung": "Năng lượng tái tạo là năng lượng đến từ các nguồn năng lượng có sẵn trong thiên nhiên, liên tục được bổ sung thông qua các quá trình tự nhiên."
+        }
+      ],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m02",
+      "ten": "Ưu điểm và nhược điểm của một số dạng năng lượng tái tạo",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Các dạng năng lượng tái tạo",
+          "noi_dung": "Năng lượng tái tạo bao gồm năng lượng mặt trời, năng lượng từ gió, năng lượng từ sóng biển, năng lượng từ dòng sông, năng lượng sinh khối, năng lượng địa nhiệt,..."
+        },
+        {
+          "id": "kn02",
+          "ten": "Năng lượng mặt trời",
+          "noi_dung": "Ưu điểm: luôn có sẵn, khó cạn kiệt, không gây tiếng ồn, không phát thải khí ô nhiễm/nhà kính; khai thác trực tiếp (chiếu sáng, sấy, làm muối, pin mặt trời) hoặc gián tiếp (thu nhiệt). Nhược điểm: giá thành tấm pin cao, hiệu suất chuyển hoá thấp, tạo rác thải điện tử khi hết hạn (trung bình 25 năm), chiếm diện tích lớn, phản xạ ánh sáng gây ô nhiễm ánh sáng."
+        },
+        {
+          "id": "kn03",
+          "ten": "Năng lượng từ gió",
+          "noi_dung": "Ưu điểm: luôn có sẵn, không phát thải khí ô nhiễm hay khí nhà kính; gió ngoài khơi ổn định và mạnh hơn trên đất liền. Nhược điểm: hiệu suất chuyển đổi thấp, giá thành đầu tư ban đầu cao, phát tiếng ồn ảnh hưởng sinh vật, tua-bin làm nhiễu tín hiệu phát thanh và ảnh hưởng chim di cư, dơi."
+        },
+        {
+          "id": "kn04",
+          "ten": "Năng lượng từ sóng biển",
+          "noi_dung": "Ưu điểm: nguồn gốc từ hoạt động của sóng biển, luôn có sẵn, không tạo chất thải. Nhược điểm: để có công suất lớn và ổn định cần nhiều máy phát đặt trong không gian rộng, ảnh hưởng giao thông đường biển, hệ sinh thái, vốn đầu tư cao, phụ thuộc mùa và thiên tai."
+        },
+        {
+          "id": "kn05",
+          "ten": "Năng lượng từ dòng sông",
+          "noi_dung": "Ưu điểm: có sẵn trong thiên nhiên, ít tác động tiêu cực đến môi trường hơn năng lượng hoá thạch (khai thác qua nhà máy thuỷ điện). Nhược điểm: làm ngập thượng nguồn, cạn hạ nguồn, ngăn cản di chuyển của động vật thuỷ sinh, áp lực lên địa chất gây nứt/gãy địa tầng/động đất, suy giảm diện tích rừng, phải di chuyển dân cư."
+        }
+      ],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m03",
+      "ten": "Một số biện pháp sử dụng hiệu quả năng lượng và bảo vệ môi trường",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Sử dụng hiệu quả năng lượng và bảo vệ môi trường",
+          "noi_dung": "Sử dụng hiệu quả năng lượng là việc dùng ít năng lượng hơn để thực hiện cùng một công việc hoặc cùng một chức năng của thiết bị, máy móc. Bảo vệ môi trường là hoạt động phòng ngừa, hạn chế tác động xấu đến môi trường; ứng phó sự cố; khắc phục ô nhiễm, suy thoái; cải thiện chất lượng môi trường; sử dụng hợp lí tài nguyên, đa dạng sinh học và ứng phó biến đổi khí hậu."
+        },
+        {
+          "id": "kn02",
+          "ten": "Mục tiêu và biện pháp sử dụng hiệu quả năng lượng",
+          "noi_dung": "Mục tiêu: giảm năng lượng hao phí (giảm chi phí) và giảm khai thác, sử dụng năng lượng hoá thạch (giảm phát thải khí ô nhiễm). Biện pháp: dùng năng lượng tái tạo; dùng thiết bị tiết kiệm điện (LED,...); cải tiến máy móc và tái chế tại nhà máy; đi phương tiện công cộng; tắt thiết bị khi không sử dụng."
+        }
+      ],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    }
+  ]
+}

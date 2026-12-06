@@ -1,0 +1,150 @@
+{
+  "id": "c00_b01",
+  "mon": "Vật lí",
+  "lop": 9,
+  "chuong": {
+    "id": "c00",
+    "ten": "Mở đầu"
+  },
+  "bai": {
+    "so": "01",
+    "ten": "Nhận biết một số dụng cụ, hoá chất. Thuyết trình một vấn đề khoa học"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Giới thiệu một số dụng cụ và cách sử dụng",
+      "khai_niem": [],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [
+        {
+          "id": "tb01",
+          "ten": "Nguồn sáng (đèn 12 V – 21 W và đèn laser)",
+          "noi_dung": "Để tạo ra chùm sáng hẹp được biểu diễn bằng tia sáng, sử dụng đèn dây tóc nối với nguồn điện 12 V và các tấm chắn sáng có một hoặc nhiều khe sáng, hoặc sử dụng nguồn laser trong phòng thí nghiệm (mỗi tia sáng điều khiển bằng công tắc trên đèn). Lưu ý: Không để tia laser chiếu vào mắt."
+        },
+        {
+          "id": "tb02",
+          "ten": "Bản bán trụ và bảng chia độ",
+          "noi_dung": "Bản bán trụ là một khối thuỷ tinh trong suốt. Bảng chia độ được sử dụng để đọc giá trị góc tới, góc khúc xạ và góc phản xạ khi nghiên cứu hiện tượng khúc xạ ánh sáng và hiện tượng phản xạ toàn phần."
+        },
+        {
+          "id": "tb03",
+          "ten": "Bộ dụng cụ tìm hiểu tính chất ảnh qua thấu kính",
+          "noi_dung": "Bao gồm: thấu kính hội tụ, thấu kính phân kì, màn chắn, vật sáng (tạo ra bằng cách chiếu sáng từ đèn qua khe hình chữ F) và giá quang học đồng trục để dịch chuyển vật sáng, thấu kính và màn chắn dễ dàng."
+        },
+        {
+          "id": "tb04",
+          "ten": "Điện kế",
+          "noi_dung": "Dụng cụ dùng để phát hiện dòng điện cảm ứng. Khi dòng điện đi vào chốt G0 (hoặc G1) và đi ra từ chốt âm (–) thì kim điện kế lệch sang phải; khi dòng điện đi vào chốt âm và đi ra từ chốt G0 (hoặc G1) thì kim điện kế lệch sang trái."
+        },
+        {
+          "id": "tb05",
+          "ten": "Đồng hồ đo điện đa năng",
+          "noi_dung": "Cho phép đo được các đại lượng khác nhau như cường độ dòng điện, hiệu điện thế, điện trở,... trong mạch điện một chiều cũng như mạch điện xoay chiều."
+        },
+        {
+          "id": "tb06",
+          "ten": "Cuộn dây dẫn có hai đèn LED",
+          "noi_dung": "Cuộn dây dẫn có hai đầu dây nối với hai đèn LED mắc song song, ngược cực dùng để phát hiện dòng điện cảm ứng."
+        },
+        {
+          "id": "tb07",
+          "ten": "Bát sứ",
+          "noi_dung": "Dùng để trộn hoặc đun nóng chảy các chất rắn, cô đặc dung dịch, thực hiện một số phản ứng toả nhiệt mạnh."
+        },
+        {
+          "id": "tb08",
+          "ten": "Phễu và phễu chiết",
+          "noi_dung": "Phễu dùng để rót chất lỏng hoặc dùng để lọc. Phễu chiết dùng để tách chất theo phương pháp chiết."
+        },
+        {
+          "id": "tb09",
+          "ten": "Bình cầu",
+          "noi_dung": "Dùng để đựng chất lỏng, pha chế dung dịch, đun nóng, chưng cất."
+        },
+        {
+          "id": "tb10",
+          "ten": "Lưới tản nhiệt",
+          "noi_dung": "Dùng để phân tán nhiệt khi đốt."
+        },
+        {
+          "id": "tb11",
+          "ten": "Dụng cụ quan sát nhiễm sắc thể",
+          "noi_dung": "Kính hiển vi và các tiêu bản cố định NST. Khi quan sát tiêu bản ở độ phóng đại lớn (100×) cần sử dụng dầu soi kính hiển vi để quan sát rõ các mẫu vật có kích thước rất nhỏ do đặc tính trong suốt, chỉ số khúc xạ cao."
+        }
+      ],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m02",
+      "ten": "Một số hoá chất cơ bản trong phòng thí nghiệm",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Phân loại và bảo quản hoá chất cơ bản",
+          "noi_dung": "Hoá chất cơ bản gồm: kim loại (Na, Fe, Cu,...), phi kim (S, I2,...), oxide (CuO, CaO, MnO2,...), acid (HCl, H2SO4,...), base (NaOH, NH3,...), chất hữu cơ (C2H5OH, C6H12O6,...), chất chỉ thị (giấy pH, phenolphthalein,...). Hoá chất cần bảo quản trong chai/lọ có nắp đậy và dán nhãn; hoá chất dễ bị phân huỷ bởi ánh sáng (KMnO4, AgNO3,...) cần đựng trong lọ tối màu, để chỗ tối hoặc bọc giấy đen."
+        }
+      ],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m03",
+      "ten": "Viết và trình bày báo cáo một vấn đề khoa học",
+      "khai_niem": [],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [
+        {
+          "id": "qt01",
+          "ten": "Cấu trúc bài báo cáo một vấn đề khoa học",
+          "noi_dung": "Gồm 8 phần: 1. Tiêu đề; 2. Tóm tắt; 3. Giới thiệu; 4. Phương pháp; 5. Kết quả; 6. Thảo luận; 7. Kết luận; 8. Tài liệu tham khảo."
+        }
+      ],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m04",
+      "ten": "Bài thuyết trình một vấn đề khoa học",
+      "khai_niem": [],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [
+        {
+          "id": "qt01",
+          "ten": "Cấu trúc bài thuyết trình trên phần mềm trình chiếu",
+          "noi_dung": "Gồm 8 trang: 1. Trang tiêu đề; 2. Trang giới thiệu; 3. Trang mục tiêu nghiên cứu; 4. Trang phương pháp; 5. Trang kết quả; 6. Trang thảo luận; 7. Trang kết luận; 8. Trang câu hỏi."
+        },
+        {
+          "id": "qt02",
+          "ten": "Báo cáo treo tường",
+          "noi_dung": "Kích thước tiêu chuẩn A0 hoặc A1 (dọc hoặc ngang), gồm tiêu đề và thông tin tác giả, các phần: giới thiệu, phương pháp, kết quả, thảo luận, kết luận và tài liệu tham khảo."
+        }
+      ],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    }
+  ]
+}

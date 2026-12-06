@@ -1,0 +1,93 @@
+{
+  "id": "c03_b13",
+  "mon": "Vật lí",
+  "lop": 9,
+  "chuong": {
+    "id": "c03",
+    "ten": "Điện"
+  },
+  "bai": {
+    "so": "13",
+    "ten": "Năng lượng của dòng điện và công suất điện"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Năng lượng điện",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Năng lượng điện (điện năng)",
+          "noi_dung": "Dòng điện có năng lượng, gọi là điện năng. Năng lượng điện có thể chuyển hoá thành các dạng năng lượng khác như nhiệt năng, hoá năng, quang năng, cơ năng,..."
+        }
+      ],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [
+        {
+          "id": "ct01",
+          "ten": "Công thức tính năng lượng điện",
+          "noi_dung": "Năng lượng điện trên một đoạn mạch được chuyển hoá thành các dạng năng lượng khác: W = U I t, trong đó W là năng lượng điện (J), U là hiệu điện thế giữa hai đầu đoạn mạch (V), I là cường độ dòng điện (A), t là thời gian dòng điện chạy qua đoạn mạch (s).",
+          "bieu_thuc": "W = U * I * t",
+          "don_vi": "J (jun)"
+        }
+      ],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m02",
+      "ten": "Công suất điện",
+      "khai_niem": [],
+      "dai_luong": [
+        {
+          "id": "dlg01",
+          "ten": "Công suất điện",
+          "noi_dung": "Năng lượng của dòng điện chạy qua một đoạn mạch trong một đơn vị thời gian gọi là công suất điện.",
+          "ky_hieu": "P",
+          "don_vi": "W (oát)"
+        }
+      ],
+      "dinh_luat": [],
+      "cong_thuc": [
+        {
+          "id": "ct01",
+          "ten": "Biểu thức tính công suất điện",
+          "noi_dung": "P = U I, trong đó U là hiệu điện thế (V), I là cường độ dòng điện (A), P là công suất điện (W).",
+          "bieu_thuc": "P = U * I",
+          "don_vi": "W (oát)"
+        }
+      ],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m03",
+      "ten": "Công suất điện định mức",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Công suất điện định mức",
+          "noi_dung": "Trên các thiết bị tiêu thụ điện thường ghi hai giá trị hiệu điện thế định mức và công suất điện định mức. Công suất điện định mức của một thiết bị điện cho biết công suất mà thiết bị đó tiêu thụ khi hoạt động bình thường."
+        }
+      ],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "c11_b38",
+  "mon": "Sinh học",
+  "lop": 9,
+  "chuong": {
+    "id": "c11",
+    "ten": "Di truyền học Mendel. Cơ sở phân tử của hiện tượng di truyền"
+  },
+  "bai": {
+    "so": "38",
+    "ten": "Nucleic acid và gene"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Khái niệm nucleic acid",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Nucleic acid",
+          "noi_dung": "Nucleic acid là những phân tử sinh học cấu tạo từ các nguyên tố C, H, O, N, P, chúng có cấu trúc đa phân và được tìm thấy trong tế bào của cơ thể sinh vật, trong virus. Nucleic acid có hai loại là deoxyribonucleic acid (DNA) và ribonucleic acid (RNA)."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Deoxyribonucleic acid (DNA)",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Khái niệm gene",
+          "noi_dung": "Mỗi phân tử DNA chứa vài trăm đến hàng nghìn gene. Gene là một đoạn của phân tử DNA có chức năng di truyền xác định (quy định một sản phẩm xác định là phân tử RNA hoặc chuỗi polypeptide). Mỗi gene thường có từ 600 đến 1500 cặp nucleotide."
+        }
+      ],
+      "cau_tao": [
+        {
+          "id": "ctr01",
+          "ten": "Cấu trúc của phân tử DNA",
+          "noi_dung": "DNA là đại phân tử cấu trúc từ các đơn phân adenine (A), thymine (T), cytosine (C) và guanine (G). Theo mô hình Watson và Crick (1953), DNA có cấu trúc xoắn kép gồm hai mạch song song, ngược chiều, xoắn quanh một trục từ trái sang phải (xoắn phải). Trên mỗi mạch, các nucleotide liên kết bằng liên kết cộng hoá trị tạo chuỗi polynucleotide theo chiều 5' tới 3'. Giữa hai mạch đơn, các nucleotide liên kết bằng liên kết hydrogen theo nguyên tắc bổ sung (A liên kết T, G liên kết C). Đường kính DNA là 20 Å, mỗi chu kì xoắn dài 34 Å tương ứng 10 cặp nucleotide."
+        }
+      ],
+      "chuc_nang": [
+        {
+          "id": "cn01",
+          "ten": "Chức năng của phân tử DNA",
+          "noi_dung": "DNA là nơi lưu giữ, bảo quản thông tin di truyền (trình tự nucleotide chỉ dẫn tế bào tổng hợp protein). Liên kết cộng hoá trị đảm bảo cấu trúc DNA duy trì ổn định. DNA có khả năng tự nhân đôi (tái bản) giúp thông tin di truyền được truyền đạt qua các thế hệ tế bào và cơ thể."
+        }
+      ],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": [
+        {
+          "id": "ud01",
+          "ten": "Ứng dụng của phương pháp phân tích DNA",
+          "noi_dung": "Phân tích DNA từ mẫu sinh phẩm (chân tóc, máu, niêm mạc miệng, xương,...) dùng trong xác định quan hệ huyết thống, xác định nghi phạm (truy tìm tội phạm), dự đoán nguy cơ bệnh di truyền và điều trị y tế, nghiên cứu phát sinh chủng loài."
+        }
+      ]
+    },
+    {
+      "id": "m03",
+      "ten": "Ribonucleic acid (RNA)",
+      "khai_niem": [],
+      "cau_tao": [
+        {
+          "id": "ctr01",
+          "ten": "Cấu trúc của phân tử RNA",
+          "noi_dung": "RNA có cấu trúc đa phân, các đơn phân là bốn loại nucleotide: A, U, G và C liên kết với nhau bằng liên kết cộng hoá trị tạo thành một mạch (chuỗi polynucleotide). Kích thước và khối lượng RNA thường nhỏ hơn DNA; được tổng hợp ở nhân hoặc vùng nhân nhưng hầu hết thực hiện chức năng ở tế bào chất."
+        }
+      ],
+      "chuc_nang": [
+        {
+          "id": "cn01",
+          "ten": "Chức năng của mRNA, tRNA, rRNA",
+          "noi_dung": "mRNA (chuỗi polynucleotide dạng thẳng) có chức năng truyền đạt thông tin di truyền, trực tiếp làm khuôn cho quá trình tổng hợp chuỗi polypeptide. tRNA có chức năng vận chuyển amino acid đến nơi tổng hợp protein. rRNA là thành phần chủ yếu cấu tạo nên ribosome – nơi tổng hợp protein."
+        }
+      ],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [
+        {
+          "id": "pl01",
+          "ten": "Các loại RNA trong tế bào",
+          "noi_dung": "Tuỳ cấu trúc và chức năng chia thành RNA thông tin (mRNA), RNA vận chuyển (tRNA) và RNA ribosome (rRNA)."
+        }
+      ],
+      "thi_nghiem": [],
+      "ung_dung": []
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "c04_b14",
+  "mon": "Vật lí",
+  "lop": 9,
+  "chuong": {
+    "id": "c04",
+    "ten": "Điện từ"
+  },
+  "bai": {
+    "so": "14",
+    "ten": "Cảm ứng điện từ. Nguyên tắc tạo ra dòng điện xoay chiều"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Dòng điện cảm ứng",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Dòng điện cảm ứng",
+          "noi_dung": "Dòng điện xuất hiện trong cuộn dây dẫn khi dịch chuyển thanh nam châm vĩnh cửu lại gần hoặc ra xa cuộn dây dẫn (khi số đường sức từ xuyên qua tiết diện của cuộn dây dẫn kín biến thiên) gọi là dòng điện cảm ứng."
+        }
+      ],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm 1: Thí nghiệm về dòng điện cảm ứng dùng thanh nam châm vĩnh cửu",
+          "noi_dung": "Nối hai đầu cuộn dây dẫn với điện kế, đưa cực Bắc thanh nam châm lại gần hoặc ra xa cuộn dây dẫn thì kim điện kế lệch sang phải hoặc sang trái, chứng tỏ có dòng điện chạy trong cuộn dây dẫn."
+        },
+        {
+          "id": "tn02",
+          "ten": "Thí nghiệm 2: Thí nghiệm về dòng điện cảm ứng dùng nam châm điện",
+          "noi_dung": "Lắp mạch gồm cuộn dây dẫn, nam châm điện, nguồn điện, điện kế, công tắc. Đóng hoặc mở công tắc làm số đường sức từ xuyên qua tiết diện cuộn dây biến thiên, xuất hiện dòng điện cảm ứng."
+        }
+      ],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m02",
+      "ten": "Hiện tượng cảm ứng điện từ",
+      "khai_niem": [],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [
+        {
+          "id": "ht01",
+          "ten": "Hiện tượng cảm ứng điện từ",
+          "noi_dung": "Khi số đường sức từ xuyên qua tiết diện của cuộn dây dẫn kín biến thiên thì trong cuộn dây dẫn đó xuất hiện dòng điện cảm ứng. Hiện tượng xuất hiện dòng điện cảm ứng được gọi là hiện tượng cảm ứng điện từ."
+        }
+      ],
+      "qua_trinh": [],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm 3 & 4: Dùng nam châm quay và thay đổi tiết diện cuộn dây",
+          "noi_dung": "Quay nam châm trước cuộn dây dẫn kín gắn hai đèn LED mắc song song ngược cực, hoặc bóp mạnh cuộn dây dẫn mềm để thay đổi tiết diện trong từ trường; cả hai đều làm số đường sức từ xuyên qua tiết diện cuộn dây biến thiên và xuất hiện dòng điện cảm ứng."
+        }
+      ],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m03",
+      "ten": "Nguyên tắc tạo ra dòng điện xoay chiều",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Dòng điện xoay chiều",
+          "noi_dung": "Dòng điện xoay chiều có cường độ tăng, giảm tuần tự và chiều luân phiên thay đổi theo thời gian. Dòng điện xoay chiều có tần số 50 Hz sử dụng trong lưới điện và gia đình sẽ thay đổi chiều 100 lần trong 1 giây."
+        }
+      ],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [
+        {
+          "id": "qt01",
+          "ten": "Nguyên tắc tạo ra dòng điện xoay chiều",
+          "noi_dung": "Nguyên tắc tạo dòng điện xoay chiều dựa trên hiện tượng cảm ứng điện từ: Khi số đường sức từ qua tiết diện của cuộn dây dẫn kín biến thiên (tăng, giảm luân phiên) theo thời gian, trong cuộn dây xuất hiện dòng điện xoay chiều (có thể cho khung dây quay trong từ trường hoặc cho nam châm quay trước cuộn dây đứng yên)."
+        }
+      ],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm tạo dòng điện xoay chiều",
+          "noi_dung": "Dùng bộ mô hình máy phát điện xoay chiều gồm cuộn dây dẫn đặt trong từ trường của nam châm, hai đầu cuộn dây nối với hai vành khuyên thông qua hai chổi quét để nối với hai đèn LED. Khi quay cuộn dây, hai đèn LED sáng, tối luân phiên."
+        }
+      ],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    }
+  ]
+}

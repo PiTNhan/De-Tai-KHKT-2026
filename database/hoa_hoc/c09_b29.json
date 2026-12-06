@@ -1,0 +1,102 @@
+{
+  "id": "c09_b29",
+  "mon": "Hóa học",
+  "lop": 9,
+  "chuong": {
+    "id": "c09",
+    "ten": "Lipid. Carbohydrate. Protein. Polymer"
+  },
+  "bai": {
+    "so": "29",
+    "ten": "Carbohydrate. Glucose và saccharose"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Khái niệm carbohydrate",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Carbohydrate",
+          "noi_dung": "Carbohydrate là loại hợp chất hữu cơ chứa các nguyên tố carbon, hydrogen, oxygen, thường có công thức chung là Cn(H2O)m. Glucose, saccharose, tinh bột và cellulose là những carbohydrate phổ biến trong tự nhiên."
+        }
+      ],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Glucose và saccharose",
+      "khai_niem": [],
+      "chat": [
+        {
+          "id": "ch01",
+          "ten": "Glucose",
+          "noi_dung": "Công thức phân tử C6H12O6, dạng tinh thể không màu (khối lượng riêng 1,56 g/cm^3), không mùi, vị ngọt, tan tốt trong nước. Có nhiều trong trái cây chín (đặc biệt nho chín) và có trong máu.",
+          "cong_thuc_hoa_hoc": "C6H12O6"
+        },
+        {
+          "id": "ch02",
+          "ten": "Saccharose",
+          "noi_dung": "Công thức phân tử C12H22O11, dạng tinh thể không màu (khối lượng riêng 1,58 g/cm^3), không mùi, vị ngọt, tan tốt trong nước. Có nhiều trong mía, củ cải đường, thốt nốt.",
+          "cong_thuc_hoa_hoc": "C12H22O11"
+        }
+      ],
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Tính chất hoá học của glucose",
+          "noi_dung": "Glucose tham gia phản ứng tráng bạc (tác dụng với silver nitrate trong dung dịch ammonia tạo ra bạc kim loại) và phản ứng lên men rượu tạo thành ethylic alcohol dưới tác dụng của enzyme.",
+          "loai_tinh_chat": "Tính chất hoá học"
+        },
+        {
+          "id": "tc02",
+          "ten": "Tính chất hoá học của saccharose",
+          "noi_dung": "Saccharose không có phản ứng tráng bạc. Phản ứng đặc trưng của saccharose là thuỷ phân (trong môi trường acid hoặc dưới tác dụng của enzyme) sinh ra glucose và fructose.",
+          "loai_tinh_chat": "Tính chất hoá học"
+        }
+      ],
+      "phan_ung": [],
+      "phuong_trinh": [
+        {
+          "id": "pt01",
+          "ten": "Phản ứng tráng bạc của glucose",
+          "noi_dung": "C6H12O6 + Ag2O -> C6H12O7 + 2Ag (điều kiện: Dung dịch NH3, t°)",
+          "dieu_kien_phan_ung": "Dung dịch NH3, t°"
+        },
+        {
+          "id": "pt02",
+          "ten": "Phản ứng lên men rượu của glucose",
+          "noi_dung": "C6H12O6 -> 2C2H5OH + 2CO2 (điều kiện: Enzyme)",
+          "dieu_kien_phan_ung": "Enzyme"
+        },
+        {
+          "id": "pt03",
+          "ten": "Phản ứng thuỷ phân saccharose",
+          "noi_dung": "C12H22O11 + H2O -> C6H12O6 (glucose) + C6H12O6 (fructose) (điều kiện: Enzyme hoặc acid/t°)",
+          "dieu_kien_phan_ung": "Enzyme hoặc acid/t°"
+        }
+      ],
+      "dieu_che": [],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm phản ứng tráng bạc của glucose",
+          "noi_dung": "Cho dung dịch AgNO3 1% tác dụng với dung dịch NH3 5% đến khi kết tủa tan hoàn toàn, thêm dung dịch glucose 10% và đặt vào cốc nước nóng 70–80 °C khoảng 5 phút, thấy lớp bạc bám trên thành ống nghiệm."
+        }
+      ],
+      "ung_dung": [
+        {
+          "id": "ud01",
+          "ten": "Vai trò và ứng dụng của glucose và saccharose",
+          "noi_dung": "Glucose là nguồn năng lượng chính cho thực vật và động vật; dùng làm nguyên liệu trong công nghiệp dược phẩm, thực phẩm, sản xuất đồ uống có cồn và tráng gương. Saccharose cung cấp năng lượng, làm nguyên liệu trong công nghiệp thực phẩm và chất tạo ngọt cho đồ uống, bánh kẹo."
+        }
+      ]
+    }
+  ]
+}

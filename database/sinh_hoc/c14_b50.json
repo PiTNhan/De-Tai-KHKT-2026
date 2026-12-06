@@ -1,0 +1,90 @@
+{
+  "id": "c14_b50",
+  "mon": "Sinh học",
+  "lop": 9,
+  "chuong": {
+    "id": "c14",
+    "ten": "Tiến hoá"
+  },
+  "bai": {
+    "so": "50",
+    "ten": "Cơ chế tiến hoá"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Quan điểm của Lamarck về cơ chế tiến hoá",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Quan điểm của Lamarck (1809)",
+          "noi_dung": "Jean Baptiste Lamarck cho rằng các loài sinh vật không bất biến mà biến đổi từ loài này thành loài khác dưới tác dụng của ngoại cảnh; sinh vật chủ động thích ứng với sự thay đổi của môi trường, tích luỹ những biến đổi nhỏ thành biến đổi lớn và di truyền đặc tính thu được cho đời sau, không có loài nào bị đào thải."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Quan điểm của Darwin về cơ chế tiến hoá",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Quan điểm của Darwin (1859)",
+          "noi_dung": "Charles Darwin trong tác phẩm Nguồn gốc các loài (1859) cho rằng quá trình sinh sản phát sinh biến dị cá thể (vô hướng); những biến dị giúp sinh vật thích nghi được tích luỹ và di truyền qua chọn lọc tự nhiên, biến dị bất lợi bị đào thải, kết quả hình thành các loài thích nghi cao từ một loài ban đầu."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m03",
+      "ten": "Một số luận điểm của thuyết tiến hoá tổng hợp hiện đại",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Tiến hoá nhỏ",
+          "noi_dung": "Quá trình biến đổi tần số allele, tần số kiểu gene của quần thể qua các thế hệ gọi là tiến hoá nhỏ. Diễn ra trong phạm vi phân bố hẹp, thời gian ngắn, có thể nghiên cứu thực nghiệm; quần thể là đơn vị của tiến hoá."
+        },
+        {
+          "id": "kn02",
+          "ten": "Nguồn biến dị di truyền của quần thể",
+          "noi_dung": "Gồm đột biến, biến dị tổ hợp và sự di chuyển các cá thể hoặc giao tử từ quần thể khác vào."
+        },
+        {
+          "id": "kn03",
+          "ten": "Các nhân tố tiến hoá",
+          "noi_dung": "Các nhân tố làm biến đổi tần số allele và tần số kiểu gene của quần thể gồm: a) Đột biến; b) Di – nhập gene; c) Chọn lọc tự nhiên; d) Yếu tố ngẫu nhiên (biến động di truyền / phiêu bạt di truyền); e) Giao phối không ngẫu nhiên (không làm đổi tần số allele nhưng làm đổi tần số kiểu gene)."
+        },
+        {
+          "id": "kn04",
+          "ten": "Cơ chế tiến hoá lớn",
+          "noi_dung": "Quá trình tiến hoá diễn ra trong không gian địa lí rộng lớn và thời gian lịch sử lâu dài tạo ra các loài khác biệt và các đơn vị phân loại trên loài (chi/giống, họ, bộ, lớp, ngành, giới) gọi là tiến hoá lớn."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    }
+  ]
+}

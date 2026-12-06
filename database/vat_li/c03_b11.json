@@ -1,0 +1,136 @@
+{
+  "id": "c03_b11",
+  "mon": "Vật lí",
+  "lop": 9,
+  "chuong": {
+    "id": "c03",
+    "ten": "Điện"
+  },
+  "bai": {
+    "so": "11",
+    "ten": "Điện trở. Định luật Ohm"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Điện trở",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Tính chất của điện trở",
+          "noi_dung": "Điện trở có tác dụng cản trở dòng điện. Điện trở khác nhau có tác dụng cản trở dòng điện khác nhau."
+        }
+      ],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm tìm hiểu tính chất của điện trở",
+          "noi_dung": "Lần lượt mắc các điện trở R1, R2, R3 vào mạch điện có nguồn 12 V và bóng đèn 2,5 V, quan sát độ sáng bóng đèn."
+        }
+      ],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m02",
+      "ten": "Sự phụ thuộc của cường độ dòng điện vào hiệu điện thế",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Đồ thị biểu diễn sự phụ thuộc của cường độ dòng điện vào hiệu điện thế",
+          "noi_dung": "Đồ thị biểu diễn sự phụ thuộc của cường độ dòng điện vào hiệu điện thế là một đường thẳng đi qua gốc toạ độ."
+        }
+      ],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm tìm hiểu sự phụ thuộc của cường độ dòng điện vào hiệu điện thế",
+          "noi_dung": "Mắc mạch điện gồm nguồn 12 V, biến trở R0, ampe kế, vôn kế và điện trở R. Điều chỉnh biến trở để hiệu điện thế U lần lượt là 0 V, 3 V, 6 V, 9 V, 12 V và ghi số chỉ ampe kế."
+        }
+      ],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m03",
+      "ten": "Định luật Ohm",
+      "khai_niem": [],
+      "dai_luong": [
+        {
+          "id": "dlg01",
+          "ten": "Điện trở của đoạn dây dẫn",
+          "noi_dung": "Giá trị thương số U / I không đổi đối với mỗi đoạn dây dẫn gọi là điện trở của đoạn dây dẫn đó (kí hiệu R). Giá trị U / I đặc trưng cho sự cản trở dòng điện đi qua đoạn dây dẫn. Đơn vị điện trở là ôm (Ω): 1 Ω = 1 V / 1 A. Ước số và bội số: 1 mΩ = 0,001 Ω; 1 kΩ = 1000 Ω; 1 MΩ = 1 000 000 Ω.",
+          "ky_hieu": "R",
+          "don_vi": "Ω (ôm)"
+        }
+      ],
+      "dinh_luat": [
+        {
+          "id": "dlt01",
+          "ten": "Định luật Ohm",
+          "noi_dung": "Cường độ dòng điện chạy qua một đoạn dây dẫn tỉ lệ thuận với hiệu điện thế giữa hai đầu đoạn dây và tỉ lệ nghịch với điện trở của nó."
+        }
+      ],
+      "cong_thuc": [
+        {
+          "id": "ct01",
+          "ten": "Biểu thức định luật Ohm",
+          "noi_dung": "I = U / R, trong đó I là cường độ dòng điện (A), U là hiệu điện thế (V), R là điện trở (Ω).",
+          "bieu_thuc": "I = U / R"
+        }
+      ],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m04",
+      "ten": "Điện trở của dây dẫn phụ thuộc vào kích thước và bản chất của dây dẫn",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Sự phụ thuộc của điện trở dây dẫn",
+          "noi_dung": "Điện trở của một đoạn dây dẫn tỉ lệ thuận với chiều dài của đoạn dây, tỉ lệ nghịch với tiết diện của dây và phụ thuộc vào bản chất của chất làm dây dẫn."
+        }
+      ],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [
+        {
+          "id": "ct01",
+          "ten": "Công thức tính điện trở của đoạn dây dẫn",
+          "noi_dung": "R = ρ * (l / S), trong đó R là điện trở (Ω), ρ (rô) là điện trở suất của chất làm dây dẫn (Ωm), l là chiều dài đoạn dây dẫn (m), S là tiết diện dây dẫn (m^2).",
+          "bieu_thuc": "R = ρ * l / S",
+          "don_vi": "Ω (ôm)"
+        }
+      ],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": [
+        {
+          "id": "bsl01",
+          "ten": "Bảng 11.3. Điện trở suất của một số chất ở nhiệt độ phòng (20 °C)",
+          "noi_dung": "Bạc: 1,47.10^-8 Ωm; Đồng: 1,70.10^-8 Ωm; Vàng: 2,35.10^-8 Ωm; Nhôm: 2,80.10^-8 Ωm; Tungsten: 5,50.10^-8 Ωm; Sắt: 12,00.10^-8 Ωm; Nikelin: 40,00.10^-8 Ωm; Manganin: 43,00.10^-8 Ωm; Constantan: 50,00.10^-8 Ωm; Nicrom: 110,00.10^-8 Ωm."
+        }
+      ]
+    }
+  ]
+}

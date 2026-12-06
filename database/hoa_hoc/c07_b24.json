@@ -1,0 +1,108 @@
+{
+  "id": "c07_b24",
+  "mon": "Hóa học",
+  "lop": 9,
+  "chuong": {
+    "id": "c07",
+    "ten": "Giới thiệu về chất hữu cơ. Hydrocarbon và nguồn nhiên liệu"
+  },
+  "bai": {
+    "so": "24",
+    "ten": "Alkene"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Khái niệm alkene",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Alkene",
+          "noi_dung": "Alkene là những hydrocarbon mạch hở, trong phân tử có một liên kết đôi C=C. Công thức chung của các alkene có dạng CnH2n (với n >= 2, n là các số nguyên dương)."
+        }
+      ],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Ethylene",
+      "khai_niem": [],
+      "chat": [
+        {
+          "id": "ch01",
+          "ten": "Ethylene",
+          "noi_dung": "Công thức phân tử C2H4, phân tử có liên kết đôi C=C trong đó có một liên kết kém bền, dễ bị phá vỡ trong các phản ứng hoá học.",
+          "cong_thuc_hoa_hoc": "C2H4",
+          "cong_thuc_cau_tao": "CH2=CH2"
+        }
+      ],
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Tính chất vật lí của ethylene",
+          "noi_dung": "Ethylene là chất khí ở điều kiện thường (hoá lỏng ở –104 °C và hoá rắn ở –169 °C), không màu, hầu như không tan trong nước, tan ít trong các dung môi hữu cơ như ethylic alcohol.",
+          "loai_tinh_chat": "Tính chất vật lí"
+        },
+        {
+          "id": "tc02",
+          "ten": "Phản ứng cháy của ethylene",
+          "noi_dung": "Phản ứng đốt cháy các alkene tạo ra sản phẩm chủ yếu là khí carbon dioxide và hơi nước, toả ra nhiều nhiệt.",
+          "loai_tinh_chat": "Tính chất hoá học"
+        },
+        {
+          "id": "tc03",
+          "ten": "Phản ứng cộng của ethylene",
+          "noi_dung": "Trong phản ứng của ethylene với nước bromine, phân tử bromine cộng hợp vào nối đôi C=C, liên kết kém bền bị phá vỡ tạo sản phẩm 1,2-dibromoethane. Đây là phản ứng cộng.",
+          "loai_tinh_chat": "Tính chất hoá học"
+        },
+        {
+          "id": "tc04",
+          "ten": "Phản ứng trùng hợp của ethylene",
+          "noi_dung": "Ở điều kiện thích hợp, các phân tử ethylene cộng hợp liên tiếp với nhau tạo thành chất có khối lượng phân tử lớn (polyethylene), gọi là phản ứng trùng hợp.",
+          "loai_tinh_chat": "Tính chất hoá học"
+        }
+      ],
+      "phan_ung": [],
+      "phuong_trinh": [
+        {
+          "id": "pt01",
+          "ten": "Phản ứng cháy của ethylene",
+          "noi_dung": "C2H4 + 3O2 -> 2CO2 + 2H2O (điều kiện: t°)",
+          "dieu_kien_phan_ung": "t°"
+        },
+        {
+          "id": "pt02",
+          "ten": "Phản ứng cộng bromine của ethylene",
+          "noi_dung": "C2H4 + Br2 -> C2H4Br2 (tạo 1,2-dibromoethane)"
+        },
+        {
+          "id": "pt03",
+          "ten": "Phản ứng trùng hợp ethylene",
+          "noi_dung": "nCH2=CH2 -> -(CH2–CH2)-n (điều kiện: t°, p, xúc tác)",
+          "dieu_kien_phan_ung": "t°, p, xúc tác"
+        }
+      ],
+      "dieu_che": [],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm điều chế và thử tính chất của ethylene",
+          "noi_dung": "Đun nóng cồn 96° với dung dịch H2SO4 đặc (có đá bọt), dẫn khí ethylene sinh ra đốt ở đầu ống vuốt nhọn hoặc dẫn vào ống nghiệm đựng nước bromine."
+        }
+      ],
+      "ung_dung": [
+        {
+          "id": "ud01",
+          "ten": "Ứng dụng của ethylene",
+          "noi_dung": "Ethylene dùng để tổng hợp ethylic alcohol, tổng hợp acetic acid, sản xuất dung môi, kích thích quả mau chín, sản xuất polyethylene (PE), poly(vinyl chloride) (PVC). Nhựa PE làm túi đựng, màng bọc, chai, bình chứa,... nhưng rất khó phân huỷ sinh học."
+        }
+      ]
+    }
+  ]
+}

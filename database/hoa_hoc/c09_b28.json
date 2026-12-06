@@ -1,0 +1,77 @@
+{
+  "id": "c09_b28",
+  "mon": "Hóa học",
+  "lop": 9,
+  "chuong": {
+    "id": "c09",
+    "ten": "Lipid. Carbohydrate. Protein. Polymer"
+  },
+  "bai": {
+    "so": "28",
+    "ten": "Lipid"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Lipid",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Lipid và các loại lipid điển hình",
+          "noi_dung": "Lipid là những hợp chất hữu cơ có trong tế bào sống, không tan trong nước, nhưng tan được trong một số dung môi hữu cơ như: xăng, dầu hoả,... Một số loại lipid điển hình là chất béo (nguồn dự trữ năng lượng chính trong cơ thể) và sáp (trên bề mặt lá, thân, trái cây, da, lông giúp chống nước)."
+        }
+      ],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Chất béo",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Khái niệm và cấu tạo của chất béo",
+          "noi_dung": "Chất béo là các triester (loại ester chứa 3 nhóm –COO– trong phân tử) của glycerol C3H5(OH)3 và acid béo (công thức chung R–COOH, R thường là –C15H31, –C17H35, –C17H33, –C17H31,...). Công thức cấu tạo thu gọn của chất béo là (RCOO)3C3H5 (R có thể giống nhau hoặc khác nhau)."
+        }
+      ],
+      "chat": [],
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Tính chất vật lí của chất béo",
+          "noi_dung": "Ở điều kiện thường, một số chất béo ở trạng thái lỏng (dầu lạc, dầu hướng dương, dầu cá,...), một số ở trạng thái rắn (mỡ động vật, bơ,...). Các chất béo nhẹ hơn nước, không tan trong nước và tan trong một số dung môi hữu cơ như benzene, xăng,...",
+          "loai_tinh_chat": "Tính chất vật lí"
+        },
+        {
+          "id": "tc02",
+          "ten": "Phản ứng xà phòng hoá của chất béo",
+          "noi_dung": "Chất béo bị thuỷ phân hoàn toàn trong môi trường kiềm. Khi đun nóng chất béo với dung dịch NaOH (hoặc KOH), sản phẩm thu được là muối Na (hoặc K) của acid béo (dùng làm xà phòng) và glycerol. Phản ứng này gọi là phản ứng xà phòng hoá.",
+          "loai_tinh_chat": "Tính chất hoá học"
+        }
+      ],
+      "phan_ung": [],
+      "phuong_trinh": [
+        {
+          "id": "pt01",
+          "ten": "Phản ứng xà phòng hoá chất béo",
+          "noi_dung": "(RCOO)3C3H5 + 3NaOH -> 3RCOONa + C3H5(OH)3 (điều kiện: t°)",
+          "dieu_kien_phan_ung": "t°"
+        }
+      ],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": [
+        {
+          "id": "ud01",
+          "ten": "Ứng dụng của chất béo và sử dụng đúng cách",
+          "noi_dung": "Chất béo là thực phẩm thiết yếu (dầu thực vật, mỡ động vật, bơ, các loại hạt); dùng trong công nghiệp mĩ phẩm, dược phẩm, nhiên liệu (dầu diesel sinh học), sản xuất xà phòng. Để hạn chế béo phì, cần ăn lượng chất béo phù hợp, ưu tiên chất béo thực vật, chất béo giàu omega-3, hạn chế mỡ động vật, bơ nhân tạo và thức ăn chiên nướng ở nhiệt độ cao."
+        }
+      ]
+    }
+  ]
+}

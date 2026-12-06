@@ -1,0 +1,93 @@
+{
+  "id": "c03_b12",
+  "mon": "Vật lí",
+  "lop": 9,
+  "chuong": {
+    "id": "c03",
+    "ten": "Điện"
+  },
+  "bai": {
+    "so": "12",
+    "ten": "Đoạn mạch nối tiếp, song song"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Đoạn mạch nối tiếp",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Đoạn mạch nối tiếp và điện trở tương đương",
+          "noi_dung": "Đoạn mạch điện gồm các điện trở được mắc liên tiếp nhau gọi là đoạn mạch nối tiếp. Điện trở tương đương của đoạn mạch là điện trở có thể thay thế các điện trở của đoạn mạch sao cho với cùng hiệu điện thế đặt vào hai đầu đoạn mạch thì cường độ dòng điện chạy qua đoạn mạch vẫn có giá trị như trước."
+        }
+      ],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [
+        {
+          "id": "ct01",
+          "ten": "Điện trở tương đương của đoạn mạch nối tiếp",
+          "noi_dung": "Hai điện trở mắc nối tiếp: R_tđ = R1 + R2. Với n điện trở mắc nối tiếp: R_tđ = R1 + R2 + ... + Rn.",
+          "bieu_thuc": "R_tđ = R1 + R2 + ... + Rn"
+        },
+        {
+          "id": "ct02",
+          "ten": "Cường độ dòng điện trong đoạn mạch nối tiếp",
+          "noi_dung": "Cường độ dòng điện chạy trong đoạn mạch gồm hai điện trở mắc nối tiếp: I = I1 = I2. Với n điện trở mắc nối tiếp: I = I1 = I2 = ... = In.",
+          "bieu_thuc": "I = I1 = I2 = ... = In"
+        }
+      ],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm tìm hiểu đặc điểm của đoạn mạch nối tiếp",
+          "noi_dung": "Mắc các cặp điện trở (R1 và R2, R1 và R3, R2 và R3) nối tiếp với hai ampe kế A1, A2 vào nguồn 12 V; kết quả số chỉ A1 bằng số chỉ A2 (0,75 A; 0,54 A; 0,46 A)."
+        }
+      ],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m02",
+      "ten": "Đoạn mạch song song",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Đoạn mạch song song",
+          "noi_dung": "Đoạn mạch điện gồm các điện trở mắc song song với nhau (có hai điểm nối chung) gọi là đoạn mạch song song."
+        }
+      ],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [
+        {
+          "id": "ct01",
+          "ten": "Điện trở tương đương của đoạn mạch song song",
+          "noi_dung": "Hai điện trở mắc song song: 1/R_tđ = 1/R1 + 1/R2. Với n điện trở mắc song song: 1/R_tđ = 1/R1 + 1/R2 + ... + 1/Rn.",
+          "bieu_thuc": "1/R_tđ = 1/R1 + 1/R2 + ... + 1/Rn"
+        },
+        {
+          "id": "ct02",
+          "ten": "Cường độ dòng điện trong đoạn mạch song song",
+          "noi_dung": "Cường độ dòng điện chạy trong mạch chính của đoạn mạch gồm hai điện trở mắc song song: I = I1 + I2. Với n điện trở mắc song song: I = I1 + I2 + ... + In.",
+          "bieu_thuc": "I = I1 + I2 + ... + In"
+        }
+      ],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm tìm hiểu đặc điểm của đoạn mạch song song",
+          "noi_dung": "Mắc hai điện trở R1 = 10 Ω, R2 = 6 Ω song song và ba ampe kế A1 (mạch chính), A2 (R1), A3 (R2) vào nguồn 6 V; kết quả I = 1,60 A, I1 = 0,60 A, I2 = 1,00 A."
+        }
+      ],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    }
+  ]
+}

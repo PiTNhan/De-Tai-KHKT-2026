@@ -1,0 +1,136 @@
+{
+  "id": "c07_b23",
+  "mon": "Hóa học",
+  "lop": 9,
+  "chuong": {
+    "id": "c07",
+    "ten": "Giới thiệu về chất hữu cơ. Hydrocarbon và nguồn nhiên liệu"
+  },
+  "bai": {
+    "so": "23",
+    "ten": "Alkane"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Khái niệm hydrocarbon, alkane",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Alkane",
+          "noi_dung": "Alkane là những hydrocarbon mạch hở, phân tử chỉ chứa các liên kết đơn."
+        }
+      ],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Cấu tạo phân tử và danh pháp của alkane",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Công thức chung của alkane",
+          "noi_dung": "Thành phần phân tử của các alkane hơn kém nhau một hay nhiều nhóm CH2. Alkane có công thức chung là CnH2n+2 (n >= 1, n là số nguyên dương)."
+        }
+      ],
+      "chat": [
+        {
+          "id": "ch01",
+          "ten": "Methane",
+          "noi_dung": "Alkane C1, công thức phân tử CH4.",
+          "cong_thuc_hoa_hoc": "CH4",
+          "cong_thuc_cau_tao": "CH4"
+        },
+        {
+          "id": "ch02",
+          "ten": "Ethane",
+          "noi_dung": "Alkane C2, công thức phân tử C2H6.",
+          "cong_thuc_hoa_hoc": "C2H6",
+          "cong_thuc_cau_tao": "CH3–CH3"
+        },
+        {
+          "id": "ch03",
+          "ten": "Propane",
+          "noi_dung": "Alkane C3, công thức phân tử C3H8.",
+          "cong_thuc_hoa_hoc": "C3H8",
+          "cong_thuc_cau_tao": "CH3–CH2–CH3"
+        },
+        {
+          "id": "ch04",
+          "ten": "Butane",
+          "noi_dung": "Alkane C4, công thức phân tử C4H10.",
+          "cong_thuc_hoa_hoc": "C4H10",
+          "cong_thuc_cau_tao": "CH3–CH2–CH2–CH3"
+        }
+      ],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m03",
+      "ten": "Phản ứng cháy của alkane",
+      "khai_niem": [],
+      "chat": [],
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Phản ứng cháy của alkane",
+          "noi_dung": "Khi đốt cháy alkane trong không khí thu được sản phẩm chủ yếu là khí carbon dioxide và hơi nước, phản ứng toả nhiệt mạnh. Một phần alkane cháy không hoàn toàn tạo muội than và carbon monoxide. Các alkane khá bền ở điều kiện thường, không phản ứng với acid, base và nhiều chất khác.",
+          "loai_tinh_chat": "Tính chất hoá học"
+        }
+      ],
+      "phan_ung": [],
+      "phuong_trinh": [
+        {
+          "id": "pt01",
+          "ten": "Phản ứng cháy của propane",
+          "noi_dung": "C3H8 + 5O2 -> 3CO2 + 4H2O (điều kiện: t°)",
+          "dieu_kien_phan_ung": "t°"
+        },
+        {
+          "id": "pt02",
+          "ten": "Phản ứng cháy của butane",
+          "noi_dung": "C4H10 + 13/2 O2 -> 4CO2 + 5H2O (điều kiện: t°)",
+          "dieu_kien_phan_ung": "t°"
+        }
+      ],
+      "dieu_che": [],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm: Tìm hiểu về phản ứng cháy của butane",
+          "noi_dung": "Đốt cháy khí butane từ bật lửa gas trong bình tam giác úp ngược đến khi thành bình mờ đi, quay xuôi bình và đổ nước vôi trong vào lắc đều."
+        }
+      ],
+      "ung_dung": []
+    },
+    {
+      "id": "m04",
+      "ten": "Ứng dụng làm nhiên liệu của alkane",
+      "khai_niem": [],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": [
+        {
+          "id": "ud01",
+          "ten": "Ứng dụng làm nhiên liệu của alkane",
+          "noi_dung": "- Nhiên liệu khí hoá lỏng: propane và butane dùng cho bật lửa, bếp gas,... - Nhiên liệu lỏng: các alkane lỏng làm xăng, dầu hoả, dầu diesel, nhiên liệu phản lực (jet fuel). - Nhiên liệu rắn: các alkane rắn làm nến paraffin."
+        }
+      ]
+    }
+  ]
+}

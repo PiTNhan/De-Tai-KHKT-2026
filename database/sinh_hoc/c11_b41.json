@@ -1,0 +1,60 @@
+{
+  "id": "c11_b41",
+  "mon": "Sinh học",
+  "lop": 9,
+  "chuong": {
+    "id": "c11",
+    "ten": "Di truyền học Mendel. Cơ sở phân tử của hiện tượng di truyền"
+  },
+  "bai": {
+    "so": "41",
+    "ten": "Đột biến gene"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Khái niệm đột biến gene",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Đột biến gene và đột biến điểm",
+          "noi_dung": "Những biến đổi trong cấu trúc của gene được gọi là đột biến gene. Đột biến chỉ liên quan đến một cặp nucleotide trên gene gọi là đột biến điểm, gồm ba dạng: mất một cặp nucleotide, thêm một cặp nucleotide, thay thế một cặp nucleotide (ví dụ: ở người, đột biến thay thế T–A bằng A–T ở gene Hbβ gây bệnh thiếu máu hồng cầu hình liềm)."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Ý nghĩa và tác hại của đột biến gene",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Ý nghĩa của đột biến gene đối với đa dạng sinh học và thực tiễn",
+          "noi_dung": "Đối với đa dạng sinh học: tạo ra nhiều allele mới, qua giao phối xuất hiện nhiều kiểu gene và kiểu hình mới, góp phần tạo đa dạng sinh học (ví dụ: hệ nhóm máu ABO ở người do 3 allele IA, IB, IO). Đối với thực tiễn: một số đột biến có lợi cung cấp nguyên liệu cho chọn giống (như giống lúa CM5 chịu mặn, chịu rét; dùng tia gamma tạo nấm sợi đột biến tăng sản sinh penicillin)."
+        },
+        {
+          "id": "kn02",
+          "ten": "Tác hại của đột biến gene",
+          "noi_dung": "Đột biến có thể làm gene bất hoạt, tế bào thiếu hoặc không có sản phẩm của gene, gây rối loạn sinh lí, sinh hoá và bệnh, tật di truyền. Đa số đột biến gene là lặn và có hại cho thể đột biến vì phá vỡ sự hài hoà trong kiểu gene; một số trung tính. Tính có lợi hay có hại phụ thuộc vào tổ hợp gene và điều kiện môi trường."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "c14_b49",
+  "mon": "Sinh học",
+  "lop": 9,
+  "chuong": {
+    "id": "c14",
+    "ten": "Tiến hoá"
+  },
+  "bai": {
+    "so": "49",
+    "ten": "Khái niệm tiến hoá và các hình thức chọn lọc"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Khái niệm tiến hoá",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Tiến hoá sinh học",
+          "noi_dung": "Tiến hoá sinh học là sự thay đổi các đặc tính di truyền của quần thể sinh vật qua các thế hệ nối tiếp nhau theo thời gian."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Chọn lọc nhân tạo",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Chọn lọc nhân tạo",
+          "noi_dung": "Quá trình con người chọn lọc từ dạng ban đầu nhằm phát hiện, giữ lại, nhân giống những cá thể mang đặc tính tốt (theo yêu cầu đề ra) và loại thải cá thể thiếu các đặc tính đó nhằm nâng cao năng suất, chất lượng vật nuôi và cây trồng (và chủng vi sinh vật) được gọi là chọn lọc nhân tạo (ví dụ: từ cây mù tạt hoang dại tạo súp lơ hoa, cải Brussels, su hào, cải xoăn, bắp cải, súp lơ xanh)."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m03",
+      "ten": "Chọn lọc tự nhiên",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Chọn lọc tự nhiên",
+          "noi_dung": "Chọn lọc tự nhiên là quá trình các cá thể thích nghi hơn với môi trường sống sẽ có khả năng sống sót và sinh sản cao hơn, dẫn đến số lượng cá thể có đặc điểm thích nghi (biến dị di truyền) trở nên phổ biến trong quần thể (ví dụ: bướm Biston betularia; côn trùng kháng thuốc trừ sâu; vi khuẩn kháng kháng sinh; virus mới kháng vaccine)."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    }
+  ]
+}

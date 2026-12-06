@@ -1,0 +1,69 @@
+{
+  "id": "c01_b03",
+  "mon": "Vật lí",
+  "lop": 9,
+  "chuong": {
+    "id": "c01",
+    "ten": "Năng lượng cơ học"
+  },
+  "bai": {
+    "so": "03",
+    "ten": "Cơ năng"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Cơ năng",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Cơ năng",
+          "noi_dung": "Tổng động năng và thế năng được gọi là cơ năng của vật. Động năng và thế năng có thể chuyển hoá qua lại lẫn nhau."
+        }
+      ],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [
+        {
+          "id": "ct01",
+          "ten": "Công thức tính cơ năng",
+          "noi_dung": "W_C = W_đ + W_t = 1/2 m v^2 + P h. Đơn vị của cơ năng là jun (J).",
+          "bieu_thuc": "W_C = W_đ + W_t = (1/2) * m * v^2 + P * h",
+          "don_vi": "J (jun)"
+        }
+      ],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m02",
+      "ten": "Sự chuyển hoá năng lượng",
+      "khai_niem": [],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [
+        {
+          "id": "qt01",
+          "ten": "Bảo toàn và không bảo toàn cơ năng",
+          "noi_dung": "Nếu cơ năng của vật không chuyển hoá thành dạng năng lượng khác thì tổng động năng và thế năng của vật luôn không đổi, cơ năng của vật được bảo toàn. Trong nhiều trường hợp, cơ năng có thể chuyển hoá thành các dạng năng lượng khác, khi đó cơ năng không được bảo toàn."
+        }
+      ],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm về sự chuyển hoá động năng – thế năng (con lắc đơn)",
+          "noi_dung": "Kéo vật nặng đến vị trí A ở độ cao h rồi thả nhẹ, vật chuyển động đến vị trí thấp nhất O rồi đi lên đến B và ngược lại. Động năng và thế năng chuyển hoá qua lại lẫn nhau; sau một thời gian độ cao giảm dần do cơ năng chuyển hoá thành dạng năng lượng khác."
+        }
+      ],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    }
+  ]
+}

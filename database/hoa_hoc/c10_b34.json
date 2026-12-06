@@ -1,0 +1,82 @@
+{
+  "id": "c10_b34",
+  "mon": "Hóa học",
+  "lop": 9,
+  "chuong": {
+    "id": "c10",
+    "ten": "Khai thác tài nguyên từ vỏ Trái Đất"
+  },
+  "bai": {
+    "so": "34",
+    "ten": "Khai thác đá vôi. Công nghiệp silicate"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Khai thác đá vôi",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Nguồn đá vôi và thành phần chính",
+          "noi_dung": "Đá vôi tìm thấy ở dãy núi đá, mỏ đá hay bãi vỏ, xương động vật ở ven biển. Thành phần chính của đá vôi là calcium carbonate (CaCO3), là chất rắn màu trắng, không tan trong nước."
+        }
+      ],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": [
+        {
+          "id": "ud01",
+          "ten": "Ứng dụng từ đá vôi",
+          "noi_dung": "- Đá vôi nghiền: làm chất độn cao su, chất độn sản xuất chất dẻo, dùng trong công nghiệp thuỷ tinh, xi măng,... - Calcium oxide (vôi sống, CaO): chất rắn màu trắng, hút ẩm mạnh, phản ứng với nước tạo Ca(OH)2; dùng sản xuất thuỷ tinh, chất tạo xỉ luyện kim, xử lí nước thải, khử chua đất, khử trùng. - Calcium hydroxide (Ca(OH)2): chất rắn màu trắng, ít tan trong nước tạo nước vôi trong; dùng khử chua đất trồng, sản xuất clorua vôi tẩy trắng và khử trùng."
+        }
+      ]
+    },
+    {
+      "id": "m02",
+      "ten": "Công nghiệp silicate",
+      "khai_niem": [],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [
+        {
+          "id": "pt01",
+          "ten": "Các phương trình hoá học sản xuất thuỷ tinh",
+          "noi_dung": "CaCO3 -> CaO + CO2 (t°); CaO + SiO2 -> CaSiO3 (t°); Na2CO3 + SiO2 -> Na2SiO3 + CO2 (t°)",
+          "dieu_kien_phan_ung": "t°"
+        }
+      ],
+      "dieu_che": [
+        {
+          "id": "dc01",
+          "ten": "Sản xuất đồ gốm",
+          "noi_dung": "Gạch ngói: nghiền, phối trộn nguyên liệu (đất sét, nước,...) thành khối dẻo -> tạo hình -> phơi (sấy) khô -> nung ở nhiệt độ cao. Đồ sứ: nghiền, phối trộn (đất sét trắng, cát trắng, nước,...) -> tạo hình -> phơi (sấy) khô -> nung lần thứ nhất -> tráng men, trang trí rồi nung lần hai."
+        },
+        {
+          "id": "dc02",
+          "ten": "Sản xuất thuỷ tinh",
+          "noi_dung": "Thuỷ tinh thông thường là hỗn hợp sodium silicate, calcium silicate sản xuất từ cát trắng, đá vôi và soda (Na2CO3). Các công đoạn: trộn nguyên liệu theo tỉ lệ thích hợp -> nung trong lò khoảng 1400 °C thành thuỷ tinh dạng nhão -> làm nguội từ từ được thuỷ tinh dẻo, ép thổi thành đồ vật.",
+          "nguyen_lieu": "Cát trắng (SiO2), đá vôi (CaCO3), soda (Na2CO3)"
+        },
+        {
+          "id": "dc03",
+          "ten": "Sản xuất xi măng",
+          "noi_dung": "Xi măng là vật liệu kết dính dạng bột mịn, màu lục xám. Sản xuất bằng cách nghiền nhỏ đá vôi, trộn với đất sét nhiều SiO2 và ít quặng sắt -> nung ở 1400–1600 °C thu được clanhke (clinker) -> nghiền clanhke với thạch cao (CaSO4.2H2O khoảng 5%) và phụ gia thành xi măng.",
+          "nguyen_lieu": "Đá vôi, đất sét giàu SiO2, quặng sắt, thạch cao (CaSO4.2H2O)"
+        }
+      ],
+      "thi_nghiem": [],
+      "ung_dung": [
+        {
+          "id": "ud01",
+          "ten": "Ứng dụng của silicon và hợp chất chứa silicon",
+          "noi_dung": "Silicon chiếm 28,2% khối lượng vỏ Trái Đất (chỉ sau oxygen), tồn tại dạng hợp chất SiO2 hoặc muối silicate. Silicon tinh khiết là vật liệu bán dẫn chế tạo vi mạch điện tử, thiết bị quang điện, cảm biến, pin Mặt Trời,... Thạch anh (SiO2 nguyên chất) dùng trong máy phát siêu âm, dụng cụ quang học, thuỷ tinh chịu nhiệt, sợi cáp quang,..."
+        }
+      ]
+    }
+  ]
+}

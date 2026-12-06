@@ -1,0 +1,133 @@
+{
+  "id": "c02_b08",
+  "mon": "Vật lí",
+  "lop": 9,
+  "chuong": {
+    "id": "c02",
+    "ten": "Ánh sáng"
+  },
+  "bai": {
+    "so": "08",
+    "ten": "Thấu kính"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Cấu tạo thấu kính và phân loại",
+      "khai_niem": [],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [
+        {
+          "id": "tb01",
+          "ten": "Cấu tạo và phân loại thấu kính",
+          "noi_dung": "Thấu kính là một khối đồng chất trong suốt (thuỷ tinh, nhựa,...) giới hạn bởi hai mặt cong hoặc một mặt cong và một mặt phẳng. Dựa trên hình dạng chia thành hai loại: thấu kính rìa mỏng (rìa mỏng hơn phần giữa) và thấu kính rìa dày (rìa dày hơn phần giữa). Trong không khí, thấu kính rìa mỏng cho chùm tia ló hội tụ (thấu kính hội tụ); thấu kính rìa dày cho chùm tia ló phân kì (thấu kính phân kì)."
+        }
+      ],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m02",
+      "ten": "Trục chính, quang tâm, tiêu điểm chính và tiêu cự của thấu kính",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Quang tâm",
+          "noi_dung": "Có một điểm O của thấu kính mà mọi tia sáng tới O đều truyền thẳng qua thấu kính. Điểm O gọi là quang tâm của thấu kính."
+        },
+        {
+          "id": "kn02",
+          "ten": "Trục chính",
+          "noi_dung": "Đường thẳng đi qua quang tâm O và vuông góc với tiết diện thẳng của thấu kính gọi là trục chính của thấu kính."
+        },
+        {
+          "id": "kn03",
+          "ten": "Tiêu điểm chính",
+          "noi_dung": "Một chùm tia tới song song với trục chính của thấu kính cho chùm tia ló hội tụ tại một điểm F nằm trên trục chính (đối với thấu kính hội tụ); hoặc đường kéo dài của chùm tia ló hội tụ tại một điểm F nằm trên trục chính (đối với thấu kính phân kì). Điểm F gọi là tiêu điểm chính của thấu kính."
+        },
+        {
+          "id": "kn04",
+          "ten": "Tiêu cự",
+          "noi_dung": "Khoảng cách từ quang tâm O đến tiêu điểm chính F của thấu kính, OF = f gọi là tiêu cự của thấu kính."
+        }
+      ],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m03",
+      "ten": "Đường truyền của tia sáng qua thấu kính",
+      "khai_niem": [],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [
+        {
+          "id": "qt01",
+          "ten": "Giải thích sự truyền ánh sáng qua thấu kính hội tụ và phân kì",
+          "noi_dung": "Hình dung thấu kính được tạo thành bởi các lăng kính nhỏ ghép liền nhau, ở giữa là khối trong suốt hai mặt song song. Với thấu kính hội tụ, các lăng kính có đáy hướng về trục chính nên các tia sáng bị lệch về đáy và hội tụ. Với thấu kính phân kì, các lăng kính có đáy hướng ra xa trục chính."
+        }
+      ],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm quan sát đường truyền ánh sáng qua thấu kính",
+          "noi_dung": "Chiếu lần lượt tia sáng song song với trục chính và tia sáng qua quang tâm O tới thấu kính hội tụ và thấu kính phân kì để quan sát đường đi của tia ló."
+        }
+      ],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m04",
+      "ten": "Sự tạo ảnh của một vật qua thấu kính",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Ảnh thật và ảnh ảo",
+          "noi_dung": "Ảnh không hứng được trên màn gọi là ảnh ảo (ảnh ảo qua thấu kính phân kì tạo bởi đường kéo dài của chùm tia ló). Ảnh hứng được trên màn gọi là ảnh thật (ảnh thật qua thấu kính hội tụ tạo bởi các tia ló qua thấu kính)."
+        }
+      ],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [
+        {
+          "id": "qt01",
+          "ten": "Cách vẽ ảnh tạo bởi thấu kính",
+          "noi_dung": "Xét hai tia sáng: tia tới quang tâm O truyền thẳng; tia song song với trục chính cho tia ló (hoặc đường kéo dài) đi qua tiêu điểm chính F. Giao điểm của chùm tia ló (hoặc đường kéo dài) là ảnh S' của điểm sáng S. Để dựng ảnh A'B' của vật AB vuông góc với trục chính (A trên trục chính), dựng ảnh B' của B rồi hạ B'A' vuông góc với trục chính. Quy ước: ảnh thật vẽ mũi tên nét liền, ảnh ảo vẽ mũi tên nét đứt."
+        },
+        {
+          "id": "qt02",
+          "ten": "Đặc điểm ảnh của vật qua thấu kính hội tụ và phân kì",
+          "noi_dung": "Vật đặt ngoài khoảng tiêu cự của thấu kính hội tụ cho ảnh thật, ngược chiều với vật. Vật đặt trong khoảng tiêu cự của thấu kính hội tụ cho ảnh ảo, lớn hơn vật và cùng chiều với vật. Vật đặt ở mọi vị trí trước thấu kính phân kì luôn cho ảnh ảo, cùng chiều, nhỏ hơn vật."
+        }
+      ],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm kiểm tra đặc điểm ảnh của vật qua thấu kính",
+          "noi_dung": "Dùng bộ thí nghiệm với vật sáng hình chữ F, thấu kính hội tụ (hoặc phân kì), màn chắn trên giá quang học ở các vị trí d > f và d < f để quan sát đặc điểm ảnh."
+        }
+      ],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    }
+  ]
+}

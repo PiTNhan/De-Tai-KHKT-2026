@@ -1,0 +1,171 @@
+{
+  "id": "c06_b20",
+  "mon": "Hóa học",
+  "lop": 9,
+  "chuong": {
+    "id": "c06",
+    "ten": "Kim loại. Sự khác nhau cơ bản giữa phi kim và kim loại"
+  },
+  "bai": {
+    "so": "20",
+    "ten": "Tách kim loại và việc sử dụng hợp kim"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Phương pháp tách kim loại",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Trạng thái tự nhiên và các phương pháp tách kim loại",
+          "noi_dung": "Trong tự nhiên, kim loại chủ yếu tồn tại ở trong quặng dưới dạng hợp chất như oxide, muối,... (quặng bauxite chứa chủ yếu aluminium oxide; quặng hematite chứa chủ yếu iron(III) oxide; quặng sphalerite chứa chủ yếu zinc sulfide); kim loại quý như vàng có thể tồn tại dạng đơn chất. Sau khi làm giàu quặng, tuỳ mức độ hoạt động hoá học của kim loại mà chọn phương pháp: điện phân nóng chảy (tách K, Na, Ca, Mg, Al,...), nhiệt luyện dùng C, CO, H2, Al,... (tách Fe, Zn,...), thuỷ luyện (tách Ag, Au,...)."
+        }
+      ],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Quá trình tách một số kim loại có nhiều ứng dụng",
+      "khai_niem": [],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [
+        {
+          "id": "pt01",
+          "ten": "Điện phân nóng chảy Al2O3",
+          "noi_dung": "2Al2O3 -> 4Al + 3O2 (điều kiện: Điện phân nóng chảy, Cryolite)",
+          "dieu_kien_phan_ung": "Điện phân nóng chảy, Cryolite"
+        },
+        {
+          "id": "pt02",
+          "ten": "Khử Fe2O3 bằng CO",
+          "noi_dung": "Fe2O3 + 3CO -> 2Fe + 3CO2 (điều kiện: t°)",
+          "dieu_kien_phan_ung": "t°"
+        },
+        {
+          "id": "pt03",
+          "ten": "Đốt cháy ZnS",
+          "noi_dung": "2ZnS + 3O2 -> 2ZnO + 2SO2 (điều kiện: t°)",
+          "dieu_kien_phan_ung": "t°"
+        },
+        {
+          "id": "pt04",
+          "ten": "Khử ZnO bằng C",
+          "noi_dung": "ZnO + C -> Zn + CO (điều kiện: t°)",
+          "dieu_kien_phan_ung": "t°"
+        }
+      ],
+      "dieu_che": [
+        {
+          "id": "dc01",
+          "ten": "Tách nhôm ra khỏi aluminium oxide bằng phản ứng điện phân",
+          "noi_dung": "Nguyên liệu: quặng bauxite (thành phần chính Al2O3). Trong công nghiệp, nhôm được sản xuất bằng phương pháp điện phân aluminium oxide nóng chảy (có mặt cryolite để hạ nhiệt độ nóng chảy của Al2O3).",
+          "nguyen_lieu": "Quặng bauxite (Al2O3), cryolite"
+        },
+        {
+          "id": "dc02",
+          "ten": "Tách sắt ra khỏi iron(III) oxide",
+          "noi_dung": "Ở nhiệt độ cao, sắt được tách ra khỏi iron(III) oxide bởi carbon monoxide."
+        },
+        {
+          "id": "dc03",
+          "ten": "Tách kẽm ra khỏi zinc sulfide",
+          "noi_dung": "Quặng chứa zinc sulfide (ZnS) được đốt trong không khí để chuyển thành zinc oxide (ZnO), tiếp theo kẽm được tách ra khỏi ZnO bởi carbon ở nhiệt độ cao."
+        }
+      ],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m03",
+      "ten": "Hợp kim",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Hợp kim và kim loại cơ bản",
+          "noi_dung": "Hợp kim là vật liệu kim loại có chứa ít nhất một kim loại cơ bản và một số kim loại hoặc phi kim khác. Kim loại cơ bản là kim loại chiếm thành phần chính trong hợp kim."
+        }
+      ],
+      "chat": [
+        {
+          "id": "ch01",
+          "ten": "Gang và thép",
+          "noi_dung": "Gang và thép là hai hợp kim quan trọng của sắt với carbon và một số nguyên tố khác (carbon chiếm 2% đến 5% trong gang và dưới 2% trong thép). Thép cứng, đàn hồi, chịu lực nên dùng rộng rãi trong xây dựng, giao thông; gang cứng và giòn hơn thép, thường dùng đúc chi tiết máy, ống dẫn nước, nắp cống,..."
+        },
+        {
+          "id": "ch02",
+          "ten": "Inox",
+          "noi_dung": "Là loại thép đặc biệt, ngoài sắt và carbon còn có các nguyên tố khác như chromium, nickel. Inox cứng và khó bị gỉ, dùng làm đồ gia dụng, thiết bị y tế,..."
+        },
+        {
+          "id": "ch03",
+          "ten": "Đuy-ra (duralumin)",
+          "noi_dung": "Là hợp kim của nhôm với đồng, manganese, magnesium,... Đuy-ra nhẹ tương đương nhôm nhưng bền và cứng hơn nhiều, dùng làm vật liệu chế tạo máy bay, ô tô,..."
+        }
+      ],
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Ưu điểm của hợp kim",
+          "noi_dung": "Hợp kim thường có nhiều ưu điểm vượt trội so với kim loại nguyên chất về độ cứng, độ bền, khả năng chống ăn mòn và gỉ sét, phù hợp với nhiều ứng dụng."
+        }
+      ],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m04",
+      "ten": "Sản xuất gang, thép",
+      "khai_niem": [],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [
+        {
+          "id": "pt01",
+          "ten": "Phản ứng tạo khí CO2 và CO trong lò cao",
+          "noi_dung": "C + O2 -> CO2 (điều kiện: t°); C + CO2 -> 2CO (điều kiện: t°)",
+          "dieu_kien_phan_ung": "t°"
+        },
+        {
+          "id": "pt02",
+          "ten": "Khử Fe2O3 trong lò cao",
+          "noi_dung": "3CO + Fe2O3 -> 2Fe + 3CO2 (điều kiện: t°)",
+          "dieu_kien_phan_ung": "t°"
+        },
+        {
+          "id": "pt03",
+          "ten": "Phản ứng tạo xỉ trong lò cao",
+          "noi_dung": "CaO + SiO2 -> CaSiO3 (điều kiện: t°)",
+          "dieu_kien_phan_ung": "t°"
+        }
+      ],
+      "dieu_che": [
+        {
+          "id": "dc01",
+          "ten": "Sản xuất gang từ nguồn quặng chứa iron(III) oxide",
+          "noi_dung": "Nguyên liệu: quặng sắt (thường là quặng hematite có thành phần chính Fe2O3), than cốc và chất tạo xỉ (CaCO3, SiO2,...). Quặng sắt, than cốc, đá vôi đưa qua miệng lò cao, thổi không khí nóng từ dưới lên. Các giai đoạn: tạo khí CO; khí CO khử oxide sắt tạo sắt nóng chảy hoà tan carbon thành gang lỏng; đá vôi phân huỷ thành CaO kết hợp SiO2 tạo xỉ CaSiO3.",
+          "nguyen_lieu": "Quặng sắt (Fe2O3), than cốc, chất tạo xỉ (CaCO3, SiO2,...)"
+        },
+        {
+          "id": "dc02",
+          "ten": "Sản xuất thép",
+          "noi_dung": "Nguyên liệu chính: gang (hoặc thép phế liệu) và khí oxygen. Thổi khí oxygen vào lò đựng gang nóng chảy ở nhiệt độ cao để đốt cháy các tạp chất trong gang: các oxide dạng khí (CO2, SO2,...) thoát theo khí thải; các oxide dạng rắn (SiO2, MnO2,...) tạo xỉ nhẹ nổi lên trên thép lỏng và được tách ra.",
+          "nguyen_lieu": "Gang (hoặc thép phế liệu), khí oxygen"
+        }
+      ],
+      "thi_nghiem": [],
+      "ung_dung": []
+    }
+  ]
+}

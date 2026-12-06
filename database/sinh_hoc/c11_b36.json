@@ -1,0 +1,101 @@
+{
+  "id": "c11_b36",
+  "mon": "Sinh học",
+  "lop": 9,
+  "chuong": {
+    "id": "c11",
+    "ten": "Di truyền học Mendel. Cơ sở phân tử của hiện tượng di truyền"
+  },
+  "bai": {
+    "so": "36",
+    "ten": "Khái quát về di truyền học"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Di truyền và biến dị",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Di truyền học và vai trò của gene",
+          "noi_dung": "Di truyền học là khoa học nghiên cứu về tính di truyền và biến dị ở các sinh vật. Hiện tượng di truyền và biến dị do nhân tố di truyền nằm trong tế bào (sau này gọi là gene) quy định, do đó gene được xem là trung tâm của di truyền học."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Mendel – người đặt nền móng cho di truyền học",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Ý tưởng của Mendel về nhân tố di truyền",
+          "noi_dung": "Mendel cho rằng đơn vị quy định sự di truyền của một tính trạng tồn tại thành từng cặp, gọi là cặp nhân tố di truyền (ngày nay gọi là cặp gene hay cặp allele, kí hiệu bằng cùng một chữ cái); các nhân tố di truyền không pha trộn vào nhau. Đây là cơ sở cho việc nghiên cứu về gene sau này."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm của Mendel trên đậu hà lan",
+          "noi_dung": "Gregor Johann Mendel (1822 – 1884) chọn đậu hà lan (Pisum sativum) tự thụ phấn qua nhiều thế hệ để tạo cây thuần chủng, sau đó lai các cây khác nhau về một hoặc nhiều cặp tính trạng tương phản (như hoa tím × hoa trắng: F1 thu được 100% hoa tím; F2 thu được cả hoa tím và hoa trắng)."
+        }
+      ],
+      "ung_dung": []
+    },
+    {
+      "id": "m03",
+      "ten": "Một số thuật ngữ và kí hiệu dùng trong nghiên cứu di truyền",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Tính trạng và tính trạng tương phản",
+          "noi_dung": "Tính trạng là đặc điểm về hình thái, cấu tạo, sinh lí của một cơ thể. Tính trạng tương phản là hai trạng thái biểu hiện trái ngược nhau của cùng một loại tính trạng."
+        },
+        {
+          "id": "kn02",
+          "ten": "Tính trạng trội và tính trạng lặn",
+          "noi_dung": "Tính trạng trội biểu hiện ra kiểu hình khi có kiểu gene đồng hợp trội hoặc dị hợp; tính trạng lặn chỉ được biểu hiện ra kiểu hình khi có kiểu gene đồng hợp lặn."
+        },
+        {
+          "id": "kn03",
+          "ten": "Nhân tố di truyền, kiểu hình, kiểu gene, allele",
+          "noi_dung": "Nhân tố di truyền tồn tại thành từng cặp trong nhân tế bào, không hoà trộn vào nhau, chính là gene hay allele. Kiểu hình là tổ hợp toàn bộ tính trạng của cơ thể sinh vật (thực tế chỉ xét một vài tính trạng quan tâm). Kiểu gene là tổ hợp toàn bộ gene trong tế bào của cơ thể sinh vật (thực tế chỉ xét một vài cặp gene liên quan tính trạng quan tâm). Allele là các trạng thái biểu hiện khác nhau của cùng một gene."
+        },
+        {
+          "id": "kn04",
+          "ten": "Cơ thể thuần chủng và dòng thuần",
+          "noi_dung": "Cơ thể thuần chủng về một tính trạng là cơ thể có kiểu gene quy định tính trạng đó đồng hợp (gồm các allele giống nhau). Dòng thuần (giống thuần chủng) là các cơ thể đồng hợp về tất cả các cặp gene, có đặc tính di truyền đồng nhất và ổn định qua các thế hệ."
+        },
+        {
+          "id": "kn05",
+          "ten": "Một số kí hiệu dùng trong nghiên cứu di truyền",
+          "noi_dung": "P: cặp bố mẹ thế hệ xuất phát; ×: kí hiệu phép lai; G: giao tử; ♀: con cái; ♂: con đực; F: thế hệ con (F1: thế hệ con lai đời thứ nhất; F2: thế hệ con sinh ra từ F1 tự thụ phấn hoặc giao phấn giữa các cá thể F1,...)."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    }
+  ]
+}

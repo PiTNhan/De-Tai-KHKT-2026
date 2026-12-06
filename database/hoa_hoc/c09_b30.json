@@ -1,0 +1,95 @@
+{
+  "id": "c09_b30",
+  "mon": "Hóa học",
+  "lop": 9,
+  "chuong": {
+    "id": "c09",
+    "ten": "Lipid. Carbohydrate. Protein. Polymer"
+  },
+  "bai": {
+    "so": "30",
+    "ten": "Tinh bột và cellulose"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Tính chất vật lí và trạng thái tự nhiên",
+      "khai_niem": [],
+      "chat": [
+        {
+          "id": "ch01",
+          "ten": "Tinh bột",
+          "noi_dung": "Chất rắn, dạng bột, màu trắng, không tan trong nước lạnh, tan một phần trong nước nóng tạo hệ keo gọi là hồ tinh bột. Tập trung nhiều ở hạt, củ, quả (gạo, ngô, khoai, sắn,...), đóng vai trò dự trữ năng lượng cho thực vật.",
+          "cong_thuc_hoa_hoc": "(C6H10O5)n"
+        },
+        {
+          "id": "ch02",
+          "ten": "Cellulose",
+          "noi_dung": "Chất rắn, dạng sợi, màu trắng, không tan trong nước và các dung môi hữu cơ thông thường. Tập trung nhiều ở thân cây và vỏ cây (cây thân gỗ, quả bông, tre, nứa, đay, gai), xây dựng thành tế bào thực vật và duy trì độ cứng, hình dáng cây.",
+          "cong_thuc_hoa_hoc": "(C6H10O5)m"
+        }
+      ],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Tính chất hoá học",
+      "khai_niem": [],
+      "chat": [],
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Phản ứng thuỷ phân và phản ứng màu với iodine",
+          "noi_dung": "Tinh bột và cellulose đều bị thuỷ phân tạo thành glucose trong môi trường acid hoặc dưới tác dụng của enzyme (cơ thể người có enzyme thuỷ phân tinh bột nhưng không có enzyme thuỷ phân cellulose). Khác với cellulose, tinh bột phản ứng với iodine tạo hợp chất màu xanh tím.",
+          "loai_tinh_chat": "Tính chất hoá học"
+        }
+      ],
+      "phan_ung": [],
+      "phuong_trinh": [
+        {
+          "id": "pt01",
+          "ten": "Phản ứng thuỷ phân tinh bột và cellulose",
+          "noi_dung": "(C6H10O5)n + nH2O -> nC6H12O6 (glucose) (điều kiện: Enzyme hoặc acid/t°)",
+          "dieu_kien_phan_ung": "Enzyme hoặc acid/t°"
+        }
+      ],
+      "dieu_che": [],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm phản ứng màu của hồ tinh bột với iodine",
+          "noi_dung": "Nhỏ vài giọt dung dịch iodine vào ống nghiệm chứa 5 mL dung dịch hồ tinh bột, tạo hợp chất có màu xanh tím."
+        },
+        {
+          "id": "tn02",
+          "ten": "Thí nghiệm thuỷ phân tinh bột",
+          "noi_dung": "Đun nóng hồ tinh bột có mặt dung dịch HCl 2 M trong nước sôi khoảng 10 phút, để nguội rồi thử với dung dịch iodine để kiểm chứng phản ứng thuỷ phân."
+        }
+      ],
+      "ung_dung": []
+    },
+    {
+      "id": "m03",
+      "ten": "Ứng dụng",
+      "khai_niem": [],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": [
+        {
+          "id": "ud01",
+          "ten": "Ứng dụng của tinh bột và cellulose",
+          "noi_dung": "Tinh bột là nguồn dinh dưỡng chính của con người; trong công nghiệp dùng sản xuất hồ dán, ethylic alcohol và hoá chất khác. Cellulose dùng sản xuất giấy, tơ sợi, vật liệu gỗ tự nhiên/công nghiệp và tổng hợp nhiều hoá chất như ethylic alcohol,..."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "c04_b15",
+  "mon": "Vật lí",
+  "lop": 9,
+  "chuong": {
+    "id": "c04",
+    "ten": "Điện từ"
+  },
+  "bai": {
+    "so": "15",
+    "ten": "Tác dụng của dòng điện xoay chiều"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Tác dụng nhiệt",
+      "khai_niem": [],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [
+        {
+          "id": "ht01",
+          "ten": "Tác dụng nhiệt của dòng điện xoay chiều",
+          "noi_dung": "Dòng điện xoay chiều chạy qua vật dẫn làm nó nóng lên, chứng tỏ dòng điện xoay chiều có tác dụng nhiệt (ví dụ: máy sấy tóc, bình nước nóng, ấm đun nước,...)."
+        }
+      ],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m02",
+      "ten": "Tác dụng phát sáng",
+      "khai_niem": [],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [
+        {
+          "id": "ht01",
+          "ten": "Tác dụng phát sáng của dòng điện xoay chiều",
+          "noi_dung": "Dòng điện xoay chiều chạy qua đèn sợi đốt, đèn huỳnh quang,... làm đèn phát sáng chứng tỏ dòng điện xoay chiều có tác dụng phát sáng."
+        }
+      ],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m03",
+      "ten": "Tác dụng từ",
+      "khai_niem": [],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [
+        {
+          "id": "ht01",
+          "ten": "Tác dụng từ của dòng điện xoay chiều",
+          "noi_dung": "Dòng điện xoay chiều chạy trong dây dẫn thẳng hay trong cuộn dây dẫn sinh ra từ trường chứng tỏ dòng điện xoay chiều có tác dụng từ (kiểm chứng bằng thí nghiệm cuộn dây có dòng điện xoay chiều hút đinh sắt)."
+        }
+      ],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m04",
+      "ten": "Tác dụng sinh lí",
+      "khai_niem": [],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [
+        {
+          "id": "ht01",
+          "ten": "Tác dụng sinh lí của dòng điện xoay chiều",
+          "noi_dung": "Nếu sơ ý để cho dòng điện xoay chiều đi qua cơ thể thì dòng điện sẽ làm các cơ co giật, có thể làm tim ngừng đập, ngạt thở, thần kinh bị tê liệt, chứng tỏ dòng điện xoay chiều có tác dụng sinh lí."
+        }
+      ],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [
+        {
+          "id": "ud01",
+          "ten": "Ứng dụng tác dụng sinh lí trong y học",
+          "noi_dung": "Trong y học, ứng dụng tác dụng sinh lí của dòng điện xoay chiều thích hợp để điều trị một số bệnh, như máy khử rung tim."
+        }
+      ],
+      "bang_so_lieu": []
+    }
+  ]
+}

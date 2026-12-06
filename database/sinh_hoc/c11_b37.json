@@ -1,0 +1,73 @@
+{
+  "id": "c11_b37",
+  "mon": "Sinh học",
+  "lop": 9,
+  "chuong": {
+    "id": "c11",
+    "ten": "Di truyền học Mendel. Cơ sở phân tử của hiện tượng di truyền"
+  },
+  "bai": {
+    "so": "37",
+    "ten": "Các quy luật di truyền của Mendel"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Quy luật phân li",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Phép lai phân tích",
+          "noi_dung": "Phép lai giữa cơ thể mang tính trạng trội với cơ thể mang tính trạng lặn để kiểm tra kiểu gene của cơ thể mang tính trạng trội được gọi là phép lai phân tích (nếu Fa đồng tính thì cơ thể cần kiểm tra có kiểu gene đồng hợp trội AA; nếu Fa phân tính 1:1 thì có kiểu gene dị hợp Aa)."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [
+        {
+          "id": "ql01",
+          "ten": "Quy luật phân li",
+          "noi_dung": "Mỗi tính trạng do một cặp nhân tố di truyền (cặp allele) quy định. Khi giảm phân hình thành giao tử, các allele trong cặp phân li đồng đều về các giao tử nên mỗi giao tử chỉ chứa một allele của cặp (50% giao tử chứa allele này, 50% giao tử chứa allele kia). Sự tổ hợp tự do và ngẫu nhiên của các loại giao tử khi thụ tinh tạo ở F2 tỉ lệ kiểu hình 3 trội : 1 lặn."
+        }
+      ],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm lai một tính trạng của Mendel",
+          "noi_dung": "Mendel lai các giống đậu hà lan thuần chủng khác nhau về một tính trạng tương phản (dạng hạt trơn × nhăn; màu hạt vàng × xanh; chiều cao thân cao × thấp; màu hoa tím × trắng). F1 đồng tính (100% tính trạng trội); F2 phân tính theo tỉ lệ xấp xỉ 3 trội : 1 lặn."
+        }
+      ],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Quy luật phân li độc lập",
+      "khai_niem": [],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [
+        {
+          "id": "ql01",
+          "ten": "Quy luật phân li độc lập",
+          "noi_dung": "Các cặp nhân tố di truyền (cặp allele) quy định các tính trạng khác nhau. Trong quá trình hình thành giao tử, cặp allele này phân li độc lập với cặp allele khác, tạo ra các loại giao tử có tỉ lệ bằng nhau; sự tổ hợp ngẫu nhiên khi thụ tinh tạo ở F2 16 kiểu tổ hợp với tỉ lệ kiểu hình 9 : 3 : 3 : 1."
+        }
+      ],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm lai hai tính trạng của Mendel",
+          "noi_dung": "Lai cây đậu hà lan thuần chủng hạt vàng, vỏ trơn (AABB) với cây hạt xanh, vỏ nhăn (aabb). F1 thu được 100% cây hạt vàng, vỏ trơn (AaBb). Cho 15 cây F1 tự thụ phấn thu được F2 gồm 556 hạt với 4 kiểu hình: 315 vàng, trơn; 108 vàng, nhăn; 101 xanh, trơn; 32 xanh, nhăn (tỉ lệ 9 : 3 : 3 : 1)."
+        }
+      ],
+      "ung_dung": []
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "c08_b26",
+  "mon": "Hóa học",
+  "lop": 9,
+  "chuong": {
+    "id": "c08",
+    "ten": "Ethylic alcohol và acetic acid"
+  },
+  "bai": {
+    "so": "26",
+    "ten": "Ethylic alcohol"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Công thức và đặc điểm cấu tạo",
+      "khai_niem": [],
+      "chat": [
+        {
+          "id": "ch01",
+          "ten": "Ethylic alcohol (ethanol)",
+          "noi_dung": "Ethylic alcohol (ethanol) là hợp chất hữu cơ có công thức phân tử C2H6O. Trong phân tử có nhóm –OH, đây là nhóm nguyên tử gây nên tính chất đặc trưng của ethylic alcohol.",
+          "cong_thuc_hoa_hoc": "C2H6O",
+          "cong_thuc_cau_tao": "CH3–CH2–OH"
+        }
+      ],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Tính chất vật lí",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Độ cồn",
+          "noi_dung": "Độ cồn là số mililít ethylic alcohol nguyên chất có trong 100 mL dung dịch ở 20 °C. Thường kí hiệu là X° hoặc X% vol."
+        }
+      ],
+      "chat": [],
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Tính chất vật lí của ethylic alcohol",
+          "noi_dung": "Chất lỏng, không màu, có mùi đặc trưng, vị cay, sôi ở 78,3 °C, khối lượng riêng 0,789 g/mL (ở 20 °C), tan vô hạn trong nước, hoà tan được nhiều chất như iodine, benzene,...",
+          "loai_tinh_chat": "Tính chất vật lí"
+        }
+      ],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m03",
+      "ten": "Tính chất hoá học",
+      "khai_niem": [],
+      "chat": [],
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Phản ứng cháy và phản ứng với kim loại mạnh",
+          "noi_dung": "Ethylic alcohol dễ cháy trong không khí tạo CO2, hơi nước và toả nhiều nhiệt. Các kim loại mạnh như Na, K thay thế được nguyên tử hydrogen trong nhóm –OH của ethylic alcohol, tạo khí hydrogen.",
+          "loai_tinh_chat": "Tính chất hoá học"
+        }
+      ],
+      "phan_ung": [],
+      "phuong_trinh": [
+        {
+          "id": "pt01",
+          "ten": "Phản ứng đốt cháy ethylic alcohol",
+          "noi_dung": "C2H5OH + 3O2 -> 2CO2 + 3H2O (điều kiện: t°)",
+          "dieu_kien_phan_ung": "t°"
+        },
+        {
+          "id": "pt02",
+          "ten": "Ethylic alcohol tác dụng với natri",
+          "noi_dung": "2C2H5OH + 2Na -> 2C2H5ONa + H2"
+        }
+      ],
+      "dieu_che": [],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm phản ứng cháy của ethylic alcohol",
+          "noi_dung": "Đốt khoảng 1 mL ethylic alcohol trong bát sứ bằng que đóm dài; ethylic alcohol dễ cháy tạo thành carbon dioxide, hơi nước và toả nhiều nhiệt."
+        },
+        {
+          "id": "tn02",
+          "ten": "Thí nghiệm phản ứng giữa natri và ethylic alcohol",
+          "noi_dung": "Cho khoảng 5 mL ethylic alcohol tuyệt đối vào ống nghiệm, thêm mẫu natri bằng hạt ngô; có bọt khí hydrogen thoát ra."
+        }
+      ],
+      "ung_dung": []
+    },
+    {
+      "id": "m04",
+      "ten": "Điều chế",
+      "khai_niem": [],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [
+        {
+          "id": "pt01",
+          "ten": "Lên men tinh bột tạo ethylic alcohol",
+          "noi_dung": "(C6H10O5)n + nH2O -> nC6H12O6 (enzyme) -> 2nC2H5OH + 2nCO2 (enzyme)",
+          "dieu_kien_phan_ung": "enzyme"
+        },
+        {
+          "id": "pt02",
+          "ten": "Cộng nước vào ethylene",
+          "noi_dung": "CH2=CH2 + H2O -> C2H5OH (điều kiện: t°, H+)",
+          "dieu_kien_phan_ung": "t°, H+"
+        }
+      ],
+      "dieu_che": [
+        {
+          "id": "dc01",
+          "ten": "Điều chế ethylic alcohol từ tinh bột",
+          "noi_dung": "Lên men các nguyên liệu chứa tinh bột (gạo, ngô, sắn,...), rỉ đường hoặc nguyên liệu chứa cellulose."
+        },
+        {
+          "id": "dc02",
+          "ten": "Điều chế ethylic alcohol từ ethylene",
+          "noi_dung": "Phản ứng cộng nước vào ethylene dùng để sản xuất ethylic alcohol trong công nghiệp."
+        }
+      ],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m05",
+      "ten": "Ứng dụng",
+      "khai_niem": [],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": [
+        {
+          "id": "ud01",
+          "ten": "Ứng dụng của ethylic alcohol",
+          "noi_dung": "Làm dung môi trong mĩ phẩm, dược phẩm, vecni, sơn,...; sản xuất dung dịch sát khuẩn; sản xuất đồ uống có cồn; sản xuất nhiên liệu sinh học; điều chế acetic acid, ester."
+        }
+      ]
+    },
+    {
+      "id": "m06",
+      "ten": "Tác hại của việc lạm dụng rượu, bia, đồ uống có cồn",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Tác hại của việc lạm dụng đồ uống có cồn",
+          "noi_dung": "Sử dụng quá nhiều đồ uống có cồn tăng nguy cơ viêm gan, viêm loét dạ dày, tăng huyết áp, xơ vữa động mạch, tổn thương hệ thần kinh, rối loạn tâm thần; là nguyên nhân gây tai nạn giao thông, tai nạn lao động, bạo lực gia đình và xã hội."
+        }
+      ],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "c12_b42",
+  "mon": "Sinh học",
+  "lop": 9,
+  "chuong": {
+    "id": "c12",
+    "ten": "Di truyền nhiễm sắc thể"
+  },
+  "bai": {
+    "so": "42",
+    "ten": "Nhiễm sắc thể và bộ nhiễm sắc thể"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Nhiễm sắc thể",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Khái niệm nhiễm sắc thể (NST)",
+          "noi_dung": "Khi nhuộm tế bào bằng thuốc nhuộm kiềm tính và quan sát dưới kính hiển vi quang học, trong nhân tế bào xuất hiện các cấu trúc bắt màu đậm với thuốc nhuộm và biến đổi hình dạng trong quá trình phân chia, gọi là nhiễm sắc thể (NST)."
+        }
+      ],
+      "cau_tao": [
+        {
+          "id": "ctr01",
+          "ten": "Hình dạng và cấu trúc của nhiễm sắc thể",
+          "noi_dung": "Hình dạng NST quan sát rõ ở kì giữa (trạng thái kép, đóng xoắn cực đại), có dạng hình que, chữ V, chữ X hoặc hình hạt. Mỗi NST kép gồm hai chromatid chị em gắn với nhau ở tâm động (tâm cân, tâm mút, tâm lệch). NST được cấu tạo bởi DNA và protein histone: mỗi chromatid gồm một phân tử DNA liên kết với nhiều phân tử protein histone tạo sợi nhiễm sắc, cuộn xoắn qua nhiều mức độ tạo NST. Trong nhân tế bào, NST là cấu trúc mang gene, các gene sắp xếp theo chiều dọc trên NST."
+        }
+      ],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Bộ nhiễm sắc thể",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Cặp NST tương đồng, bộ NST lưỡng bội (2n) và đơn bội (n)",
+          "noi_dung": "Trong nhân tế bào sinh dưỡng, các NST tồn tại thành từng cặp giống nhau về hình dạng, kích thước và cấu trúc gọi là cặp NST tương đồng. Bộ NST gồm các cặp NST tương đồng gọi là bộ NST lưỡng bội (2n). Trong giao tử, mỗi cặp NST tương đồng chỉ còn một chiếc, gọi là bộ NST đơn bội (n)."
+        },
+        {
+          "id": "kn02",
+          "ten": "Tính chất đặc trưng của bộ nhiễm sắc thể",
+          "noi_dung": "Mỗi loài sinh vật có một bộ NST riêng, đặc trưng về số lượng, hình dạng và cấu trúc của NST (ví dụ: Người 2n=46, Tinh tinh 2n=48, Gà 2n=78, Cà chua 2n=24, Ruồi giấm 2n=8, Đậu hà lan 2n=14, Ngô 2n=20, Lúa nước 2n=24, Bắp cải 2n=18). Sự khác nhau về số lượng NST giữa các loài không phản ánh mức độ tiến hoá."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m03",
+      "ten": "Thực hành: Quan sát tiêu bản nhiễm sắc thể dưới kính hiển vi",
+      "khai_niem": [],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thực hành quan sát tiêu bản nhiễm sắc thể dưới kính hiển vi",
+          "noi_dung": "Chuẩn bị kính hiển vi quang học (vật kính 10×, 40×, 100×), dầu soi kính hiển vi, giấy mềm, cồn 70°, tiêu bản cố định NST. Quan sát ở vật kính nhỏ (10×) để chọn vùng tế bào kì giữa, chuyển sang 40× và 100× (nhỏ giọt dầu soi) để quan sát rõ số lượng, hình dạng NST, sau đó lau sạch dầu bằng cồn 70°."
+        }
+      ],
+      "ung_dung": []
+    }
+  ]
+}

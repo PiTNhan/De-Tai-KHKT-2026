@@ -1,0 +1,86 @@
+{
+  "id": "c06_b21",
+  "mon": "Hóa học",
+  "lop": 9,
+  "chuong": {
+    "id": "c06",
+    "ten": "Kim loại. Sự khác nhau cơ bản giữa phi kim và kim loại"
+  },
+  "bai": {
+    "so": "21",
+    "ten": "Sự khác nhau cơ bản giữa phi kim và kim loại"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Ứng dụng của một số phi kim quan trọng",
+      "khai_niem": [],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": [
+        {
+          "id": "ud01",
+          "ten": "Carbon và các dạng tồn tại",
+          "noi_dung": "Trong tự nhiên, đơn chất carbon tồn tại ở dạng kim cương, than chì (graphite), carbon vô định hình (than gỗ, than xương, mồ hóng,...). Than gỗ, than xương có tính hấp phụ (giữ trên bề mặt các phân tử chất khí, chất tan trong dung dịch); than hoạt tính dùng trong mặt nạ phòng độc, chất khử màu, khử mùi. Than cốc dùng làm nhiên liệu, nguyên liệu luyện kim; than chì làm điện cực, chất bôi trơn, ruột bút chì; kim cương làm đồ trang sức, mũi khoan, dao cắt kính."
+        },
+        {
+          "id": "ud02",
+          "ten": "Lưu huỳnh (sulfur)",
+          "noi_dung": "Là nguyên liệu quan trọng dùng trong lưu hoá cao su, sản xuất dược phẩm, sản xuất sulfuric acid, sản xuất thuốc diệt nấm, sản xuất pháo hoa, diêm."
+        },
+        {
+          "id": "ud03",
+          "ten": "Chlorine",
+          "noi_dung": "Dùng để khử trùng nước sinh hoạt; sản xuất nước Javel, chất tẩy rửa; tẩy trắng vải, sợi, bột giấy; sản xuất chất dẻo,..."
+        }
+      ]
+    },
+    {
+      "id": "m02",
+      "ten": "Sự khác nhau giữa phi kim và kim loại",
+      "khai_niem": [],
+      "chat": [],
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Sự khác nhau về tính chất vật lí",
+          "noi_dung": "- Tính dẫn điện: kim loại dẫn điện tốt, phi kim thường không dẫn điện (silicon tinh khiết là chất bán dẫn, than chì dẫn điện yếu hơn kim loại). - Nhiệt độ nóng chảy, nhiệt độ sôi: phần lớn phi kim có nhiệt độ nóng chảy, nhiệt độ sôi thấp hơn kim loại; ở nhiệt độ thường hầu hết kim loại ở thể rắn (trừ thuỷ ngân lỏng), phi kim có thể ở thể khí, lỏng (bromine) hoặc rắn. - Khối lượng riêng: phần lớn phi kim có khối lượng riêng nhỏ hơn kim loại.",
+          "loai_tinh_chat": "Tính chất vật lí"
+        },
+        {
+          "id": "tc02",
+          "ten": "Sự khác nhau về tính chất hoá học",
+          "noi_dung": "- Phản ứng của kim loại với phi kim: kim loại dễ nhường electron tạo ion dương, phi kim dễ nhận electron tạo ion âm. - Phản ứng với oxygen: kim loại tác dụng với oxygen thường tạo oxide base, phi kim tác dụng với oxygen thường tạo oxide acid.",
+          "loai_tinh_chat": "Tính chất hoá học"
+        }
+      ],
+      "phan_ung": [],
+      "phuong_trinh": [
+        {
+          "id": "pt01",
+          "ten": "Natri tác dụng với chlorine",
+          "noi_dung": "2Na + Cl2 -> 2NaCl (Na -> Na+ + 1e; Cl + 1e -> Cl-)"
+        },
+        {
+          "id": "pt02",
+          "ten": "Magnesium tác dụng với oxygen",
+          "noi_dung": "2Mg + O2 -> 2MgO (điều kiện: t°)",
+          "dieu_kien_phan_ung": "t°"
+        },
+        {
+          "id": "pt03",
+          "ten": "Lưu huỳnh tác dụng với oxygen",
+          "noi_dung": "S + O2 -> SO2 (điều kiện: t°)",
+          "dieu_kien_phan_ung": "t°"
+        }
+      ],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    }
+  ]
+}

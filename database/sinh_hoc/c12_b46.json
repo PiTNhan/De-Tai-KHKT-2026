@@ -1,0 +1,85 @@
+{
+  "id": "c12_b46",
+  "mon": "Sinh học",
+  "lop": 9,
+  "chuong": {
+    "id": "c12",
+    "ten": "Di truyền nhiễm sắc thể"
+  },
+  "bai": {
+    "so": "46",
+    "ten": "Đột biến nhiễm sắc thể"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Khái niệm đột biến nhiễm sắc thể",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Đột biến nhiễm sắc thể",
+          "noi_dung": "Các nhân tố môi trường bên trong và bên ngoài cơ thể tác động vào quá trình nhân đôi, nguyên phân, giảm phân, thụ tinh dẫn đến những biến đổi về cấu trúc hoặc số lượng của một hoặc nhiều NST trong tế bào, gọi là đột biến NST."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Đột biến cấu trúc nhiễm sắc thể",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Đột biến cấu trúc nhiễm sắc thể",
+          "noi_dung": "Đột biến cấu trúc NST là những biến đổi làm thay đổi cấu trúc của NST, gồm các dạng: mất đoạn, lặp đoạn, đảo đoạn và chuyển đoạn."
+        },
+        {
+          "id": "kn02",
+          "ten": "Ý nghĩa và tác hại của đột biến cấu trúc NST",
+          "noi_dung": "Ý nghĩa: cấu trúc lại các gene trong hệ gene, có thể tạo kiểu hình mới cung cấp nguyên liệu cho tiến hoá và chọn giống; lặp đoạn có thể tăng số bản sao gene có lợi; ứng dụng loại bỏ gene có hại. Tác hại: có thể làm hỏng gene, mất gene, mất cân bằng hệ gene gây giảm sức sống, giảm sinh sản hoặc gây chết (ví dụ: chuyển đoạn NST số 9 và 22 gây ung thư bạch cầu tuỷ cấp tính; mất đoạn cánh ngắn NST số 5 gây hội chứng cri-du-chat / mèo kêu)."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m03",
+      "ten": "Đột biến số lượng nhiễm sắc thể",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Đột biến lệch bội và đột biến đa bội",
+          "noi_dung": "- Đột biến lệch bội: làm tăng hoặc giảm số lượng NST ở một hoặc một số cặp NST tương đồng (ví dụ: hội chứng Edward có 3 NST số 18, 2n+1=47; hội chứng Down có 3 NST số 21; hội chứng Klinefelter 44A+XXY). - Đột biến đa bội: làm tăng đều số lượng NST ở tất cả các cặp NST tương đồng, bộ NST lớn hơn 2n (ví dụ: củ cải đường tam bội 3n=27)."
+        },
+        {
+          "id": "kn02",
+          "ten": "Ý nghĩa và tác hại của đột biến số lượng NST",
+          "noi_dung": "Thể đa bội thường gặp ở thực vật, có cơ quan sinh dưỡng lớn, sinh trưởng nhanh, chống chịu tốt, góp phần hình thành loài mới và tạo giống năng suất cao (lúa mì 6n, nho 3n, bông 4n, dưa hấu/chuối/cà chua 3n không hạt, tôm sú 3n). Đột biến lệch bội thường gây hại do mất cân bằng hệ gene (giảm sức sống, dị dạng, vô sinh, gây chết) và được dùng trong nghiên cứu di truyền học."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    }
+  ]
+}

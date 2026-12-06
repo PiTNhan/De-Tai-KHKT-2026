@@ -1,0 +1,57 @@
+{
+  "id": "c06_b19",
+  "mon": "Hóa học",
+  "lop": 9,
+  "chuong": {
+    "id": "c06",
+    "ten": "Kim loại. Sự khác nhau cơ bản giữa phi kim và kim loại"
+  },
+  "bai": {
+    "so": "19",
+    "ten": "Dãy hoạt động hoá học"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Xây dựng dãy hoạt động hoá học",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Dãy hoạt động hoá học của kim loại",
+          "noi_dung": "Khi quan sát phản ứng của kim loại với các chất khác nhau, có thể sắp xếp các kim loại thành dãy theo thứ tự khả năng phản ứng giảm dần, gọi là dãy hoạt động hoá học: K, Na, Ca, Mg, Al, Zn, Fe, Pb, H, Cu, Ag, Au."
+        }
+      ],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm khảo sát mức độ hoạt động hoá học của Na, Fe, Cu, H, Ag",
+          "noi_dung": "1. Cho Na, Fe, Cu tác dụng với nước. 2. Cho đinh sắt và dây đồng tác dụng với dung dịch HCl. 3. Cho dây đồng tác dụng với dung dịch AgNO3 2%."
+        }
+      ],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Ý nghĩa dãy hoạt động hoá học",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Ý nghĩa của dãy hoạt động hoá học",
+          "noi_dung": "- Từ trái sang phải, mức độ hoạt động hoá học giảm dần. - Các kim loại hoạt động hoá học mạnh như K, Na, Ca,... tác dụng được với nước ở điều kiện thường, giải phóng khí hydrogen. - Kim loại đứng trước H có thể tác dụng với dung dịch acid, giải phóng khí hydrogen. - Kim loại đứng trước (trừ K, Na, Ca,...) có thể đẩy kim loại đứng sau ra khỏi dung dịch muối."
+        }
+      ],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    }
+  ]
+}

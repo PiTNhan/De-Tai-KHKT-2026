@@ -1,0 +1,55 @@
+{
+  "id": "c11_b39",
+  "mon": "Sinh học",
+  "lop": 9,
+  "chuong": {
+    "id": "c11",
+    "ten": "Di truyền học Mendel. Cơ sở phân tử của hiện tượng di truyền"
+  },
+  "bai": {
+    "so": "39",
+    "ten": "Tái bản DNA và phiên mã tạo RNA"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Quá trình tái bản DNA",
+      "khai_niem": [],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [
+        {
+          "id": "qt01",
+          "ten": "Diễn biến quá trình tái bản DNA",
+          "noi_dung": "Diễn ra trong nhân tế bào ở sinh vật nhân thực (hoặc vùng nhân ở sinh vật nhân sơ) trước khi tế bào bước vào giai đoạn phân chia, gồm 3 giai đoạn: Giai đoạn 1 (Khởi đầu): DNA tháo xoắn tách thành hai mạch đơn. Giai đoạn 2 (Kéo dài): Các nucleotide tự do liên kết với các nucleotide trên mỗi mạch khuôn của DNA theo nguyên tắc bổ sung (A liên kết với T bằng 2 liên kết hydrogen, G liên kết với C bằng 3 liên kết hydrogen). Giai đoạn 3 (Kết thúc): Hai mạch đơn gồm một mạch mới tổng hợp và một mạch khuôn xoắn trở lại với nhau, tạo ra hai phân tử DNA mới giống nhau và giống DNA ban đầu."
+        }
+      ],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Quá trình phiên mã",
+      "khai_niem": [],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [
+        {
+          "id": "qt01",
+          "ten": "Quá trình phiên mã tạo RNA",
+          "noi_dung": "Phiên mã là quá trình tổng hợp các phân tử RNA dựa trên trình tự polynucleotide của gene (DNA), diễn ra trong nhân tế bào ở sinh vật nhân thực (hoặc vùng nhân ở sinh vật nhân sơ). Thông tin di truyền trên chuỗi polynucleotide của gene được dùng làm khuôn tổng hợp chuỗi polynucleotide tương ứng của RNA theo nguyên tắc bổ sung: A liên kết với U, T liên kết với A, G liên kết với C và C liên kết với G (gồm 3 giai đoạn: Khởi đầu, Kéo dài, Kết thúc với sự tham gia của RNA polymerase)."
+        }
+      ],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    }
+  ]
+}

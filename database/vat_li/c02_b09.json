@@ -1,0 +1,62 @@
+{
+  "id": "c02_b09",
+  "mon": "Vật lí",
+  "lop": 9,
+  "chuong": {
+    "id": "c02",
+    "ten": "Ánh sáng"
+  },
+  "bai": {
+    "so": "09",
+    "ten": "Thực hành đo tiêu cự của thấu kính hội tụ"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Chuẩn bị",
+      "khai_niem": [],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [
+        {
+          "id": "ct01",
+          "ten": "Công thức phương pháp đối xứng (phương pháp Silbermann)",
+          "noi_dung": "Khi đặt vật AB vuông góc trục chính cách thấu kính khoảng d = 2f thì ảnh rõ nét cách thấu kính khoảng d' = d = 2f và có kích thước bằng vật. Tiêu cự được tính bằng: f = (d + d') / 4.",
+          "bieu_thuc": "f = (d + d') / 4"
+        }
+      ],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [
+        {
+          "id": "tb01",
+          "ten": "Dụng cụ đo tiêu cự thấu kính hội tụ",
+          "noi_dung": "Nguồn sáng; vật sáng bằng kính mờ hình chữ F; thấu kính hội tụ; màn chắn; giá quang học đồng trục; nguồn điện, dây nối."
+        }
+      ],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m02",
+      "ten": "Cách tiến hành",
+      "khai_niem": [],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Các bước đo tiêu cự thấu kính hội tụ bằng phương pháp Silbermann",
+          "noi_dung": "Bước 1: Đo chiều cao h của vật hình chữ F. Bước 2: Đặt vật và màn chắn sát thấu kính, dịch đồng thời vật và màn chắn ra xa dần những khoảng bằng nhau cho đến khi thu được ảnh rõ nét trên màn, ghi d và d'. Bước 3: Đo chiều cao h' của ảnh. Lặp lại hai lần nữa và tính giá trị trung bình của tiêu cự f_tb = (d_tb + d'_tb) / 4."
+        }
+      ],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    }
+  ]
+}

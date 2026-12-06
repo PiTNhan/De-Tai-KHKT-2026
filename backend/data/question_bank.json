@@ -1,0 +1,26 @@
+
+{
+    "questions": [
+        {
+            "id_cau_hoi": "vl_dong_nang_001",
+            "mon": "KHTN",
+            "phan_mon": "Vật lí",
+            "ma_bai": "c01_b02",
+            "ma_muc": "m01",
+            "ma_kien_thuc": "kn01",
+            "loai_kien_thuc": "khai_niem",
+            "loai_cau_hoi": "trac_nghiem",
+            "do_kho": "nhan_biet",
+            "noi_dung": "Năng lượng mà vật có được do chuyển động gọi là gì?",
+            "lua_chon": {
+                "A": "Động năng",
+                "B": "Thế năng trọng trường",
+                "C": "Công thức tính động năng",
+                "D": "Công thức tính thế năng trọng trường"
+            },
+            "dap_an": "A",
+            "diem": 1,
+            "giai_thich": "Năng lượng mà vật có được do chuyển động gọi là động năng."
+        }
+    ]
+}

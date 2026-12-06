@@ -1,0 +1,61 @@
+{
+  "id": "c12_b45",
+  "mon": "Sinh học",
+  "lop": 9,
+  "chuong": {
+    "id": "c12",
+    "ten": "Di truyền nhiễm sắc thể"
+  },
+  "bai": {
+    "so": "45",
+    "ten": "Di truyền liên kết"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Quy luật di truyền liên kết",
+      "khai_niem": [],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [
+        {
+          "id": "ql01",
+          "ten": "Di truyền liên kết (liên kết gene)",
+          "noi_dung": "Di truyền liên kết là hiện tượng các gene quy định các tính trạng cùng nằm trên một NST có xu hướng di truyền cùng nhau trong quá trình giảm phân (hạn chế biến dị tổ hợp, đảm bảo sự di truyền bền vững của nhóm tính trạng)."
+        }
+      ],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm của Morgan trên ruồi giấm",
+          "noi_dung": "Năm 1910, Thomas Hunt Morgan lai ruồi giấm thuần chủng thân xám, cánh dài với thân đen, cánh cụt: F1 thu được 100% thân xám, cánh dài. Cho ruồi đực F1 lai phân tích với ruồi cái thân đen, cánh cụt, Fa thu được 50% thân xám, cánh dài : 50% thân đen, cánh cụt."
+        }
+      ],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Ứng dụng về di truyền liên kết",
+      "khai_niem": [],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": [
+        {
+          "id": "ud01",
+          "ten": "Ứng dụng di truyền liên kết trong chọn giống",
+          "noi_dung": "Dựa trên bản đồ gene, trong chọn giống nông nghiệp người ta ứng dụng di truyền liên kết để chọn hoặc chuyển những gene quy định tính trạng tốt nằm trên cùng một NST tạo nhóm tính trạng tốt luôn đi cùng nhau (ví dụ: kháng thuốc diệt cỏ, kháng sâu bệnh, tăng sản lượng, nâng cao giá trị dinh dưỡng)."
+        }
+      ]
+    }
+  ]
+}

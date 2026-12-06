@@ -1,4 +1,28 @@
-venv/
+
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+venv/
+.venv/
+
+# Environment and secrets
 .env
+.env.*
+
+# AI embedding cache
+backend/data/*.npy
+backend/data/bge_m3_metadata*.json
+
+# Runtime student data
+backend/data/*.sqlite3
+
+# Temporary Word files
+~$*.docx
+~WRL*.tmp
+
+# Backup database
+database_chuan_cuoi/
+database_chuan_cuoi.zip
+
+# IDE
+.vscode/

@@ -1,0 +1,91 @@
+{
+  "id": "c05_b16",
+  "mon": "Vật lí",
+  "lop": 9,
+  "chuong": {
+    "id": "c05",
+    "ten": "Năng lượng với cuộc sống"
+  },
+  "bai": {
+    "so": "16",
+    "ten": "Vòng năng lượng trên Trái Đất. Năng lượng hoá thạch"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Vòng năng lượng trên Trái Đất",
+      "khai_niem": [],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [
+        {
+          "id": "qt01",
+          "ten": "Vòng năng lượng giữa các vật sống",
+          "noi_dung": "Vòng năng lượng giữa các vật sống là quá trình chuyển đổi năng lượng từ nguồn thực vật (quang hợp hấp thụ năng lượng mặt trời chuyển hoá thành hoá năng trong đường hữu cơ) đến các động vật (lấy đường từ thức ăn và qua hô hấp chuyển hoá thành CO2, nước và năng lượng ATP). Thực vật lại hấp thụ năng lượng mặt trời chuyển CO2 và nước thành đường hữu cơ."
+        },
+        {
+          "id": "qt02",
+          "ten": "Vòng năng lượng theo vòng tuần hoàn của nước",
+          "noi_dung": "Ánh sáng mặt trời chiếu xuống làm nóng nước và khí quyển, tạo sự chênh lệch nhiệt độ sinh ra gió, dòng hải lưu; nước bốc hơi, ngưng tụ thành mây, mưa, tạo dòng chảy mặt đất và nước ngầm chảy ra đại dương. Qua đó, năng lượng từ Mặt Trời chuyển hoá thành năng lượng từ gió, dòng chảy, sóng biển, dòng biển."
+        }
+      ],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m02",
+      "ten": "Năng lượng hoá thạch",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Năng lượng hoá thạch",
+          "noi_dung": "Năng lượng hoá thạch được tạo ra từ các nhiên liệu hoá thạch, bao gồm than mỏ, dầu mỏ, khí mỏ dầu và khí thiên nhiên. Nguồn năng lượng này hình thành từ việc phân huỷ xác các vật sống qua hàng triệu năm, có nguồn gốc từ Mặt Trời."
+        }
+      ],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [
+        {
+          "id": "qt01",
+          "ten": "Quá trình hình thành dầu mỏ",
+          "noi_dung": "Thực vật và xác sinh vật biển tích tụ dưới đáy đại dương tạo trầm tích, bị biến đổi bởi vi khuẩn, chìm sâu dưới áp suất và nhiệt độ cao thành bùn đen, dầu mỏ; dầu mỏ dần nổi lên tích tụ trong các túi đá thành mỏ dầu."
+        },
+        {
+          "id": "qt02",
+          "ten": "Ưu điểm và nhược điểm của năng lượng hoá thạch",
+          "noi_dung": "Ưu điểm: nguồn sẵn có, dễ khai thác, chế biến, vận chuyển, dễ tích trữ khối lượng lớn, công nghệ phổ biến, chi phí rẻ. Nhược điểm: hình thành mất hàng triệu năm nên dần cạn kiệt; khai thác, xử lí, phân phối gây thay đổi địa tầng, động đất, thay đổi hệ sinh thái; đốt cháy thải chất rắn và khí CO2, CO, NO2, NO, SO2,... gây ô nhiễm môi trường và hiệu ứng nhà kính."
+        }
+      ],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m03",
+      "ten": "Các yếu tố ảnh hưởng đến giá nhiên liệu hoá thạch",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Các yếu tố ảnh hưởng đến giá nhiên liệu hoá thạch",
+          "noi_dung": "Giá nhiên liệu phụ thuộc vào chi phí khai thác (thăm dò, khoan khai thác, vận chuyển, tích trữ lưu kho, xử lí các vấn đề môi trường liên quan) và các yếu tố như nhu cầu sử dụng và cung cầu trên thị trường, tình hình kinh tế toàn cầu, chính sách của các quốc gia có trữ lượng nhiên liệu lớn,..."
+        }
+      ],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    }
+  ]
+}

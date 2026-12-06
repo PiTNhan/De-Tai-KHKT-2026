@@ -1,0 +1,112 @@
+{
+  "id": "c02_b07",
+  "mon": "Vật lí",
+  "lop": 9,
+  "chuong": {
+    "id": "c02",
+    "ten": "Ánh sáng"
+  },
+  "bai": {
+    "so": "07",
+    "ten": "Lăng kính"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Cấu tạo của lăng kính",
+      "khai_niem": [],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [
+        {
+          "id": "tb01",
+          "ten": "Cấu tạo và đặc trưng quang học của lăng kính",
+          "noi_dung": "Lăng kính là một khối trong suốt, đồng chất, được giới hạn bởi hai mặt phẳng không song song, thường có dạng lăng trụ hình tam giác. Các phần tử gồm: hai mặt bên, cạnh (giao tuyến hai mặt bên), đáy (mặt đối diện cạnh), góc chiết quang A (góc hợp bởi hai mặt bên), mặt phẳng tiết diện chính (vuông góc với các cạnh). Về quang học, lăng kính đặc trưng bởi góc chiết quang A và chiết suất n của chất làm lăng kính."
+        }
+      ],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m02",
+      "ten": "Hiện tượng tán sắc ánh sáng",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Ánh sáng đơn sắc",
+          "noi_dung": "Ánh sáng đơn sắc là ánh sáng có một màu nhất định và không bị tán sắc khi đi qua lăng kính."
+        }
+      ],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [
+        {
+          "id": "ht01",
+          "ten": "Hiện tượng tán sắc ánh sáng",
+          "noi_dung": "Khi chiếu một chùm ánh sáng trắng hẹp đi qua lăng kính, ta thu được dải màu từ đỏ đến tím (quang phổ của ánh sáng trắng). Hiện tượng này gọi là hiện tượng tán sắc ánh sáng. Lăng kính có tác dụng tách riêng các chùm sáng màu có sẵn trong chùm sáng trắng cho mỗi chùm đi theo một phương khác nhau."
+        }
+      ],
+      "qua_trinh": [],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm 1 & 2: Hiện tượng tán sắc ánh sáng",
+          "noi_dung": "Chiếu chùm ánh sáng trắng hẹp qua lăng kính thu được dải màu từ đỏ đến tím (đỏ, da cam, vàng, lục, lam, chàm, tím). Khi dùng tấm kính lọc sắc đỏ hoặc tím, ánh sáng đơn sắc không bị tách thành nhiều màu khác."
+        }
+      ],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m03",
+      "ten": "Sự truyền ánh sáng đơn sắc qua lăng kính",
+      "khai_niem": [],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [
+        {
+          "id": "qt01",
+          "ten": "Đường truyền tia sáng đơn sắc qua lăng kính",
+          "noi_dung": "Chiếu tới mặt bên AB tia sáng SI nằm trong mặt phẳng tiết diện chính ABC, tia sáng khúc xạ tại I, đến mặt bên kia tại J lại khúc xạ và ló ra ngoài theo tia ló JR. Góc D hợp bởi tia tới SI và tia ló JR gọi là góc lệch của tia sáng khi đi qua lăng kính. Khi tia sáng truyền từ không khí đến mặt bên của lăng kính thì tia ló ra khỏi lăng kính lệch về phía đáy so với tia tới."
+        }
+      ],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m04",
+      "ten": "Màu sắc của vật",
+      "khai_niem": [],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [
+        {
+          "id": "ht01",
+          "ten": "Sự nhìn thấy màu sắc của vật",
+          "noi_dung": "Màu sắc của một vật được nhìn thấy phụ thuộc vào màu sắc của ánh sáng bị vật đó hấp thụ và phản xạ. Dưới ánh sáng trắng, vật có màu nào là do nó phản xạ ánh sáng màu đó vào mắt ta và hấp thụ những màu còn lại. Vật màu đen hấp thụ tất cả các ánh sáng màu và không có ánh sáng phản xạ."
+        },
+        {
+          "id": "ht02",
+          "ten": "Tạo ánh sáng đơn sắc bằng tấm lọc màu",
+          "noi_dung": "Chiếu ánh sáng trắng qua tấm lọc màu (tấm kính màu hoặc mảnh giấy bóng có màu): tấm lọc màu nào thì hấp thụ ít ánh sáng có màu đó nhưng hấp thụ mạnh ánh sáng có màu khác."
+        }
+      ],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "c13_b48",
+  "mon": "Sinh học",
+  "lop": 9,
+  "chuong": {
+    "id": "c13",
+    "ten": "Di truyền học với con người và đời sống"
+  },
+  "bai": {
+    "so": "48",
+    "ten": "Ứng dụng công nghệ di truyền vào đời sống"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Ứng dụng công nghệ di truyền trong nông nghiệp",
+      "khai_niem": [],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": [
+        {
+          "id": "ud01",
+          "ten": "Tạo giống cây trồng biến đổi gene",
+          "noi_dung": "Sử dụng plasmid như thể truyền (vector) cho phép cài gene đích vào hệ gene của cây để cây có tính trạng mới (ví dụ: ngô Bt kháng sâu từ vi khuẩn Bacillus thuringiensis; lúa vàng tổng hợp β-carotene; đu đủ kháng virus)."
+        },
+        {
+          "id": "ud02",
+          "ten": "Tạo vật nuôi chuyển gene",
+          "noi_dung": "Tạo giống vật nuôi mang gene quy định đặc tính mong muốn như bò, dê chuyển gene sinh trưởng nhanh hoặc trong sữa có thành phần protein làm thuốc sinh học."
+        }
+      ]
+    },
+    {
+      "id": "m02",
+      "ten": "Ứng dụng công nghệ di truyền trong y tế và pháp y",
+      "khai_niem": [],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": [
+        {
+          "id": "ud01",
+          "ten": "Ứng dụng trong y tế và pháp y",
+          "noi_dung": "- Y tế: tạo dòng tế bào hoặc cơ thể mang gene đích sản xuất protein/RNA làm thuốc sinh học (erythropoietin trị thiếu máu, insulin trị đái tháo đường, vaccine mRNA phòng COVID-19,...); dùng virus làm vector chuyển gene lành vào tế bào thay thế gene bệnh (liệu pháp gene). - Pháp y: đối chiếu dấu vết DNA hiện trường với nghi phạm để xác định thủ phạm; xác định huyết thống, danh tính hài cốt liệt sĩ, tử thi."
+        }
+      ]
+    },
+    {
+      "id": "m03",
+      "ten": "Ứng dụng công nghệ di truyền trong làm sạch môi trường và an toàn sinh học",
+      "khai_niem": [],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": [
+        {
+          "id": "ud01",
+          "ten": "Ứng dụng làm sạch môi trường và an toàn sinh học",
+          "noi_dung": "Tạo chủng vi khuẩn tổng hợp enzyme phân giải chất gây ô nhiễm (xăng dầu, chất thải công nghiệp) để làm sạch môi trường; sử dụng dấu vết DNA xác định và loại bỏ tác nhân gây mất an toàn sinh học (vi khuẩn gây ngộ độc thực phẩm, vũ khí sinh học)."
+        }
+      ]
+    },
+    {
+      "id": "m04",
+      "ten": "Đạo đức sinh học trong nghiên cứu và ứng dụng công nghệ di truyền",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Đạo đức sinh học",
+          "noi_dung": "Đạo đức sinh học đề cập việc đánh giá được các lợi ích, rủi ro của công nghệ để mỗi người kiểm soát hành vi khi ứng dụng công nghệ một cách chính đáng và tuân thủ các quy định, phù hợp với đạo đức xã hội."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    }
+  ]
+}

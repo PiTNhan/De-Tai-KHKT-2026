@@ -1,0 +1,107 @@
+{
+  "id": "c12_b43",
+  "mon": "Sinh học",
+  "lop": 9,
+  "chuong": {
+    "id": "c12",
+    "ten": "Di truyền nhiễm sắc thể"
+  },
+  "bai": {
+    "so": "43",
+    "ten": "Nguyên phân và giảm phân"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Nguyên phân",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Ý nghĩa di truyền học của nguyên phân",
+          "noi_dung": "Đối với cơ thể đa bào: giúp các thế hệ tế bào luôn nhận được bộ NST giống nhau và giống tế bào mẹ; ở loài sinh sản vô tính giúp truyền nguyên vẹn bộ NST cho thế hệ con. Đối với cơ thể đơn bào nhân thực: là hình thức sinh sản tạo thế hệ con có vật chất di truyền giống tế bào mẹ."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [
+        {
+          "id": "qt01",
+          "ten": "Khái niệm và diễn biến nguyên phân",
+          "noi_dung": "Nguyên phân là hình thức phân bào có ở hầu hết tế bào sinh dưỡng và tế bào sinh sản đang ở giai đoạn sinh trưởng. Diễn ra qua hai giai đoạn: phân chia nhân (4 kì: kì đầu, kì giữa, kì sau, kì cuối; NST nhân đôi trước khi vào kì đầu) và phân chia tế bào chất (đồng thời với kì cuối). Qua mỗi lần nguyên phân, từ một tế bào mẹ tạo ra hai tế bào con có bộ NST giống nhau và giống tế bào mẹ."
+        }
+      ],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Giảm phân",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Ý nghĩa di truyền học của giảm phân",
+          "noi_dung": "Giảm phân tạo giao tử đơn bội (n), kết hợp với thụ tinh khôi phục bộ NST lưỡng bội (2n) ở hợp tử, giúp duy trì ổn định bộ NST đặc trưng của loài. Đồng thời tạo các giao tử chứa tổ hợp NST khác nhau, qua thụ tinh ngẫu nhiên tạo biến dị tổ hợp, cung cấp nguồn biến dị di truyền phong phú cho quần thể."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [
+        {
+          "id": "qt01",
+          "ten": "Khái niệm và diễn biến giảm phân",
+          "noi_dung": "Giảm phân diễn ra ở các tế bào tham gia sinh sản hữu tính (tế bào sinh dục giai đoạn chín). Gồm hai lần phân chia tế bào kế tiếp nhau (giảm phân I và giảm phân II), trong đó NST chỉ nhân đôi một lần trước khi vào giảm phân I. Từ một tế bào mẹ (2n) qua giảm phân tạo ra 4 tế bào con (giao tử) có bộ NST đơn bội (n), giảm đi một nửa so với tế bào sinh dưỡng."
+        }
+      ],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m03",
+      "ten": "Phân biệt nguyên phân, giảm phân và mối quan hệ giữa nguyên phân, giảm phân",
+      "khai_niem": [],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [
+        {
+          "id": "qh01",
+          "ten": "Mối quan hệ giữa nguyên phân, giảm phân và thụ tinh trong sinh sản hữu tính",
+          "noi_dung": "Ở sinh vật sinh sản hữu tính, bộ NST đặc trưng của loài được duy trì ổn định qua các thế hệ cơ thể nhờ sự phối hợp của ba quá trình: nguyên phân, giảm phân (2n -> n) và thụ tinh (n + n -> 2n)."
+        }
+      ],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m04",
+      "ten": "Ứng dụng của nguyên phân và giảm phân trong thực tiễn",
+      "khai_niem": [],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": [
+        {
+          "id": "ud01",
+          "ten": "Ứng dụng của nguyên phân và giảm phân",
+          "noi_dung": "Nuôi cấy mô thực vật nhân nhanh cây cùng kiểu gene (nguyên phân); nuôi cấy tế bào phôi tạo ngân hàng tế bào gốc điều trị bệnh (nguyên phân); thụ tinh trong ống nghiệm phục vụ điều trị hiếm muộn (giảm phân và thụ tinh); nuôi cấy tế bào ung thư phục vụ nghiên cứu khoa học (nguyên phân)."
+        }
+      ]
+    }
+  ]
+}

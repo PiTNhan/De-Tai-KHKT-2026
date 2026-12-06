@@ -1,0 +1,102 @@
+{
+  "id": "c07_b22",
+  "mon": "Hóa học",
+  "lop": 9,
+  "chuong": {
+    "id": "c07",
+    "ten": "Giới thiệu về chất hữu cơ. Hydrocarbon và nguồn nhiên liệu"
+  },
+  "bai": {
+    "so": "22",
+    "ten": "Giới thiệu về hợp chất hữu cơ"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Khái niệm hợp chất hữu cơ và hoá học hữu cơ",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Hợp chất hữu cơ",
+          "noi_dung": "Hợp chất của carbon là hợp chất hữu cơ, trừ carbon monoxide, carbon dioxide, các muối carbonate,..."
+        },
+        {
+          "id": "kn02",
+          "ten": "Hoá học hữu cơ",
+          "noi_dung": "Ngành khoa học chuyên nghiên cứu về các hợp chất hữu cơ là một chuyên ngành của ngành Hoá học, được đặt tên là chuyên ngành Hoá học hữu cơ."
+        }
+      ],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Công thức phân tử và công thức cấu tạo",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Công thức phân tử",
+          "noi_dung": "Công thức phân tử là công thức cho biết thành phần nguyên tố và số lượng nguyên tử của mỗi nguyên tố trong phân tử."
+        },
+        {
+          "id": "kn02",
+          "ten": "Công thức cấu tạo",
+          "noi_dung": "Công thức cấu tạo là công thức cho biết trật tự liên kết và cách thức liên kết giữa các nguyên tử trong phân tử. Liên kết cộng hoá trị giữa hai nguyên tử bằng một cặp electron dùng chung gọi là liên kết đơn (–); bằng hai cặp electron dùng chung gọi là liên kết đôi (=). Có thể viết dạng đầy đủ hoặc dạng thu gọn."
+        }
+      ],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m03",
+      "ten": "Đặc điểm cấu tạo hợp chất hữu cơ",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Đặc điểm cấu tạo hợp chất hữu cơ",
+          "noi_dung": "Thành phần phân tử hợp chất hữu cơ nhất thiết phải chứa nguyên tố carbon, thường có hydrogen, oxygen, nitrogen, chlorine, sulfur,... Liên kết hoá học chủ yếu là liên kết cộng hoá trị. Carbon luôn có hoá trị IV, các nguyên tử carbon có thể liên kết với nhau tạo thành mạch carbon (mạch hở không phân nhánh, mạch hở phân nhánh, mạch vòng). Có nhiều chất hữu cơ khác nhau nhưng có cùng công thức phân tử; tính chất của hợp chất hữu cơ phụ thuộc đồng thời vào thành phần phân tử và cấu tạo hoá học."
+        }
+      ],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m04",
+      "ten": "Phân loại hợp chất hữu cơ",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Hydrocarbon",
+          "noi_dung": "Hydrocarbon là loại hợp chất hữu cơ mà thành phần phân tử chỉ chứa các nguyên tố carbon và hydrogen."
+        },
+        {
+          "id": "kn02",
+          "ten": "Dẫn xuất của hydrocarbon",
+          "noi_dung": "Dẫn xuất của hydrocarbon là loại hợp chất hữu cơ mà trong thành phần phân tử, ngoài nguyên tố carbon còn có nguyên tố khác như oxygen, nitrogen, chlorine,... và thường có hydrogen."
+        }
+      ],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    }
+  ]
+}

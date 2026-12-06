@@ -1,0 +1,60 @@
+{
+  "id": "c14_b51",
+  "mon": "Sinh học",
+  "lop": 9,
+  "chuong": {
+    "id": "c14",
+    "ten": "Tiến hoá"
+  },
+  "bai": {
+    "so": "51",
+    "ten": "Sự phát sinh và phát triển sự sống trên Trái Đất"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Các giai đoạn phát sinh và phát triển sự sống trên Trái Đất",
+      "khai_niem": [],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [
+        {
+          "id": "qt01",
+          "ten": "Sự phát sinh sự sống: Tiến hoá hoá học và Tiến hoá tiền sinh học",
+          "noi_dung": "- Giai đoạn tiến hoá hoá học (tổng hợp vô sinh): từ các nguyên tố C, H, O, N của phân tử vô cơ trong khí quyển nguyên thuỷ tổng hợp nên chất hai nguyên tố, phân tử hữu cơ đơn giản (amino acid, nucleotide, carbohydrate, lipid), rồi hợp chất hữu cơ phức tạp (RNA, DNA, protein, phospholipid). - Giai đoạn tiến hoá tiền sinh học: hình thành lớp màng phospholipid kép -> hình thành tế bào sơ khai -> xuất hiện phân tử tự sao chép (RNA, sau đó DNA mạch kép)."
+        },
+        {
+          "id": "qt02",
+          "ten": "Sự phát triển sự sống: Sinh vật nhân sơ, nhân thực và đa bào",
+          "noi_dung": "- Xuất hiện sinh vật nhân sơ từ tế bào sơ khai dưới tác động của chọn lọc tự nhiên. - Xuất hiện sinh vật nhân thực (đơn bào nhân thực đầu tiên) từ tế bào nhân sơ (cộng sinh với vi khuẩn quang hợp, vi khuẩn hiếu khí). - Xuất hiện sinh vật đa bào (đầu tiên là tảo nhỏ cách đây khoảng 1,8 tỉ năm) và đa dạng hoá sinh vật đa bào qua các đợt tuyệt chủng hàng loạt và tiến hoá thích nghi."
+        }
+      ],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Sự phát sinh loài người",
+      "khai_niem": [],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [
+        {
+          "id": "qt01",
+          "ten": "Các giai đoạn chính phát sinh loài người",
+          "noi_dung": "Theo bằng chứng hoá thạch và phân tử, từ tổ tiên chung trải qua các giai đoạn chính: Australopithecus (người vượn phương nam, tối cổ, cách 2–8 triệu năm) -> Homo habilis (người khéo léo, cổ đại, cách 1,6–2,5 triệu năm) -> Homo erectus (người đứng thẳng, cổ đại, cách 35 000–1,7 triệu năm) -> Homo neanderthalensis (người Neanderthal, cận đại, xuất hiện cách 600 000 năm, tuyệt chủng cách 40 000 năm) và Homo sapiens (người tinh khôn, hiện đại, xuất hiện ở châu Phi khoảng 100 000–150 000 năm trước)."
+        }
+      ],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "c13_b47",
+  "mon": "Sinh học",
+  "lop": 9,
+  "chuong": {
+    "id": "c13",
+    "ten": "Di truyền học với con người và đời sống"
+  },
+  "bai": {
+    "so": "47",
+    "ten": "Di truyền học với con người"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Tính trạng ở người",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Tính trạng ở người",
+          "noi_dung": "Ở người, một số tính trạng thường dùng để phân biệt người này với người kia như chiều cao, dạng tóc, màu mắt, màu da, má lúm đồng tiền,..."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Bệnh và tật di truyền ở người",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Bệnh di truyền, tật di truyền và hội chứng",
+          "noi_dung": "Đột biến NST và đột biến gene gây ra bệnh, tật di truyền. Những thay đổi bất thường về hình thái trên cơ thể do đột biến gây ra gọi là tật di truyền; những rối loạn chức năng của các cơ quan trên cơ thể do đột biến gây ra gọi là bệnh di truyền. Một số bệnh di truyền biểu hiện phức tạp với nhiều triệu chứng gọi là hội chứng."
+        },
+        {
+          "id": "kn02",
+          "ten": "Một số hội chứng ở người (Down, Turner)",
+          "noi_dung": "- Hội chứng Down: trẻ chậm phát triển trí tuệ, cổ ngắn, lưỡi dày,... chủ yếu do thừa một NST số 21 (trên 90%), chuyển đoạn NST 21 hoặc đột biến nhiều gene. - Hội chứng Turner: bề ngoài là nữ, chậm lớn, cổ và ngực to ngang, tuyến vú không phát triển; do thiếu một NST giới tính X hoặc mất đoạn trên NST X."
+        },
+        {
+          "id": "kn03",
+          "ten": "Một số bệnh di truyền ở người (câm điếc bẩm sinh, bạch tạng)",
+          "noi_dung": "- Bệnh câm điếc bẩm sinh: điếc bẩm sinh dẫn đến không có khả năng nghe, nói; trên 75% do đột biến gene lặn trên NST thường hoặc NST X. - Bệnh bạch tạng: da, mắt, tóc,... màu nhạt; do đột biến gene lặn trên NST thường tổng hợp melanin."
+        },
+        {
+          "id": "kn04",
+          "ten": "Một số tật di truyền ở người",
+          "noi_dung": "Tật hở khe môi, hàm (ảnh hưởng ăn uống, phát âm, răng miệng; phần lớn do đột biến gene); tật dính hoặc thừa ngón tay, ngón chân (ảnh hưởng cầm nắm, đi, chạy; liên quan khoảng 20 gene). Các tật di truyền có thể được khắc phục và tạo hình thẩm mĩ nhờ phẫu thuật."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m03",
+      "ten": "Một số tác nhân gây bệnh di truyền",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Tác nhân gây bệnh di truyền",
+          "noi_dung": "Khi môi trường sống bị ô nhiễm bởi tác nhân vật lí, hoá học thì tần số đột biến tăng lên. Các tác nhân gây bệnh di truyền như: chất phóng xạ, tia UV, nhiều hoá chất trong công nghiệp nhuộm, giấy, nhựa, thuốc trừ sâu và thuốc diệt cỏ hoá học,..."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m04",
+      "ten": "Vai trò của di truyền học với hôn nhân",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Di truyền học với hôn nhân, kế hoạch hoá gia đình và cấm kết hôn gần huyết thống",
+          "noi_dung": "Di truyền học là cơ sở giải thích các tiêu chí: độ tuổi kết hôn (nam từ đủ 20 tuổi, nữ từ đủ 18 tuổi trở lên); hôn nhân một vợ một chồng; cấm kết hôn giữa những người có họ trong phạm vi ba đời (kết hôn gần làm các đột biến lặn có hại biểu hiện ở thể đồng hợp với tần số tăng đáng kể: 20–30% con cháu chết non hoặc mắc bệnh, tật di truyền bẩm sinh so với 3–4% ở quần thể tự nhiên); không lựa chọn giới tính thai nhi (Luật Hôn nhân và Gia đình nghiêm cấm); không sinh con quá sớm hoặc quá muộn (người mẹ không nên sinh con sau 35 tuổi)."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    }
+  ]
+}

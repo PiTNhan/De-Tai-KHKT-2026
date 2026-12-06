@@ -1,0 +1,95 @@
+{
+  "id": "c11_b40",
+  "mon": "Sinh học",
+  "lop": 9,
+  "chuong": {
+    "id": "c11",
+    "ten": "Di truyền học Mendel. Cơ sở phân tử của hiện tượng di truyền"
+  },
+  "bai": {
+    "so": "40",
+    "ten": "Dịch mã và mối quan hệ từ gene đến tính trạng"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Mã di truyền là gì?",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Mã di truyền và codon",
+          "noi_dung": "Mã di truyền là mật mã sinh học quy định thông tin về trình tự các amino acid trên chuỗi polypeptide được mã hoá bằng trình tự các nucleotide trên gene, qua phân tử trung gian mRNA. Mỗi amino acid trên chuỗi polypeptide được mã hoá bởi một bộ ba nucleotide liền kề trên mRNA, gọi là codon. Trong tổng số 64 codon từ 4 loại nucleotide (A, U, G, C), có 61 codon quy định 20 loại amino acid, còn 3 codon (UAA, UAG, UGA) là codon kết thúc; codon AUG vừa là codon mở đầu vừa mã hoá amino acid methionine."
+        }
+      ],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Mã di truyền quy định thành phần hoá học và cấu trúc của protein",
+      "khai_niem": [],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [
+        {
+          "id": "qh01",
+          "ten": "Mã di truyền quy định thành phần và cấu trúc protein",
+          "noi_dung": "Trình tự mã di truyền trên gene và bản phiên mã của gene (mRNA) quy định thành phần và trình tự amino acid trên chuỗi polypeptide, từ đó quy định thành phần và cấu trúc của protein."
+        }
+      ],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m03",
+      "ten": "Quá trình dịch mã",
+      "khai_niem": [],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [
+        {
+          "id": "qt01",
+          "ten": "Quá trình dịch mã",
+          "noi_dung": "Dịch mã là quá trình tổng hợp chuỗi polypeptide (protein) dựa trên trình tự nucleotide trên phân tử mRNA. Trình tự mã di truyền trên mRNA được tRNA (có bộ ba đối mã khớp với mã di truyền trên mRNA, đồng thời vận chuyển amino acid tương ứng) và ribosome dịch thành trình tự các amino acid trên chuỗi polypeptide qua 3 giai đoạn: Khởi đầu, Kéo dài, Kết thúc (tại mã kết thúc như UGA)."
+        }
+      ],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m04",
+      "ten": "Mối quan hệ giữa gene và tính trạng",
+      "khai_niem": [],
+      "cau_tao": [],
+      "chuc_nang": [],
+      "qua_trinh": [],
+      "co_che": [],
+      "quy_luat": [],
+      "moi_quan_he": [
+        {
+          "id": "qh01",
+          "ten": "Sự biểu hiện của gene thành tính trạng và ý nghĩa di truyền",
+          "noi_dung": "Mối quan hệ giữa gene và tính trạng thể hiện qua dòng thông tin: Gene (DNA) --(Phiên mã)--> mRNA --(Dịch mã)--> Protein -> Tính trạng. Trình tự nucleotide trên mạch đơn của gene quy định trình tự nucleotide trên mRNA, từ đó quy định trình tự amino acid trong chuỗi polypeptide và protein, hình thành nên tính trạng (có thể chịu tác động của nhân tố môi trường). Hệ gene khác nhau giữa các loài tạo ra tập hợp RNA và protein khác nhau, là cơ sở di truyền học của sự đa dạng tính trạng ở các loài sinh vật."
+        }
+      ],
+      "phan_loai": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    }
+  ]
+}

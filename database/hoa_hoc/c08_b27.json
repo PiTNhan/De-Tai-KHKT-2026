@@ -1,0 +1,166 @@
+{
+  "id": "c08_b27",
+  "mon": "Hóa học",
+  "lop": 9,
+  "chuong": {
+    "id": "c08",
+    "ten": "Ethylic alcohol và acetic acid"
+  },
+  "bai": {
+    "so": "27",
+    "ten": "Acetic acid"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Công thức và đặc điểm cấu tạo",
+      "khai_niem": [],
+      "chat": [
+        {
+          "id": "ch01",
+          "ten": "Acetic acid",
+          "noi_dung": "Acetic acid là hợp chất hữu cơ có công thức phân tử C2H4O2. Trong phân tử có nhóm –COOH (gồm nhóm –OH liên kết với nhóm C=O), đây là nhóm nguyên tử gây nên tính chất đặc trưng của acetic acid.",
+          "cong_thuc_hoa_hoc": "C2H4O2",
+          "cong_thuc_cau_tao": "CH3–COOH"
+        }
+      ],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Tính chất vật lí",
+      "khai_niem": [],
+      "chat": [],
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Tính chất vật lí của acetic acid",
+          "noi_dung": "Chất lỏng, không màu, vị chua, có mùi đặc trưng, sôi ở 118 °C, tan vô hạn trong nước, khối lượng riêng 1,045 g/mL (ở 25 °C). Giấm ăn chứa acetic acid với nồng độ thường từ 2% đến 5%.",
+          "loai_tinh_chat": "Tính chất vật lí"
+        }
+      ],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m03",
+      "ten": "Tính chất hoá học",
+      "khai_niem": [],
+      "chat": [],
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Tính acid của acetic acid",
+          "noi_dung": "Acetic acid là một acid yếu và có đầy đủ tính chất của một acid thông thường: làm đổi màu chất chỉ thị acid (giấy quỳ sang màu đỏ); phản ứng với kim loại giải phóng khí hydrogen; phản ứng với oxide kim loại tạo muối và nước; phản ứng với base tạo muối và nước; phản ứng với muối carbonate giải phóng khí carbon dioxide.",
+          "loai_tinh_chat": "Tính chất hoá học"
+        },
+        {
+          "id": "tc02",
+          "ten": "Phản ứng ester hoá và phản ứng cháy",
+          "noi_dung": "Acetic acid phản ứng với ethylic alcohol (xúc tác H2SO4 đặc, t°) tạo thành ester (ethyl acetate) và nước (phản ứng ester hoá). Acetic acid cháy trong khí oxygen tạo CO2 và H2O.",
+          "loai_tinh_chat": "Tính chất hoá học"
+        }
+      ],
+      "phan_ung": [],
+      "phuong_trinh": [
+        {
+          "id": "pt01",
+          "ten": "Acetic acid tác dụng với Mg",
+          "noi_dung": "2CH3COOH + Mg -> (CH3COO)2Mg + H2"
+        },
+        {
+          "id": "pt02",
+          "ten": "Acetic acid tác dụng với CuO",
+          "noi_dung": "2CH3COOH + CuO -> (CH3COO)2Cu + H2O"
+        },
+        {
+          "id": "pt03",
+          "ten": "Acetic acid tác dụng với NaOH",
+          "noi_dung": "CH3COOH + NaOH -> CH3COONa + H2O"
+        },
+        {
+          "id": "pt04",
+          "ten": "Acetic acid tác dụng với CaCO3",
+          "noi_dung": "2CH3COOH + CaCO3 -> (CH3COO)2Ca + CO2 + H2O"
+        },
+        {
+          "id": "pt05",
+          "ten": "Phản ứng ester hoá tạo ethyl acetate",
+          "noi_dung": "CH3COOH + C2H5OH <=> CH3COOC2H5 + H2O (điều kiện: H2SO4 đặc, t°)",
+          "dieu_kien_phan_ung": "H2SO4 đặc, t°"
+        },
+        {
+          "id": "pt06",
+          "ten": "Phản ứng cháy của acetic acid",
+          "noi_dung": "CH3COOH + 2O2 -> 2CO2 + 2H2O (điều kiện: t°)",
+          "dieu_kien_phan_ung": "t°"
+        }
+      ],
+      "dieu_che": [],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm tìm hiểu tính chất hoá học của acetic acid",
+          "noi_dung": "Thử dung dịch acetic acid 10% với giấy quỳ tím, Mg, bột CuO, dung dịch NaOH có phenolphthalein và đá vôi."
+        },
+        {
+          "id": "tn02",
+          "ten": "Thí nghiệm phản ứng ester hoá của acetic acid với ethylic alcohol",
+          "noi_dung": "Đun nóng hỗn hợp ethylic alcohol, acetic acid đặc và H2SO4 đặc ở 60–70 °C trong 5 phút rồi đổ vào dung dịch muối ăn bão hoà, thấy lớp chất lỏng không màu, mùi thơm nhẹ nổi lên trên."
+        }
+      ],
+      "ung_dung": []
+    },
+    {
+      "id": "m04",
+      "ten": "Điều chế",
+      "khai_niem": [],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [
+        {
+          "id": "pt01",
+          "ten": "Lên men giấm từ ethylic alcohol",
+          "noi_dung": "C2H5OH + O2 -> CH3COOH + H2O (điều kiện: men giấm)",
+          "dieu_kien_phan_ung": "men giấm"
+        }
+      ],
+      "dieu_che": [
+        {
+          "id": "dc01",
+          "ten": "Điều chế acetic acid bằng phương pháp lên men giấm",
+          "noi_dung": "Acetic acid dùng để sản xuất giấm được điều chế từ ethylic alcohol loãng bằng phương pháp lên men giấm."
+        }
+      ],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m05",
+      "ten": "Ứng dụng",
+      "khai_niem": [],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": [
+        {
+          "id": "ud01",
+          "ten": "Ứng dụng của acetic acid",
+          "noi_dung": "Sản xuất chất kết dính, sản xuất giấm ăn, dùng làm dung môi, sản xuất hoá chất, sản xuất dược phẩm, sản xuất tơ (tơ nhân tạo, phẩm nhuộm, chất dẻo,...)."
+        }
+      ]
+    }
+  ]
+}

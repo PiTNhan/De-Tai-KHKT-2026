@@ -1,0 +1,113 @@
+{
+  "id": "c02_b05",
+  "mon": "Vật lí",
+  "lop": 9,
+  "chuong": {
+    "id": "c02",
+    "ten": "Ánh sáng"
+  },
+  "bai": {
+    "so": "05",
+    "ten": "Khúc xạ ánh sáng"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Hiện tượng khúc xạ ánh sáng",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Các khái niệm trong hiện tượng khúc xạ ánh sáng",
+          "noi_dung": "I là điểm tới; SI là tia tới; IK là tia khúc xạ; NN' (vuông góc với mặt phân cách tại điểm tới) là pháp tuyến; góc SIN là góc tới (kí hiệu i); góc KIN' là góc khúc xạ (kí hiệu r); mặt phẳng chứa tia tới SI và pháp tuyến NN' là mặt phẳng tới."
+        }
+      ],
+      "dai_luong": [],
+      "dinh_luat": [],
+      "cong_thuc": [],
+      "hien_tuong": [
+        {
+          "id": "ht01",
+          "ten": "Hiện tượng khúc xạ ánh sáng",
+          "noi_dung": "Hiện tượng khúc xạ ánh sáng là hiện tượng tia sáng bị gãy khúc (bị lệch khỏi phương truyền ban đầu) tại mặt phân cách khi truyền từ môi trường trong suốt này sang môi trường trong suốt khác."
+        }
+      ],
+      "qua_trinh": [],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm 1: Tìm hiểu hiện tượng khúc xạ ánh sáng",
+          "noi_dung": "Chiếu chùm sáng tới SI vào tâm I của bản bán trụ bằng thuỷ tinh; tia sáng truyền từ không khí sang thuỷ tinh bị gãy khúc tại mặt phân cách giữa hai môi trường."
+        }
+      ],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m02",
+      "ten": "Định luật khúc xạ ánh sáng",
+      "khai_niem": [],
+      "dai_luong": [],
+      "dinh_luat": [
+        {
+          "id": "dlt01",
+          "ten": "Định luật khúc xạ ánh sáng",
+          "noi_dung": "Tia khúc xạ nằm trong mặt phẳng tới và ở phía bên kia pháp tuyến so với tia tới. Với hai môi trường trong suốt nhất định, tỉ số giữa sin của góc tới (sin i) và sin của góc khúc xạ (sin r) luôn không đổi: sin i / sin r = hằng số."
+        }
+      ],
+      "cong_thuc": [],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm 2 & 3: Mối liên hệ giữa góc khúc xạ và góc tới; phương của tia khúc xạ",
+          "noi_dung": "Chiếu tia sáng đến điểm tới I với các góc tới 0°, 20°, 40°, 60°, 80° và kiểm tra mặt phẳng chứa tia khúc xạ bằng đinh ghim và tấm nhựa phẳng."
+        }
+      ],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    },
+    {
+      "id": "m03",
+      "ten": "Chiết suất của môi trường",
+      "khai_niem": [],
+      "dai_luong": [
+        {
+          "id": "dlg01",
+          "ten": "Chiết suất tỉ đối",
+          "noi_dung": "Tỉ số không đổi sin i / sin r trong hiện tượng khúc xạ được gọi là chiết suất tỉ đối n21 của môi trường 2 (chứa tia khúc xạ) đối với môi trường 1 (chứa tia tới). Nếu n21 > 1 thì r < i (tia khúc xạ lệch gần pháp tuyến hơn); nếu n21 < 1 thì r > i (tia khúc xạ lệch xa pháp tuyến hơn).",
+          "ky_hieu": "n21"
+        },
+        {
+          "id": "dlg02",
+          "ten": "Chiết suất tuyệt đối",
+          "noi_dung": "Chiết suất tuyệt đối (gọi tắt là chiết suất) của một môi trường là chiết suất tỉ đối của môi trường đó đối với chân không. Chiết suất của chân không là 1, chiết suất của không khí là 1,00029 (thường tính tròn là 1).",
+          "ky_hieu": "n"
+        }
+      ],
+      "dinh_luat": [],
+      "cong_thuc": [
+        {
+          "id": "ct01",
+          "ten": "Công thức chiết suất tỉ đối",
+          "noi_dung": "sin i / sin r = n21 = n2 / n1",
+          "bieu_thuc": "sin(i) / sin(r) = n21 = n2 / n1"
+        },
+        {
+          "id": "ct02",
+          "ten": "Công thức chiết suất tuyệt đối",
+          "noi_dung": "n = c / v, trong đó c là tốc độ ánh sáng trong chân không (c = 3.10^8 m/s), v là tốc độ ánh sáng trong môi trường.",
+          "bieu_thuc": "n = c / v"
+        }
+      ],
+      "hien_tuong": [],
+      "qua_trinh": [],
+      "thi_nghiem": [],
+      "thiet_bi": [],
+      "ung_dung": [],
+      "bang_so_lieu": []
+    }
+  ]
+}

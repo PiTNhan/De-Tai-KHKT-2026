@@ -1,0 +1,69 @@
+{
+  "id": "c10_b33",
+  "mon": "Hóa học",
+  "lop": 9,
+  "chuong": {
+    "id": "c10",
+    "ten": "Khai thác tài nguyên từ vỏ Trái Đất"
+  },
+  "bai": {
+    "so": "33",
+    "ten": "Sơ lược về hoá học vỏ Trái Đất và khai thác tài nguyên từ vỏ Trái Đất"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Hàm lượng các nguyên tố hoá học chủ yếu trong vỏ Trái Đất",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Thành phần nguyên tố trong vỏ Trái Đất",
+          "noi_dung": "Vỏ Trái Đất là phần cứng (đất, đá) ở ngoài cùng của Trái Đất. Hầu hết các nguyên tố hoá học đều có trong vỏ Trái Đất, nhiều nhất là O (46,10%), Si (28,20%), Al (8,23%), Fe (5,63%), Ca (4,15%), Mg (2,33%), Na (2,36%), K (2,09%)."
+        }
+      ],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Các dạng chất chủ yếu trong vỏ Trái Đất",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Các dạng chất chủ yếu trong vỏ Trái Đất",
+          "noi_dung": "Thành phần chủ yếu của các khoáng chất trong vỏ Trái Đất là các oxide và muối. Các oxide phổ biến nhất là SiO2 (thành phần chính của cát trắng, thạch anh) và Al2O3 (trong quặng bauxite). Muối silicate có trong mica, feldspar, đá hoa cương,...; muối carbonate có trong đá vôi, đá phấn, dolomite, đá cẩm thạch,..."
+        }
+      ],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m03",
+      "ten": "Khai thác tài nguyên từ vỏ Trái Đất",
+      "khai_niem": [],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": [
+        {
+          "id": "ud01",
+          "ten": "Khai thác tài nguyên và phát triển bền vững",
+          "noi_dung": "Từ vỏ Trái Đất khai thác được nhiên liệu (dầu, than, khí đốt), quặng kim loại (nhôm, sắt, đồng,...), quặng phi kim (lưu huỳnh, phosphorus, nitrogen) và đá vôi. Việc khai thác đem lại lợi ích kinh tế, xã hội to lớn nhưng làm cạn kiệt mỏ và gây ô nhiễm môi trường, nên cần tiết kiệm, bảo vệ tài nguyên, sử dụng vật liệu tái chế để phát triển bền vững."
+        }
+      ]
+    }
+  ]
+}

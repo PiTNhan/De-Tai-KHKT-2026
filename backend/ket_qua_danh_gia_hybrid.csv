@@ -1,0 +1,128 @@
+﻿truy_van,khoa_dung,ket_qua_top1,top1,top3,top5,thoi_gian_giay
+Phương trình bậc nhất hai ẩn,"('c01_b01', 'm01', 'kn01')","('c01_b01', 'm01', 'kn01')",True,True,True,14.8705
+Nghiệm của phương trình bậc nhất hai ẩn,"('c01_b01', 'm01', 'kn02') ; ('c01_b01', 'm01', 'kn03')","('c01_b01', 'm02', 'kn02')",False,False,True,1.097
+Hệ hai phương trình bậc nhất hai ẩn,"('c01_b01', 'm02', 'kn01')","('c01_b01', 'm01', 'kn01')",False,True,True,0.8576
+Nghiệm của hệ hai phương trình bậc nhất hai ẩn,"('c01_b01', 'm02', 'kn02')","('c01_b01', 'm02', 'kn02')",True,True,True,0.6154
+Cách giải hệ phương trình bằng phương pháp thế,"('c01_b02', 'm01', 'kyn01') ; ('c01_b03', 'm01', 'kyn01')","('c01_b02', 'm01', 'kyn01')",True,True,True,1.1842
+Cách giải hệ phương trình bằng phương pháp cộng đại số,"('c01_b02', 'm02', 'kyn01') ; ('c01_b03', 'm02', 'kyn01')","('c01_b02', 'm02', 'kyn01')",True,True,True,0.8813
+Cách tìm nghiệm của hệ hai phương trình bậc nhất hai ẩn bằng máy tính cầm tay,"('c01_b02', 'm03', 'kyn01') ; ('c01_b03', 'm03', 'kyn01')","('c01_b02', 'm03', 'kyn01')",True,True,True,0.8365
+Khái niệm phương trình tích,"('c02_b04', 'm01', 'kn01')","('c02_b04', 'm01', 'kn01')",True,True,True,0.8363
+Cách giải phương trình tích,"('c02_b04', 'm01', 'kyn01')","('c01_b02', 'm01', 'kyn01')",False,False,True,0.8941
+Khái niệm phương trình chứa ẩn ở mẫu,"('c02_b04', 'm02', 'kn01')","('c02_b04', 'm02', 'kn01')",True,True,True,0.9584
+Khái niệm điều kiên xác định (ĐKXD) của phương trình,"('c02_b04', 'm02', 'kn02')","('c02_b04', 'm02', 'kn02')",True,True,True,0.8483
+Khái niệm điều kiên xác định (ĐKXD) của phương trình chứa ẩn ở mẫu,"('c02_b04', 'm02', 'kn03')","('c02_b04', 'm02', 'kn03')",True,True,True,0.9728
+Cách tìm điều kiện xác định của phương trình chứa ẩn ở mẫu,"('c02_b04', 'm02', 'kyn01')","('c02_b04', 'm02', 'kyn02')",False,True,True,0.8195
+Cách giải hệ phương trình chứa ẩn ở mẫu,"('c02_b04', 'm02', 'kyn02')","('c02_b04', 'm02', 'kyn02')",True,True,True,0.8014
+Nhắc lại thứ tự trên tập số thực,"('c02_b05', 'm01', 'kn01')","('c02_b05', 'm01', 'kn01')",True,True,True,0.7747
+Khái niệm bất đẳng thức,"('c02_b05', 'm01', 'kn02')","('c02_b05', 'm01', 'kn02')",True,True,True,0.7598
+Tính chất bắc cầu,"('c02_b05', 'm01', 'tc01')","('c02_b05', 'm01', 'tc01')",True,True,True,0.7629
+Công thức tính chất bắc cầu,"('c02_b05', 'm01', 'ct01')","('c02_b05', 'm01', 'ct01')",True,True,True,0.784
+Cộng cùng một số vào hai vế,"('c02_b05', 'm02', 'tc01')","('c02_b05', 'm02', 'tc01')",True,True,True,1.1113
+Liên hệ giữa thứ tự và phép cộng,"('c02_b05', 'm02', 'ct01')","('c02_b05', 'm02', 'ct01')",True,True,True,0.7708
+Nhân hai vế với số dương,"('c02_b05', 'm03', 'tc01')","('c02_b05', 'm03', 'tc01')",True,True,True,0.7984
+Nhân hai vế với số âm,"('c02_b05', 'm03', 'tc02')","('c02_b05', 'm03', 'tc02')",True,True,True,0.8741
+Nhân với số dương,"('c02_b05', 'm03', 'ct01')","('c02_b05', 'm03', 'ct01')",True,True,True,0.7671
+Nhân với số âm,"('c02_b05', 'm03', 'ct02')","('c02_b05', 'm03', 'tc02')",False,True,True,0.7263
+Khái niệm bất phương trình bậc nhất một ẩn,"('c02_b06', 'm01', 'kn01') ; ('c02_b06', 'm02', 'kn01')","('c02_b06', 'm01', 'kn01')",True,True,True,0.8383
+Nghiệm của bất phương trình bậc nhất một ẩn,"('c02_b06', 'm01', 'kn02')","('c01_b01', 'm02', 'kn02')",False,False,True,0.8212
+Căn bậc ba của một số,"('c03_b10', 'm01', 'kn01')","('c03_b10', 'm01', 'kn01')",True,True,True,0.7813
+Kí hiệu căn bậc ba,"('c03_b10', 'm01', 'kn02')","('c03_b10', 'm01', 'kn02')",True,True,True,0.7993
+Lập phương của căn bậc ba,"('c03_b10', 'm01', 'tc01')","('c03_b10', 'm01', 'tc01')",True,True,True,0.7776
+Căn thức bậc ba,"('c03_b10', 'm02', 'kn01')","('c03_b10', 'm02', 'kn01')",True,True,True,0.7453
+Lập phương của căn thức bậc ba,"('c03_b10', 'm02', 'tc01')","('c03_b10', 'm02', 'tc01')",True,True,True,0.7619
+Tính giá trị của căn thức bậc ba,"('c03_b10', 'm02', 'knang01')","('c03_b10', 'm02', 'knang01')",True,True,True,0.795
+Khái niệm căn bậc hai,"('c03_b07', 'm01', 'kn01')","('c03_b07', 'm01', 'kn01')",True,True,True,0.7457
+Căn bậc hai của bình phương,"('c03_b07', 'm01', 'tc01')","('c03_b07', 'm01', 'tc01')",True,True,True,0.7773
+Căn bậc hai của số âm,"('c03_b07', 'm01', 'tc02')","('c03_b07', 'm01', 'tc02')",True,True,True,0.7941
+Căn bậc hai của số 0,"('c03_b07', 'm01', 'tc03')","('c03_b07', 'm01', 'tc03')",True,True,True,0.787
+Căn bậc hai của số dương,"('c03_b07', 'm01', 'tc04')","('c03_b07', 'm01', 'tc04')",True,True,True,0.7848
+Căn thức bậc hai,"('c03_b07', 'm02', 'kn01')","('c03_b07', 'm02', 'kn01')",True,True,True,0.7661
+Điều kiện xác định của căn thức bậc hai,"('c03_b07', 'm02', 'kn02')","('c03_b07', 'm02', 'kn02')",True,True,True,0.8923
+Hằng đẳng thức căn bậc hai của bình phương,"('c03_b07', 'm02', 'tc01')","('c03_b07', 'm02', 'tc01')",True,True,True,0.8098
+Khai căn bậc hai của một tích,"('c03_b08', 'm01', 'tc01')","('c03_b08', 'm01', 'tc01')",True,True,True,0.941
+Khai căn bậc hai của tích nhiều biểu thức,"('c03_b08', 'm01', 'tc02')","('c03_b08', 'm01', 'tc02')",True,True,True,0.9253
+Căn bậc hai của tích các bình phương,"('c03_b08', 'm01', 'tc03')","('c03_b07', 'm01', 'tc01')",False,True,True,0.9724
+Khai căn bậc hai của một thương,"('c03_b08', 'm02', 'tc01')","('c03_b08', 'm02', 'tc01')",True,True,True,1.054
+Đưa thừa số ra ngoài dấu căn,"('c03_b09', 'm01', 'tc01')","('c03_b09', 'm01', 'tc01')",True,True,True,1.0184
+Khử mẫu của biểu thức lấy căn,"('c03_b09', 'm01', 'kyn02')","('c03_b09', 'm01', 'kyn02')",True,True,True,1.1047
+Đưa thừa số không âm vào trong dấu căn,"('c03_b09', 'm02', 'tc01')","('c03_b09', 'm02', 'tc01')",True,True,True,1.5742
+Đưa thừa số âm vào trong dấu căn,"('c03_b09', 'm02', 'tc02')","('c03_b09', 'm02', 'tc02')",True,True,True,1.0851
+Trục căn thức ở mẫu dạng căn bậc hai,"('c03_b09', 'm03', 'ct01')","('c03_b09', 'm03', 'ct01')",True,True,True,1.0606
+Trục căn thức ở mẫu dạng căn của tổng hoặc hiệu,"('c03_b09', 'm03', 'ct02')","('c03_b09', 'm03', 'ct02')",True,True,True,0.9674
+Trục căn thức ở mẫu dạng tổng hoặc hiệu hai căn thức,"('c03_b09', 'm03', 'ct03')","('c03_b09', 'm03', 'ct02')",False,True,True,0.8469
+Rút gọn biểu thức chứa căn thức bậc hai,"('c03_b09', 'm04', 'knang01')","('c03_b09', 'm04', 'knang01')",True,True,True,0.7833
+Tỉ số lượng giác của góc nhọn,"('c04_b11', 'm01', 'kn01')","('c04_b11', 'm01', 'tc03')",False,True,True,0.7737
+Tỉ số lượng giác không phụ thuộc vào độ dài cạnh của tam giác vuông cụ thể,"('c04_b11', 'm01', 'tc01')","('c04_b11', 'm01', 'tc01')",True,True,True,0.8116
+Tính chất của sin và cos trong tam giác vuông,"('c04_b11', 'm01', 'tc02')","('c04_b11', 'm01', 'tc02')",True,True,True,0.8692
+Bảng giá trị lượng giác của các góc đặc biệt,"('c04_b11', 'm01', 'tc03')","('c04_b11', 'm01', 'tc03')",True,True,True,0.841
+Công thức tỉ số lượng giác,"('c04_b11', 'm01', 'ct01')","('c04_b11', 'm01', 'tc03')",False,True,True,0.8049
+Mối quan hệ giữa tan và cot,"('c04_b11', 'm01', 'ct02')","('c04_b11', 'm01', 'ct02')",True,True,True,0.8942
+Tỉ số lượng giác của hai góc phụ nhau,"('c04_b11', 'm02', 'tc01')","('c04_b11', 'm02', 'tc01')",True,True,True,0.7892
+Các hệ thức lượng giác của hai góc phụ nhau,"('c04_b11', 'm02', 'ct01')","('c04_b11', 'm02', 'ct01')",True,True,True,0.7984
+Định lí 1,"('c04_b12', 'm01', 'ct01') ; ('c04_b12', 'm01', 'tc01')","('c04_b12', 'm01', 'ct01')",True,True,True,0.7617
+Định lí 2,"('c04_b12', 'm02', 'ct01') ; ('c04_b12', 'm02', 'tc01')","('c04_b12', 'm02', 'ct01')",True,True,True,0.7383
+Khái niệm điểm thuộc đường tròn,"('c05_b13', 'm01', 'kn02')","('c05_b13', 'm01', 'kn02')",True,True,True,0.861
+Vị trí của điểm đối với đường tròn,"('c05_b13', 'm01', 'tc01')","('c05_b13', 'm01', 'tc01')",True,True,True,0.7801
+Đối xứng tâm,"('c05_b13', 'm02', 'kn01')","('c05_b13', 'm02', 'tc03')",False,True,True,0.7312
+Đối xứng trục,"('c05_b13', 'm02', 'kn02')","('c05_b13', 'm02', 'tc04')",False,True,True,0.7733
+Tính đối xứng tâm trong hình bình hành,"('c05_b13', 'm02', 'tc01')","('c05_b13', 'm02', 'tc01')",True,True,True,0.7571
+Tính đối xứng trục trong tam giác cân,"('c05_b13', 'm02', 'tc02')","('c05_b13', 'm02', 'tc02')",True,True,True,0.786
+Tâm đối xứng của đường tròn,"('c05_b13', 'm02', 'tc03')","('c05_b13', 'm02', 'tc03')",True,True,True,0.7695
+Trục đối xứng của đường tròn,"('c05_b13', 'm02', 'tc04')","('c05_b13', 'm02', 'tc04')",True,True,True,0.7674
+Số lượng tâm và trục đối xứng của đường tròn,"('c05_b13', 'm02', 'tc05')","('c05_b13', 'm02', 'tc05')",True,True,True,0.7932
+Dây của đường tròn,"('c05_b14', 'm01', 'kn01')","('c05_b14', 'm01', 'kn01')",True,True,True,0.743
+Đường kính của đường tròn,"('c05_b14', 'm01', 'kn02')","('c05_b14', 'm01', 'kn02')",True,True,True,0.7667
+Độ dài đường kính,"('c05_b14', 'm01', 'tc01')","('c05_b14', 'm01', 'tc01')",True,True,True,0.7599
+Đường kính là dây cung lớn nhất,"('c05_b14', 'm01', 'tc02')","('c05_b14', 'm01', 'tc02')",True,True,True,0.7671
+Cung tròn,"('c05_b14', 'm02', 'kn01')","('c05_b15', 'm01', 'ct01')",False,True,True,0.742
+Góc ở tâm,"('c05_b14', 'm02', 'kn02')","('c05_b14', 'm02', 'kn02')",True,True,True,1.1149
+"Cung nhỏ, cung lớn và nửa đường tròn","('c05_b14', 'm02', 'kn03')","('c05_b14', 'm02', 'kn03')",True,True,True,0.7845
+Góc ở tâm chắn cung,"('c05_b14', 'm02', 'kn04')","('c05_b14', 'm02', 'kn04')",True,True,True,0.7504
+Số đo của một cung,"('c05_b14', 'm02', 'tc01')","('c05_b14', 'm02', 'tc01')",True,True,True,0.7768
+Cách gọi cung theo số đo,"('c05_b14', 'm02', 'tc02')","('c05_b14', 'm02', 'tc02')",True,True,True,0.7733
+Hai cung bằng nhau,"('c05_b14', 'm02', 'tc03')","('c05_b14', 'm02', 'tc03')",True,True,True,0.7471
+Số đo cung gồm hai cung liên tiếp,"('c05_b14', 'm02', 'tc04')","('c05_b14', 'm02', 'tc04')",True,True,True,0.7872
+Kí hiệu số đo cung,"('c05_b14', 'm02', 'ct01')","('c05_b14', 'm02', 'ct01')",True,True,True,0.7927
+Số đo cung nhỏ và cung lớn,"('c05_b14', 'm02', 'ct02')","('c05_b14', 'm02', 'tc01')",False,True,True,0.7986
+Tính độ dài của cung tròn,"('c05_b15', 'm01', 'ct01')","('c05_b15', 'm01', 'ct01')",True,True,True,0.799
+Tính độ dài l của cung n trên đường tròn (O;R),"('c05_b15', 'm01', 'ct02')","('c05_b15', 'm01', 'ct02')",True,True,True,0.8019
+Diện tích hình quạt tròn,"('c05_b15', 'm02', 'ct01')","('c05_b15', 'm02', 'ct01')",True,True,True,0.7467
+Diện tích hình vành khuyên,"('c05_b15', 'm02', 'ct02')","('c05_b15', 'm02', 'ct02')",True,True,True,0.7745
+Đường thẳng cắt đường tròn,"('c05_b16', 'm01', 'kn01') ; ('c05_b16', 'm01', 'tc01')","('c05_b16', 'm01', 'kn01')",True,True,True,0.7402
+Đường thẳng tiếp xúc với đường tròn,"('c05_b16', 'm01', 'kn02') ; ('c05_b16', 'm01', 'tc02')","('c05_b17', 'm02', 'db02')",False,False,True,0.6886
+Đường thẳng không giao đường tròn,"('c05_b16', 'm01', 'kn03') ; ('c05_b16', 'm01', 'tc03')","('c05_b16', 'm01', 'kn03')",True,True,True,0.7986
+Tính chất của đường thẳng tiếp xúc với đường tròn,"('c05_b16', 'm01', 'tc04')","('c05_b16', 'm01', 'tc04')",True,True,True,0.7744
+Dấu hiệu nhận biết tiếp tuyến,"('c05_b16', 'm02', 'tc01')","('c05_b16', 'm02', 'tc01')",True,True,True,0.8014
+Định lí 2`,"('c05_b16', 'm03', 'tc01')","('c04_b12', 'm02', 'ct01')",False,True,True,0.7533
+Hai đường tròn cắt nhau,"('c05_b17', 'm01', 'kn01')","('c05_b17', 'm02', 'db02')",False,False,True,0.7678
+Hai đường tron cắt nhau,"('c05_b17', 'm01', 'tc01')","('c05_b17', 'm03', 'db01')",False,True,True,0.7621
+Hai đường tròn tiếp xúc nhau,"('c05_b17', 'm02', 'kn01') ; ('c05_b17', 'm02', 'tc01')","('c05_b17', 'm02', 'db02')",False,True,True,0.8119
+Hai đường tròn tiếp xúc ngoài,"('c05_b17', 'm02', 'db01')","('c05_b17', 'm02', 'db01')",True,True,True,0.938
+Hai đường tròn tiếp xúc trong,"('c05_b17', 'm02', 'db02')","('c05_b17', 'm02', 'db02')",True,True,True,0.8102
+Hai đường tròn không giao nhau,"('c05_b17', 'm03', 'kn01') ; ('c05_b17', 'm03', 'tc01')","('c05_b17', 'm03', 'kn01')",True,True,True,0.8524
+Hai đường ngoài nhau,"('c05_b17', 'm03', 'db01')","('c05_b17', 'm03', 'db01')",True,True,True,0.8483
+Đường tròn này đựng đường tròn kia,"('c05_b17', 'm03', 'db02')","('c05_b17', 'm03', 'db02')",True,True,True,0.8839
+Nhận biết hàm số y = ax^2 (a ≠ 0),"('c06_b18', 'm01', 'kyn01')","('c06_b18', 'm02', 'kyn01')",False,True,True,0.9148
+Tính đối xứng của đồ thị hàm số y = ax^2 (a ≠ 0),"('c06_b18', 'm02', 'tc01')","('c06_b18', 'm02', 'kyn01')",False,True,True,0.9866
+Cách vẽ đồ thị hàm số y = ax^2 (a ≠ 0),"('c06_b18', 'm02', 'kyn01')","('c06_b18', 'm02', 'kyn01')",True,True,True,1.2439
+Các chú ý khi vẽ đồ thị hàm số y = ax^2,"('c06_b18', 'm02', 'kyn02')","('c06_b18', 'm02', 'kyn01')",False,True,True,0.8524
+Phương trình bậc hai một ẩn,"('c06_b19', 'm01', 'kn01')","('c06_b19', 'm01', 'kn01')",True,True,True,0.7598
+Tính chất tích bằng 0,"('c06_b19', 'm02', 'tc01')","('c06_b19', 'm02', 'tc01')",True,True,True,0.7887
+Tính chất bình phương,"('c06_b19', 'm02', 'tc02')","('c06_b19', 'm02', 'tc02')",True,True,True,0.7357
+Giải phương trình bậc hai một ẩn dạng khuyết,"('c06_b19', 'm02', 'kn01')","('c06_b19', 'm02', 'kn01')",True,True,True,0.775
+Giải phương trình bậc hai dạng x^2 + bx = c bằng cách biến đổi thành bình phương,"('c06_b19', 'm02', 'kn02')","('c06_b19', 'm02', 'kn02')",True,True,True,0.9894
+Biệt thức của phương trình,"('c06_b19', 'm03', 'kn01')","('c06_b19', 'm03', 'kn01')",True,True,True,0.781
+Công thức nghiệm của phương trình bậc hai,"('c06_b19', 'm03', 'tc01')","('c06_b19', 'm03', 'tc01')",True,True,True,0.7211
+Công thức nghiệm thu gọn của phương trình bậc hai,"('c06_b19', 'm03', 'ct02')","('c06_b19', 'm03', 'ct02')",True,True,True,0.7386
+Cách giải phương trình bậc hai,"('c06_b19', 'm03', 'kyn01')","('c01_b02', 'm01', 'kyn01')",False,False,False,0.7345
+Định lí Viète,"('c06_b20', 'm01', 'ct01')","('c06_b20', 'm01', 'ct01')",True,True,True,0.7354
+Giải phương trình bậc hai khi biết một nghiệm của nó,"('c06_b20', 'm02', 'ct01')","('c06_b20', 'm02', 'ct01')",True,True,True,0.7658
+Thiết lập phương trình bậc hai để tìm hai số khi biết tổng và tích của chúng,"('c06_b20', 'm03', 'ct01')","('c06_b20', 'm03', 'ct01')",True,True,True,0.7949
+Các bước giải một bài toán bằng cách lập phương trình,"('c06_b21', 'm01', 'kyn02')","('c06_b21', 'm01', 'kyn02')",True,True,True,0.7841
+Tần số,"('c07_b22', 'm01', 'kn01')","('c07_b22', 'm01', 'kn01')",True,True,True,0.7491
+Bảng tần số,"('c07_b22', 'm01', 'kn02')","('c07_b22', 'm01', 'db01')",False,True,True,0.8453
+Chú ý,"('c07_b22', 'm01', 'tc01')","('c07_b22', 'm01', 'tc01')",True,True,True,0.746
+Nhận xét,"('c07_b22', 'm01', 'tc02')","('c01_b02', 'm02', 'kyn02')",False,False,True,0.7383
+Lập và đọc bảng tần số,"('c07_b22', 'm01', 'db01')","('c07_b22', 'm01', 'db01')",True,True,True,0.7899
+Biểu đồ tần số,"('c07_b22', 'm02', 'kn01')","('c07_b22', 'm02', 'kn01')",True,True,True,0.7878
+Vẽ biểu đồ tần số dạng đoạn thẳng,"('c07_b22', 'm02', 'db01') ; ('c07_b22', 'm02', 'kn02')","('c07_b22', 'm02', 'db01')",True,True,True,0.9661

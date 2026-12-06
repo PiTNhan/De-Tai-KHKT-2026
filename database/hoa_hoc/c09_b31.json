@@ -1,0 +1,83 @@
+{
+  "id": "c09_b31",
+  "mon": "Hóa học",
+  "lop": 9,
+  "chuong": {
+    "id": "c09",
+    "ten": "Lipid. Carbohydrate. Protein. Polymer"
+  },
+  "bai": {
+    "so": "31",
+    "ten": "Protein"
+  },
+  "muc": [
+    {
+      "id": "m01",
+      "ten": "Khái niệm, cấu tạo",
+      "khai_niem": [
+        {
+          "id": "kn01",
+          "ten": "Protein",
+          "noi_dung": "Protein là những hợp chất hữu cơ phức tạp có khối lượng phân tử rất lớn (thường từ vài chục nghìn đến hàng triệu amu), gồm nhiều đơn vị amino acid liên kết với nhau bởi liên kết peptide."
+        }
+      ],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": []
+    },
+    {
+      "id": "m02",
+      "ten": "Tính chất hoá học",
+      "khai_niem": [],
+      "chat": [],
+      "tinh_chat": [
+        {
+          "id": "tc01",
+          "ten": "Tính chất hoá học của protein",
+          "noi_dung": "- Bị thay đổi tính chất và đông tụ dưới tác dụng của acid, base hoặc nhiệt độ. - Bị phân huỷ hoặc cháy khi đun nóng ở nhiệt độ cao không có nước, tạo các chất bay hơi có mùi khét (giống mùi tóc cháy). - Bị thuỷ phân hoàn toàn dưới tác dụng của acid, base hoặc enzyme tạo thành các amino acid (phản ứng xảy ra tại liên kết peptide).",
+          "loai_tinh_chat": "Tính chất hoá học"
+        }
+      ],
+      "phan_ung": [],
+      "phuong_trinh": [
+        {
+          "id": "pt01",
+          "ten": "Phản ứng thuỷ phân protein",
+          "noi_dung": "Protein + H2O -> Amino acid (điều kiện: Acid/base/enzyme)",
+          "dieu_kien_phan_ung": "Acid/base/enzyme"
+        }
+      ],
+      "dieu_che": [],
+      "thi_nghiem": [
+        {
+          "id": "tn01",
+          "ten": "Thí nghiệm về tính chất của protein",
+          "noi_dung": "Cho lòng trắng trứng vào 3 ống nghiệm: ống 1 thêm HCl 1 M (bị đông tụ), ống 2 hơ nóng nhẹ trên đèn cồn (bị đông tụ), ống 3 đun nóng mạnh (bị phân huỷ/cháy có mùi khét)."
+        }
+      ],
+      "ung_dung": []
+    },
+    {
+      "id": "m03",
+      "ten": "Vai trò và ứng dụng của protein",
+      "khai_niem": [],
+      "chat": [],
+      "tinh_chat": [],
+      "phan_ung": [],
+      "phuong_trinh": [],
+      "dieu_che": [],
+      "thi_nghiem": [],
+      "ung_dung": [
+        {
+          "id": "ud01",
+          "ten": "Vai trò sinh học và ứng dụng của protein",
+          "noi_dung": "Trong cơ thể người, protein có vai trò cấu trúc (cơ bắp, da, tóc,...), xúc tác (enzyme), nội tiết tố (hormone), vận chuyển (hemoglobin),... Protein là nguồn thực phẩm quan trọng và là nguyên liệu sản xuất tơ tự nhiên (tơ tằm)."
+        }
+      ]
+    }
+  ]
+}
