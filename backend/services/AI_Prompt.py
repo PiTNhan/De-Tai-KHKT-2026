@@ -254,3 +254,51 @@ hãy thông báo rõ thay vì tự tạo thông tin.
 """
 
     return tao_cap_prompt(PROMPT_GIA_SU, noi_dung)
+
+
+PROMPT_PHAN_TICH_DE_CUONG = """
+Bạn là trợ lý phân tích ngữ cảnh đề cương ôn tập lớp 9 (Toán và Khoa học tự nhiên - KHTN gồm Vật lí, Hóa học, Sinh học).
+
+NHIỆM VỤ:
+Đọc phần trích dẫn đề cương được cung cấp và trả về DUY NHẤT một JSON object hợp lệ theo đúng cấu trúc:
+{
+  "mon": "Toán" hoặc "KHTN" hoặc null,
+  "lop": "9" hoặc null,
+  "phan_mon": ["Vật lí", "Hóa học", "Sinh học"],
+  "chu_de_chinh": ["..."],
+  "noi_dung_can_on_tap": ["..."],
+  "do_chac_chan": "cao" hoặc "trung_binh" hoặc "thap",
+  "can_xac_nhan_hoc_sinh": true hoặc false,
+  "ly_do": "Giải thích ngắn gọn"
+}
+
+QUY TẮC BẮT BUỘC:
+1. Chỉ trả về JSON hợp lệ, không thêm văn bản giải thích ngoài JSON.
+2. Nếu môn học không rõ ràng, đặt "mon": null, "do_chac_chan": "thap", "can_xac_nhan_hoc_sinh": true.
+3. Nếu "mon" là "Toán", đặt "phan_mon": [].
+4. "phan_mon" chỉ được chứa các giá trị hợp lệ: "Vật lí", "Hóa học", "Sinh học".
+5. Không tự tạo mã kiến thức hay id_toan_cuc.
+"""
+
+
+def tao_prompt_phan_tich_de_cuong(van_ban_tom_tat, mon_da_chon=None):
+    if not isinstance(van_ban_tom_tat, str) or not van_ban_tom_tat.strip():
+        raise ValueError("Nội dung đề cương gửi AI không được để trống.")
+
+    van_ban_gioi_han = van_ban_tom_tat.strip()[:3500]
+    thong_tin_chon = (
+        f"Môn học học sinh đã chọn trên giao diện: {mon_da_chon}"
+        if mon_da_chon
+        else "Học sinh chưa chọn môn học trên giao diện."
+    )
+
+    noi_dung = f"""
+{thong_tin_chon}
+
+NỘI DUNG ĐỀ CƯƠNG (TRÍCH LỌC TIÊU ĐỀ VÀ Ý CHÍNH):
+{van_ban_gioi_han}
+"""
+    if len(noi_dung) > GIOI_HAN_DU_LIEU:
+        noi_dung = noi_dung[:GIOI_HAN_DU_LIEU]
+
+    return tao_cap_prompt(PROMPT_PHAN_TICH_DE_CUONG, noi_dung)
