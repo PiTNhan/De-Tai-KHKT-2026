@@ -4,12 +4,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>StudyAI - Nền tảng ôn tập thông minh</title>
-    <meta name="description" content="StudyAI - Nền tảng AI hỗ trợ cá nhân hóa quá trình ôn tập cho học sinh khối 9.">
+    <title>CoreLearn - Nền tảng ôn tập thông minh</title>
+    <meta name="description" content="CoreLearn - Nền tảng AI hỗ trợ cá nhân hóa quá trình ôn tập cho học sinh khối 9.">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
     <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="style.css">
     <script src="code.js" defer></script>
+
+    <style>
+        .logo {
+            gap: 10px;
+        }
+
+        .corelearn-logo {
+            display: block;
+            width: 190px;
+            max-width: calc(100% - 34px);
+            height: auto;
+            object-fit: contain;
+        }
+
+        .sidebar-info-mark {
+            color: #2563eb;
+            font-size: 22px;
+            flex: 0 0 auto;
+        }
+
+        .corelearn-footer-logo {
+            display: block;
+            width: min(260px, 100%);
+            height: auto;
+            object-fit: contain;
+        }
+    </style>
+
 </head>
 
 <body>
@@ -19,8 +47,7 @@
     <aside class="sidebar" id="sidebar">
 
         <div class="logo">
-            <span class="logo-icon">✦</span>
-            <span>StudyAI</span>
+            <img class="corelearn-logo" src="assets/CoreLearn-logo-original.png" alt="CoreLearn">
             <button class="sidebar-toggle" id="sidebar-close" type="button" aria-label="Đóng menu">✕</button>
         </div>
 
@@ -74,9 +101,9 @@
 
         <div class="sidebar-bottom">
             <div class="sidebar-info">
-                <span>✦</span>
+                <span class="sidebar-info-mark">✦</span>
                 <div>
-                    <strong>StudyAI</strong>
+                    <strong>CoreLearn</strong>
                     <small>Khối 9 · Toán &amp; KHTN</small>
                 </div>
             </div>
@@ -123,7 +150,7 @@
                         <span>theo cách của riêng bạn.</span>
                     </h1>
                     <p>
-                        StudyAI hỗ trợ phân tích đề cương, đối sánh kiến thức chuẩn SGK,
+                        CoreLearn hỗ trợ phân tích đề cương, đối sánh kiến thức chuẩn SGK,
                         đánh giá năng lực ban đầu và xây dựng lộ trình ôn tập cá nhân hóa cho học sinh lớp 9.
                     </p>
                     <div class="hero-actions">
@@ -189,9 +216,9 @@
             </div>
 
             <footer class="home-footer">
-                <div class="footer-logo">✦ StudyAI</div>
+                <div class="footer-logo"><img class="corelearn-footer-logo" src="assets/CoreLearn-logo-original.png" alt="CoreLearn"></div>
                 <p>Nền tảng AI hỗ trợ cá nhân hóa quá trình ôn tập cho học sinh khối 9.</p>
-                <small>StudyAI © 2026</small>
+                <small>CoreLearn © 2026</small>
             </footer>
 
         </section>
