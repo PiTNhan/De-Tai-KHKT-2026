@@ -1,4 +1,4 @@
-const API_BASE_URL = "https://musician-assumptions-hearing-suit.trycloudflare.com";
+const API_BASE_URL = "https://medieval-bytes-employee-ppm.trycloudflare.com";
 const TOKEN_STORAGE_KEY = "studyai_auth_token";
 
 const state = {
