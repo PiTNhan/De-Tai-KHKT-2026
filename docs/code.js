@@ -1,4 +1,4 @@
-const API_BASE_URL = "https://amounts-sports-personality-showtimes.trycloudflare.com";
+const API_BASE_URL = "https://selected-handed-settled-satisfaction.trycloudflare.com";
 const TOKEN_STORAGE_KEY = "studyai_auth_token";
 
 const state = {
