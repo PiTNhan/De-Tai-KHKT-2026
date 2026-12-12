@@ -531,10 +531,20 @@
 
                 <div id="assess-panel-initial">
                     <p id="assess-outline-summary" class="form-note">
-                        Chưa có đề cương nào được chọn. Hãy phân tích đề cương trước hoặc tải lại lịch sử đề cương.
+                        Chưa có đề cương nào được chọn. Hãy phân tích đề cương trước hoặc tải lộ trình cá nhân hóa.
                     </p>
+                    <div class="form-grid section-gap-sm">
+                        <div class="form-group">
+                            <label for="initial-assess-count">Số câu hỏi (20–25 câu)</label>
+                            <input type="number" id="initial-assess-count" min="20" max="25" value="20">
+                        </div>
+                        <div class="form-group">
+                            <label>Chế độ chọn kiến thức</label>
+                            <label class="chip-check"><input type="checkbox" id="initial-assess-use-roadmap" checked> Ưu tiên theo lộ trình cá nhân hóa</label>
+                        </div>
+                    </div>
                     <button class="primary-btn" type="button" id="btn-create-initial-assessment">
-                        Tạo bài đánh giá năng lực ban đầu →
+                        Tạo bài đánh giá (20–25 câu) →
                     </button>
                 </div>
 
@@ -627,6 +637,7 @@
 
                     <div class="action-row section-gap-sm">
                         <button class="primary-btn" type="submit" id="btn-create-roadmap">Tạo lộ trình cá nhân hóa →</button>
+                        <button class="secondary-btn" type="button" id="btn-assess-from-roadmap">Làm bài đánh giá 20–25 câu theo lộ trình →</button>
                         <button class="secondary-btn" type="button" id="btn-adjust-roadmap">Điều chỉnh lại sau kiểm tra</button>
                         <button class="secondary-btn" type="button" id="btn-load-roadmap">Tải lộ trình hiện tại</button>
                     </div>

@@ -162,11 +162,13 @@ class YeuCauDangNhap(BaseModel):
 
 class YeuCauDanhGiaBanDau(BaseModel):
     ma_hoc_sinh: str = Field(min_length=1, max_length=128)
-    danh_sach_id_toan_cuc: list[str]
+    danh_sach_id_toan_cuc: list[str] = Field(default_factory=list)
     mon: str | None = None
     phan_mon: str | None = None
     so_cau_moi_kien_thuc: int = Field(default=3, ge=1, le=5)
-    tong_so_cau_toi_da: int = Field(default=30, ge=1, le=60)
+    tong_so_cau_toi_da: int = Field(default=20, ge=20, le=25)
+    su_dung_lo_trinh: bool = True
+    su_dung_ai: bool = True
     seed: int | None = None
 
 
@@ -1086,6 +1088,8 @@ def api_tao_danh_gia_ban_dau(
             phan_mon=request.phan_mon,
             so_cau_moi_kien_thuc=request.so_cau_moi_kien_thuc,
             tong_so_cau_toi_da=request.tong_so_cau_toi_da,
+            su_dung_lo_trinh=request.su_dung_lo_trinh,
+            su_dung_ai=request.su_dung_ai,
             seed=request.seed
         )
     except (ValueError, FileNotFoundError) as e:

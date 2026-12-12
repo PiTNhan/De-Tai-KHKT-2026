@@ -1,4 +1,4 @@
-const API_BASE_URL = "https://selected-handed-settled-satisfaction.trycloudflare.com";
+const API_BASE_URL = "https://medieval-bytes-employee-ppm.trycloudflare.com";
 const TOKEN_STORAGE_KEY = "studyai_auth_token";
 
 const state = {
@@ -949,10 +949,13 @@ document.querySelectorAll("[data-assess-tab]").forEach(btn => {
 function updateAssessmentOutlineSummary() {
     const el = document.getElementById("assess-outline-summary");
     if (!el) return;
-    if (state.latestOutlineIds.length > 0) {
+    const roadmapIds = (state.currentRoadmap?.danh_sach_uu_tien || []).map(x => x.id_toan_cuc).filter(Boolean);
+    if (state.currentRoadmap && roadmapIds.length > 0) {
+        el.textContent = `Đang liên kết lộ trình cá nhân hóa v${state.currentRoadmap.phien_ban} (${state.currentRoadmap.pham_vi_on_tap?.mon || state.latestOutlineMon || ""} · ${roadmapIds.length} phần kiến thức ưu tiên).`;
+    } else if (state.latestOutlineIds.length > 0) {
         el.textContent = `Đề cương đang chọn: ${state.latestOutlineMon || ""} (${state.latestOutlineIds.length} kiến thức đối sánh).`;
     } else {
-        el.textContent = "Chưa có đề cương nào được chọn. Hãy phân tích đề cương trước khi tạo bài đánh giá ban đầu.";
+        el.textContent = "Chưa có đề cương hoặc lộ trình được chọn. Hãy phân tích đề cương hoặc tải lộ trình cá nhân hóa trước.";
     }
 }
 
@@ -964,10 +967,14 @@ function renderExamForm(maPhien, deHienThi, mode) {
     resultBox.hidden = true;
     form.replaceChildren();
 
+    const tongSoCau = (deHienThi.cau_hoi || []).length;
     (deHienThi.cau_hoi || []).forEach((q, idx) => {
         const card = document.createElement("div");
         card.className = "exam-question-card";
-        card.innerHTML = `<strong>Câu ${idx + 1}:</strong> `;
+        const ktBadge = q.ten_kien_thuc
+            ? `<div class="k-card-scores" style="margin-bottom:6px;"><span class="badge badge-blue">${escapeHtml(q.ten_kien_thuc)}</span>${q.muc_do_hien_tai ? badgeForStatus(q.muc_do_hien_tai) : ""}</div>`
+            : "";
+        card.innerHTML = `${ktBadge}<strong>Câu ${idx + 1}/${tongSoCau}:</strong> `;
         const qText = document.createElement("span");
         renderMathElement(qText, q.noi_dung);
         card.appendChild(qText);
@@ -995,18 +1002,33 @@ function renderExamForm(maPhien, deHienThi, mode) {
     form.hidden = false;
 }
 
-document.getElementById("btn-create-initial-assessment")?.addEventListener("click", async () => {
+async function startPersonalizedAssessment() {
     const notice = document.getElementById("assessment-notice");
     const covBox = document.getElementById("assessment-coverage-box");
     if (!state.user) {
         setNotice(notice, "Vui lòng đăng nhập trước khi làm bài đánh giá.", "error");
         return;
     }
-    if (state.latestOutlineIds.length === 0) {
+
+    const useRoadmap = document.getElementById("initial-assess-use-roadmap")?.checked ?? true;
+    const roadmapIds = (state.currentRoadmap?.danh_sach_uu_tien || []).map(x => x.id_toan_cuc).filter(Boolean);
+    const targetIds = (useRoadmap && roadmapIds.length > 0) ? roadmapIds : state.latestOutlineIds;
+
+    if (targetIds.length === 0 && !useRoadmap) {
         setNotice(notice, "Chưa có kiến thức từ đề cương. Hãy phân tích đề cương trước.", "error");
         return;
     }
-    setNotice(notice, "Đang tạo bài đánh giá ban đầu từ ngân hàng câu hỏi đã kiểm duyệt...", "loading");
+
+    const countInput = document.getElementById("initial-assess-count");
+    let soCau = parseInt(countInput?.value || "20", 10);
+    if (Number.isNaN(soCau) || soCau < 20) soCau = 20;
+    if (soCau > 25) soCau = 25;
+    if (countInput) countInput.value = String(soCau);
+
+    const mon = (useRoadmap && state.currentRoadmap?.pham_vi_on_tap?.mon) || state.latestOutlineMon || null;
+    const phanMon = (useRoadmap && state.currentRoadmap?.pham_vi_on_tap?.phan_mon) || state.latestOutlinePhanMon || null;
+
+    setNotice(notice, `Đang tạo bài đánh giá ${soCau} câu theo các phần kiến thức cá nhân hóa...`, "loading");
     covBox.hidden = true;
 
     try {
@@ -1015,33 +1037,50 @@ document.getElementById("btn-create-initial-assessment")?.addEventListener("clic
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({
                 ma_hoc_sinh: state.user.ma_hoc_sinh,
-                danh_sach_id_toan_cuc: state.latestOutlineIds,
-                mon: state.latestOutlineMon,
-                phan_mon: state.latestOutlinePhanMon
+                danh_sach_id_toan_cuc: targetIds,
+                mon,
+                phan_mon: phanMon,
+                tong_so_cau_toi_da: soCau,
+                su_dung_lo_trinh: useRoadmap,
+                su_dung_ai: true
             })
         });
 
-        const thieu = res.kien_thuc_thieu_cau_hoi || [];
-        if (thieu.length > 0) {
+        const phanBo = res.bao_cao_do_phu_cau_hoi || [];
+        const nguon = res.thong_ke_nguon_cau_hoi || {};
+        if (phanBo.length > 0) {
             covBox.hidden = false;
             covBox.innerHTML = `
-                <h3>Thông báo độ phủ ngân hàng câu hỏi</h3>
-                <p class="k-card-meta">Có ${thieu.length} kiến thức chưa đủ 3 câu hỏi kiểm duyệt trong ngân hàng câu hỏi chính thức (hệ thống không gán yếu cho dữ liệu thiếu):</p>
+                <h3>Phân bổ bài đánh giá (${res.de_hien_thi?.tong_so_cau ?? 0} câu · ${res.nguon_de === "lo_trinh_ca_nhan_hoa" ? "Theo lộ trình cá nhân hóa" : "Theo đề cương & hồ sơ"})</h3>
+                <p class="k-card-meta">Nguồn câu hỏi: Ngân hàng (${nguon.ngan_hang ?? 0}) · AI Ollama (${nguon.ai_ollama ?? 0}) · Tổng hợp CSDL (${nguon.tu_dong_csdl ?? 0})</p>
                 <div class="k-card-scores section-gap-sm">
-                    ${thieu.slice(0, 10).map(x => `<span class="badge badge-amber">${escapeHtml(x.ten_kien_thuc)} (${x.so_cau_kha_dung}/3 câu)</span>`).join("")}
+                    ${phanBo.filter(x => x.so_cau_duoc_chon > 0).slice(0, 12).map(x => `<span class="badge badge-blue">${escapeHtml(x.ten_kien_thuc)} (${x.so_cau_duoc_chon} câu)</span>`).join("")}
                 </div>
             `;
         }
 
         if (!res.thanh_cong || !res.de_hien_thi) {
-            setNotice(notice, res.thong_bao || "Ngân hàng câu hỏi chưa đủ câu hỏi kiểm duyệt cho đề cương này.", "error");
+            setNotice(notice, res.thong_bao || "Không thể tạo bài đánh giá cho đề cương/lộ trình này.", "error");
             return;
         }
         renderExamForm(res.ma_phien, res.de_hien_thi, "initial");
-        setNotice(notice, "Đã tạo bài đánh giá ban đầu. Hãy hoàn thành các câu hỏi bên dưới.", "success");
+        setNotice(notice, `Đã tạo bài đánh giá ${res.de_hien_thi.tong_so_cau} câu. Hãy hoàn thành các câu hỏi bên dưới.`, "success");
     } catch (err) {
         setNotice(notice, "Không thể tạo bài đánh giá: " + err.message, "error");
     }
+}
+
+document.getElementById("btn-create-initial-assessment")?.addEventListener("click", startPersonalizedAssessment);
+
+document.getElementById("btn-assess-from-roadmap")?.addEventListener("click", () => {
+    if (!state.currentRoadmap) {
+        setNotice(document.getElementById("roadmap-notice"), "Chưa có lộ trình hiện tại. Hãy tạo hoặc tải lộ trình trước.", "error");
+        return;
+    }
+    const useRoadmapCb = document.getElementById("initial-assess-use-roadmap");
+    if (useRoadmapCb) useRoadmapCb.checked = true;
+    showPage("assessment");
+    startPersonalizedAssessment();
 });
 
 document.getElementById("btn-create-practice-exam")?.addEventListener("click", async () => {
