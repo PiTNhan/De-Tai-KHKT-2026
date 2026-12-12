@@ -1,4 +1,4 @@
-const API_BASE_URL = "ttps://tool-brunette-media-parcel.trycloudflare.com";
+const API_BASE_URL = "https://tool-brunette-media-parcel.trycloudflare.com";
 const TOKEN_STORAGE_KEY = "studyai_auth_token";
 
 const state = {
