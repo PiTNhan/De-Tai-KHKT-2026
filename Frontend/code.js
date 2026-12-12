@@ -1,4 +1,6 @@
-const API_BASE_URL = "https://medieval-bytes-employee-ppm.trycloudflare.com";
+const API_BASE_URL = ["127.0.0.1", "localhost"].includes(window.location.hostname)
+    ? "http://127.0.0.1:8000"
+    : "https://you-applied-distinguished-daily.trycloudflare.com";
 const TOKEN_STORAGE_KEY = "studyai_auth_token";
 
 const state = {
